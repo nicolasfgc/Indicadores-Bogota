@@ -1,0 +1,59 @@
+name: Actualizar datos
+
+# Corre todos los días a las 10:00 a. m. hora Colombia (15:00 UTC). Si no hay datos nuevos, no guarda nada.
+# Cada paso es independiente: si una fuente falla, las demás se actualizan igual.
+on:
+  schedule:
+    - cron: "0 15 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Datos de los otros tableros (seguridad, empleo, educación, salud)
+        run: python scripts/otros.py
+
+      - name: Inflación por ciudades (DANE)
+        if: always()
+        run: python scripts/ipc.py
+
+      - name: Portal de Datos Abiertos Bogotá
+        if: always()
+        run: python scripts/portal.py
+
+      - name: Delitos por localidad (Secretaría de Seguridad)
+        if: always()
+        run: python scripts/localidades.py
+
+      - name: Datos para la página web
+        if: always()
+        run: python scripts/web.py
+
+      - name: Guardar cambios si hay datos nuevos
+        if: always()
+        run: |
+          git config user.name "actualizador-automatico"
+          git config user.email "actions@users.noreply.github.com"
+          git add datos/ web/
+          if git diff --cached --quiet; then
+            echo "Sin datos nuevos."
+          else
+            git commit -m "Actualización automática de datos $(date -u +%Y-%m-%d)"
+            git pull --rebase
+            git push
+          fi

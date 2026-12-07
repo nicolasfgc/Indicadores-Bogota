@@ -1,0 +1,151 @@
+anio,sector,nivel,matricula
+2010,Privado,Adultos y otros programas,22903
+2010,Privado,Media,81924
+2010,Privado,Preescolar,90471
+2010,Privado,Primaria,245704
+2010,Privado,Secundaria,198040
+2010,Público,Adultos y otros programas,34717
+2010,Público,Media,121867
+2010,Público,Preescolar,59436
+2010,Público,Primaria,348661
+2010,Público,Secundaria,306615
+2011,Privado,Adultos y otros programas,22190
+2011,Privado,Media,84052
+2011,Privado,Preescolar,94240
+2011,Privado,Primaria,239538
+2011,Privado,Secundaria,200588
+2011,Público,Adultos y otros programas,43022
+2011,Público,Media,117560
+2011,Público,Preescolar,59493
+2011,Público,Primaria,339015
+2011,Público,Secundaria,303421
+2012,Privado,Adultos y otros programas,22284
+2012,Privado,Media,74910
+2012,Privado,Preescolar,90642
+2012,Privado,Primaria,228024
+2012,Privado,Secundaria,186575
+2012,Público,Adultos y otros programas,28875
+2012,Público,Media,109279
+2012,Público,Preescolar,62118
+2012,Público,Primaria,326333
+2012,Público,Secundaria,291558
+2013,Privado,Adultos y otros programas,31000
+2013,Privado,Media,85592
+2013,Privado,Preescolar,86130
+2013,Privado,Primaria,210866
+2013,Privado,Secundaria,178835
+2013,Público,Adultos y otros programas,31768
+2013,Público,Media,106348
+2013,Público,Preescolar,64222
+2013,Público,Primaria,316755
+2013,Público,Secundaria,286086
+2014,Privado,Adultos y otros programas,26576
+2014,Privado,Media,74277
+2014,Privado,Preescolar,77123
+2014,Privado,Primaria,203947
+2014,Privado,Secundaria,169476
+2014,Público,Adultos y otros programas,25337
+2014,Público,Media,102627
+2014,Público,Preescolar,78781
+2014,Público,Primaria,305887
+2014,Público,Secundaria,268972
+2015,Privado,Adultos y otros programas,30935
+2015,Privado,Media,74479
+2015,Privado,Preescolar,77119
+2015,Privado,Primaria,210526
+2015,Privado,Secundaria,167683
+2015,Público,Adultos y otros programas,29614
+2015,Público,Media,102965
+2015,Público,Preescolar,88404
+2015,Público,Primaria,312873
+2015,Público,Secundaria,269674
+2016,Privado,Adultos y otros programas,33403
+2016,Privado,Media,71898
+2016,Privado,Preescolar,74032
+2016,Privado,Primaria,210128
+2016,Privado,Secundaria,160469
+2016,Público,Adultos y otros programas,31165
+2016,Público,Media,102647
+2016,Público,Preescolar,87717
+2016,Público,Primaria,311274
+2016,Público,Secundaria,261662
+2017,Privado,Adultos y otros programas,36478
+2017,Privado,Media,69948
+2017,Privado,Preescolar,75780
+2017,Privado,Primaria,212031
+2017,Privado,Secundaria,158953
+2017,Público,Adultos y otros programas,32145
+2017,Público,Media,100888
+2017,Público,Preescolar,85129
+2017,Público,Primaria,307856
+2017,Público,Secundaria,254869
+2019,Privado,Adultos y otros programas,34282
+2019,Privado,Media,65775
+2019,Privado,Preescolar,70179
+2019,Privado,Primaria,200322
+2019,Privado,Secundaria,153770
+2019,Público,Adultos y otros programas,37294
+2019,Público,Media,95459
+2019,Público,Preescolar,86673
+2019,Público,Primaria,308850
+2019,Público,Secundaria,259612
+2020,Privado,Adultos y otros programas,37728
+2020,Privado,Media,66085
+2020,Privado,Preescolar,64496
+2020,Privado,Primaria,190014
+2020,Privado,Secundaria,150431
+2020,Público,Adultos y otros programas,36456
+2020,Público,Media,97409
+2020,Público,Preescolar,88041
+2020,Público,Primaria,309687
+2020,Público,Secundaria,266377
+2021,Privado,Adultos y otros programas,34605
+2021,Privado,Media,65317
+2021,Privado,Preescolar,46633
+2021,Privado,Primaria,168823
+2021,Privado,Secundaria,143037
+2021,Público,Adultos y otros programas,33380
+2021,Público,Media,100918
+2021,Público,Preescolar,89855
+2021,Público,Primaria,309525
+2021,Público,Secundaria,271747
+2022,Privado,Adultos y otros programas,37506
+2022,Privado,Media,63484
+2022,Privado,Preescolar,55304
+2022,Privado,Primaria,166299
+2022,Privado,Secundaria,138850
+2022,Público,Adultos y otros programas,36336
+2022,Público,Media,97853
+2022,Público,Preescolar,88109
+2022,Público,Primaria,296043
+2022,Público,Secundaria,257515
+2023,Privado,Adultos y otros programas,38729
+2023,Privado,Media,62526
+2023,Privado,Preescolar,51527
+2023,Privado,Primaria,165543
+2023,Privado,Secundaria,134752
+2023,Público,Adultos y otros programas,38830
+2023,Público,Media,99100
+2023,Público,Preescolar,85540
+2023,Público,Primaria,290996
+2023,Público,Secundaria,247185
+2024,Privado,Adultos y otros programas,35812
+2024,Privado,Media,61315
+2024,Privado,Preescolar,45637
+2024,Privado,Primaria,160142
+2024,Privado,Secundaria,128232
+2024,Público,Adultos y otros programas,38719
+2024,Público,Media,98189
+2024,Público,Preescolar,81021
+2024,Público,Primaria,286220
+2024,Público,Secundaria,239781
+2025,Privado,Adultos y otros programas,36486
+2025,Privado,Media,60317
+2025,Privado,Preescolar,41890
+2025,Privado,Primaria,154630
+2025,Privado,Secundaria,124413
+2025,Público,Adultos y otros programas,38918
+2025,Público,Media,95941
+2025,Público,Preescolar,82737
+2025,Público,Primaria,279722
+2025,Público,Secundaria,232557

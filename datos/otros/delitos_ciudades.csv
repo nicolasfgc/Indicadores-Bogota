@@ -1,0 +1,1027 @@
+anio,delito,cod_muni,valor,poblacion,municipio
+2018,delitos_sexuales,05001,2215,2427133,Medellin
+2018,delitos_sexuales,08001,906,1206322,Barranquilla
+2018,delitos_sexuales,11001,5279,7391056,Bogota
+2018,delitos_sexuales,13001,685,973047,Cartagena De Indias
+2018,delitos_sexuales,15001,168,174101,Tunja
+2018,delitos_sexuales,17001,335,434403,Manizales
+2018,delitos_sexuales,19001,425,318055,Popayan
+2018,delitos_sexuales,20001,453,490068,Valledupar
+2018,delitos_sexuales,23001,362,490941,Monteria
+2018,delitos_sexuales,41001,507,357376,Neiva
+2018,delitos_sexuales,47001,467,499188,Santa Marta
+2018,delitos_sexuales,50001,529,531285,Villavicencio
+2018,delitos_sexuales,52001,522,392934,Pasto
+2018,delitos_sexuales,54001,423,711714,Cucuta
+2018,delitos_sexuales,63001,218,295208,Armenia
+2018,delitos_sexuales,66001,608,467261,Pereira
+2018,delitos_sexuales,68001,555,581138,Bucaramanga
+2018,delitos_sexuales,73001,630,529634,Ibague
+2018,delitos_sexuales,76001,1853,2227649,Cali
+2018,extorsion,05001,578,2427133,Medellin
+2018,extorsion,08001,106,1206322,Barranquilla
+2018,extorsion,11001,760,7391056,Bogota
+2018,extorsion,13001,106,973047,Cartagena De Indias
+2018,extorsion,15001,29,174101,Tunja
+2018,extorsion,17001,54,434403,Manizales
+2018,extorsion,19001,140,318055,Popayan
+2018,extorsion,20001,87,490068,Valledupar
+2018,extorsion,23001,73,490941,Monteria
+2018,extorsion,41001,59,357376,Neiva
+2018,extorsion,47001,73,499188,Santa Marta
+2018,extorsion,50001,216,531285,Villavicencio
+2018,extorsion,52001,62,392934,Pasto
+2018,extorsion,54001,139,711714,Cucuta
+2018,extorsion,63001,38,295208,Armenia
+2018,extorsion,66001,71,467261,Pereira
+2018,extorsion,68001,71,581138,Bucaramanga
+2018,extorsion,73001,90,529634,Ibague
+2018,extorsion,76001,304,2227649,Cali
+2018,homicidio,05001,625,2427133,Medellin
+2018,homicidio,08001,314,1206322,Barranquilla
+2018,homicidio,11001,1064,7391056,Bogota
+2018,homicidio,13001,215,973047,Cartagena De Indias
+2018,homicidio,15001,7,174101,Tunja
+2018,homicidio,17001,77,434403,Manizales
+2018,homicidio,19001,63,318055,Popayan
+2018,homicidio,20001,76,490068,Valledupar
+2018,homicidio,23001,90,490941,Monteria
+2018,homicidio,41001,83,357376,Neiva
+2018,homicidio,47001,101,499188,Santa Marta
+2018,homicidio,50001,119,531285,Villavicencio
+2018,homicidio,52001,50,392934,Pasto
+2018,homicidio,54001,192,711714,Cucuta
+2018,homicidio,63001,88,295208,Armenia
+2018,homicidio,66001,115,467261,Pereira
+2018,homicidio,68001,91,581138,Bucaramanga
+2018,homicidio,73001,82,529634,Ibague
+2018,homicidio,76001,1141,2227649,Cali
+2018,hurto_personas,05001,21975,2427133,Medellin
+2018,hurto_personas,08001,9621,1206322,Barranquilla
+2018,hurto_personas,11001,105964,7391056,Bogota
+2018,hurto_personas,13001,4999,973047,Cartagena De Indias
+2018,hurto_personas,15001,1051,174101,Tunja
+2018,hurto_personas,17001,1741,434403,Manizales
+2018,hurto_personas,19001,3109,318055,Popayan
+2018,hurto_personas,20001,2399,490068,Valledupar
+2018,hurto_personas,23001,1487,490941,Monteria
+2018,hurto_personas,41001,3083,357376,Neiva
+2018,hurto_personas,47001,2800,499188,Santa Marta
+2018,hurto_personas,50001,4179,531285,Villavicencio
+2018,hurto_personas,52001,4171,392934,Pasto
+2018,hurto_personas,54001,2340,711714,Cucuta
+2018,hurto_personas,63001,1605,295208,Armenia
+2018,hurto_personas,66001,2247,467261,Pereira
+2018,hurto_personas,68001,5143,581138,Bucaramanga
+2018,hurto_personas,73001,3774,529634,Ibague
+2018,hurto_personas,76001,16124,2227649,Cali
+2018,hurto_vehiculos,05001,5851,2427133,Medellin
+2018,hurto_vehiculos,08001,1017,1206322,Barranquilla
+2018,hurto_vehiculos,11001,7647,7391056,Bogota
+2018,hurto_vehiculos,13001,820,973047,Cartagena De Indias
+2018,hurto_vehiculos,15001,19,174101,Tunja
+2018,hurto_vehiculos,17001,67,434403,Manizales
+2018,hurto_vehiculos,19001,1020,318055,Popayan
+2018,hurto_vehiculos,20001,638,490068,Valledupar
+2018,hurto_vehiculos,23001,352,490941,Monteria
+2018,hurto_vehiculos,41001,218,357376,Neiva
+2018,hurto_vehiculos,47001,427,499188,Santa Marta
+2018,hurto_vehiculos,50001,593,531285,Villavicencio
+2018,hurto_vehiculos,52001,695,392934,Pasto
+2018,hurto_vehiculos,54001,668,711714,Cucuta
+2018,hurto_vehiculos,63001,99,295208,Armenia
+2018,hurto_vehiculos,66001,140,467261,Pereira
+2018,hurto_vehiculos,68001,507,581138,Bucaramanga
+2018,hurto_vehiculos,73001,234,529634,Ibague
+2018,hurto_vehiculos,76001,4102,2227649,Cali
+2018,violencia_intrafamiliar,05001,8264,2427133,Medellin
+2018,violencia_intrafamiliar,08001,1476,1206322,Barranquilla
+2018,violencia_intrafamiliar,11001,33853,7391056,Bogota
+2018,violencia_intrafamiliar,13001,1712,973047,Cartagena De Indias
+2018,violencia_intrafamiliar,15001,1127,174101,Tunja
+2018,violencia_intrafamiliar,17001,395,434403,Manizales
+2018,violencia_intrafamiliar,19001,1594,318055,Popayan
+2018,violencia_intrafamiliar,20001,473,490068,Valledupar
+2018,violencia_intrafamiliar,23001,793,490941,Monteria
+2018,violencia_intrafamiliar,41001,882,357376,Neiva
+2018,violencia_intrafamiliar,47001,948,499188,Santa Marta
+2018,violencia_intrafamiliar,50001,1553,531285,Villavicencio
+2018,violencia_intrafamiliar,52001,1992,392934,Pasto
+2018,violencia_intrafamiliar,54001,1289,711714,Cucuta
+2018,violencia_intrafamiliar,63001,349,295208,Armenia
+2018,violencia_intrafamiliar,66001,786,467261,Pereira
+2018,violencia_intrafamiliar,68001,1747,581138,Bucaramanga
+2018,violencia_intrafamiliar,73001,1298,529634,Ibague
+2018,violencia_intrafamiliar,76001,4766,2227649,Cali
+2019,delitos_sexuales,05001,2494,2455336,Medellin
+2019,delitos_sexuales,08001,1107,1230835,Barranquilla
+2019,delitos_sexuales,11001,6308,7533202,Bogota
+2019,delitos_sexuales,13001,795,984671,Cartagena De Indias
+2019,delitos_sexuales,15001,168,176904,Tunja
+2019,delitos_sexuales,17001,407,440570,Manizales
+2019,delitos_sexuales,19001,343,324594,Popayan
+2019,delitos_sexuales,20001,368,512113,Valledupar
+2019,delitos_sexuales,23001,305,503974,Monteria
+2019,delitos_sexuales,41001,473,364508,Neiva
+2019,delitos_sexuales,47001,407,515745,Santa Marta
+2019,delitos_sexuales,50001,554,542056,Villavicencio
+2019,delitos_sexuales,52001,539,395380,Pasto
+2019,delitos_sexuales,54001,431,736089,Cucuta
+2019,delitos_sexuales,63001,191,297241,Armenia
+2019,delitos_sexuales,66001,620,471992,Pereira
+2019,delitos_sexuales,68001,498,590543,Bucaramanga
+2019,delitos_sexuales,73001,685,533745,Ibague
+2019,delitos_sexuales,76001,2013,2248066,Cali
+2019,extorsion,05001,648,2455336,Medellin
+2019,extorsion,08001,127,1230835,Barranquilla
+2019,extorsion,11001,916,7533202,Bogota
+2019,extorsion,13001,99,984671,Cartagena De Indias
+2019,extorsion,15001,31,176904,Tunja
+2019,extorsion,17001,44,440570,Manizales
+2019,extorsion,19001,139,324594,Popayan
+2019,extorsion,20001,65,512113,Valledupar
+2019,extorsion,23001,83,503974,Monteria
+2019,extorsion,41001,60,364508,Neiva
+2019,extorsion,47001,88,515745,Santa Marta
+2019,extorsion,50001,197,542056,Villavicencio
+2019,extorsion,52001,76,395380,Pasto
+2019,extorsion,54001,184,736089,Cucuta
+2019,extorsion,63001,34,297241,Armenia
+2019,extorsion,66001,101,471992,Pereira
+2019,extorsion,68001,67,590543,Bucaramanga
+2019,extorsion,73001,110,533745,Ibague
+2019,extorsion,76001,508,2248066,Cali
+2019,homicidio,05001,576,2455336,Medellin
+2019,homicidio,08001,275,1230835,Barranquilla
+2019,homicidio,11001,1052,7533202,Bogota
+2019,homicidio,13001,177,984671,Cartagena De Indias
+2019,homicidio,15001,7,176904,Tunja
+2019,homicidio,17001,55,440570,Manizales
+2019,homicidio,19001,57,324594,Popayan
+2019,homicidio,20001,82,512113,Valledupar
+2019,homicidio,23001,91,503974,Monteria
+2019,homicidio,41001,66,364508,Neiva
+2019,homicidio,47001,125,515745,Santa Marta
+2019,homicidio,50001,93,542056,Villavicencio
+2019,homicidio,52001,53,395380,Pasto
+2019,homicidio,54001,199,736089,Cucuta
+2019,homicidio,63001,68,297241,Armenia
+2019,homicidio,66001,124,471992,Pereira
+2019,homicidio,68001,118,590543,Bucaramanga
+2019,homicidio,73001,72,533745,Ibague
+2019,homicidio,76001,1105,2248066,Cali
+2019,hurto_personas,05001,27263,2455336,Medellin
+2019,hurto_personas,08001,11189,1230835,Barranquilla
+2019,hurto_personas,11001,127842,7533202,Bogota
+2019,hurto_personas,13001,5957,984671,Cartagena De Indias
+2019,hurto_personas,15001,1220,176904,Tunja
+2019,hurto_personas,17001,1802,440570,Manizales
+2019,hurto_personas,19001,3709,324594,Popayan
+2019,hurto_personas,20001,2458,512113,Valledupar
+2019,hurto_personas,23001,1538,503974,Monteria
+2019,hurto_personas,41001,3427,364508,Neiva
+2019,hurto_personas,47001,3204,515745,Santa Marta
+2019,hurto_personas,50001,4844,542056,Villavicencio
+2019,hurto_personas,52001,4536,395380,Pasto
+2019,hurto_personas,54001,3333,736089,Cucuta
+2019,hurto_personas,63001,1764,297241,Armenia
+2019,hurto_personas,66001,2683,471992,Pereira
+2019,hurto_personas,68001,6335,590543,Bucaramanga
+2019,hurto_personas,73001,4119,533745,Ibague
+2019,hurto_personas,76001,20607,2248066,Cali
+2019,hurto_vehiculos,05001,5925,2455336,Medellin
+2019,hurto_vehiculos,08001,1016,1230835,Barranquilla
+2019,hurto_vehiculos,11001,7792,7533202,Bogota
+2019,hurto_vehiculos,13001,864,984671,Cartagena De Indias
+2019,hurto_vehiculos,15001,30,176904,Tunja
+2019,hurto_vehiculos,17001,30,440570,Manizales
+2019,hurto_vehiculos,19001,1370,324594,Popayan
+2019,hurto_vehiculos,20001,511,512113,Valledupar
+2019,hurto_vehiculos,23001,366,503974,Monteria
+2019,hurto_vehiculos,41001,215,364508,Neiva
+2019,hurto_vehiculos,47001,397,515745,Santa Marta
+2019,hurto_vehiculos,50001,527,542056,Villavicencio
+2019,hurto_vehiculos,52001,645,395380,Pasto
+2019,hurto_vehiculos,54001,639,736089,Cucuta
+2019,hurto_vehiculos,63001,153,297241,Armenia
+2019,hurto_vehiculos,66001,148,471992,Pereira
+2019,hurto_vehiculos,68001,570,590543,Bucaramanga
+2019,hurto_vehiculos,73001,193,533745,Ibague
+2019,hurto_vehiculos,76001,5246,2248066,Cali
+2019,violencia_intrafamiliar,05001,10110,2455336,Medellin
+2019,violencia_intrafamiliar,08001,1937,1230835,Barranquilla
+2019,violencia_intrafamiliar,11001,36179,7533202,Bogota
+2019,violencia_intrafamiliar,13001,2395,984671,Cartagena De Indias
+2019,violencia_intrafamiliar,15001,1390,176904,Tunja
+2019,violencia_intrafamiliar,17001,688,440570,Manizales
+2019,violencia_intrafamiliar,19001,1736,324594,Popayan
+2019,violencia_intrafamiliar,20001,595,512113,Valledupar
+2019,violencia_intrafamiliar,23001,1231,503974,Monteria
+2019,violencia_intrafamiliar,41001,1124,364508,Neiva
+2019,violencia_intrafamiliar,47001,1162,515745,Santa Marta
+2019,violencia_intrafamiliar,50001,2142,542056,Villavicencio
+2019,violencia_intrafamiliar,52001,2283,395380,Pasto
+2019,violencia_intrafamiliar,54001,1791,736089,Cucuta
+2019,violencia_intrafamiliar,63001,384,297241,Armenia
+2019,violencia_intrafamiliar,66001,1099,471992,Pereira
+2019,violencia_intrafamiliar,68001,1592,590543,Bucaramanga
+2019,violencia_intrafamiliar,73001,1832,533745,Ibague
+2019,violencia_intrafamiliar,76001,6749,2248066,Cali
+2020,delitos_sexuales,05001,2247,2489955,Medellin
+2020,delitos_sexuales,08001,693,1260910,Barranquilla
+2020,delitos_sexuales,11001,5102,7717564,Bogota
+2020,delitos_sexuales,13001,587,997946,Cartagena De Indias
+2020,delitos_sexuales,15001,152,178975,Tunja
+2020,delitos_sexuales,17001,298,447015,Manizales
+2020,delitos_sexuales,19001,286,331304,Popayan
+2020,delitos_sexuales,20001,321,536621,Valledupar
+2020,delitos_sexuales,23001,289,517476,Monteria
+2020,delitos_sexuales,41001,324,371690,Neiva
+2020,delitos_sexuales,47001,340,534879,Santa Marta
+2020,delitos_sexuales,50001,441,554012,Villavicencio
+2020,delitos_sexuales,52001,304,397905,Pasto
+2020,delitos_sexuales,54001,397,765533,Cucuta
+2020,delitos_sexuales,63001,208,299485,Armenia
+2020,delitos_sexuales,66001,432,477044,Pereira
+2020,delitos_sexuales,68001,421,601668,Bucaramanga
+2020,delitos_sexuales,73001,557,538183,Ibague
+2020,delitos_sexuales,76001,1372,2272432,Cali
+2020,extorsion,05001,634,2489955,Medellin
+2020,extorsion,08001,126,1260910,Barranquilla
+2020,extorsion,11001,1523,7717564,Bogota
+2020,extorsion,13001,130,997946,Cartagena De Indias
+2020,extorsion,15001,40,178975,Tunja
+2020,extorsion,17001,46,447015,Manizales
+2020,extorsion,19001,142,331304,Popayan
+2020,extorsion,20001,85,536621,Valledupar
+2020,extorsion,23001,47,517476,Monteria
+2020,extorsion,41001,68,371690,Neiva
+2020,extorsion,47001,96,534879,Santa Marta
+2020,extorsion,50001,165,554012,Villavicencio
+2020,extorsion,52001,87,397905,Pasto
+2020,extorsion,54001,148,765533,Cucuta
+2020,extorsion,63001,38,299485,Armenia
+2020,extorsion,66001,78,477044,Pereira
+2020,extorsion,68001,90,601668,Bucaramanga
+2020,extorsion,73001,109,538183,Ibague
+2020,extorsion,76001,595,2272432,Cali
+2020,homicidio,05001,366,2489955,Medellin
+2020,homicidio,08001,288,1260910,Barranquilla
+2020,homicidio,11001,1024,7717564,Bogota
+2020,homicidio,13001,210,997946,Cartagena De Indias
+2020,homicidio,15001,8,178975,Tunja
+2020,homicidio,17001,48,447015,Manizales
+2020,homicidio,19001,69,331304,Popayan
+2020,homicidio,20001,57,536621,Valledupar
+2020,homicidio,23001,70,517476,Monteria
+2020,homicidio,41001,72,371690,Neiva
+2020,homicidio,47001,127,534879,Santa Marta
+2020,homicidio,50001,93,554012,Villavicencio
+2020,homicidio,52001,58,397905,Pasto
+2020,homicidio,54001,257,765533,Cucuta
+2020,homicidio,63001,84,299485,Armenia
+2020,homicidio,66001,106,477044,Pereira
+2020,homicidio,68001,106,601668,Bucaramanga
+2020,homicidio,73001,64,538183,Ibague
+2020,homicidio,76001,1066,2272432,Cali
+2020,hurto_personas,05001,17776,2489955,Medellin
+2020,hurto_personas,08001,8465,1260910,Barranquilla
+2020,hurto_personas,11001,83136,7717564,Bogota
+2020,hurto_personas,13001,4033,997946,Cartagena De Indias
+2020,hurto_personas,15001,705,178975,Tunja
+2020,hurto_personas,17001,1062,447015,Manizales
+2020,hurto_personas,19001,2234,331304,Popayan
+2020,hurto_personas,20001,1673,536621,Valledupar
+2020,hurto_personas,23001,1010,517476,Monteria
+2020,hurto_personas,41001,2794,371690,Neiva
+2020,hurto_personas,47001,2021,534879,Santa Marta
+2020,hurto_personas,50001,3222,554012,Villavicencio
+2020,hurto_personas,52001,3224,397905,Pasto
+2020,hurto_personas,54001,2620,765533,Cucuta
+2020,hurto_personas,63001,1347,299485,Armenia
+2020,hurto_personas,66001,1809,477044,Pereira
+2020,hurto_personas,68001,4572,601668,Bucaramanga
+2020,hurto_personas,73001,3153,538183,Ibague
+2020,hurto_personas,76001,13524,2272432,Cali
+2020,hurto_vehiculos,05001,5204,2489955,Medellin
+2020,hurto_vehiculos,08001,951,1260910,Barranquilla
+2020,hurto_vehiculos,11001,7080,7717564,Bogota
+2020,hurto_vehiculos,13001,524,997946,Cartagena De Indias
+2020,hurto_vehiculos,15001,19,178975,Tunja
+2020,hurto_vehiculos,17001,25,447015,Manizales
+2020,hurto_vehiculos,19001,847,331304,Popayan
+2020,hurto_vehiculos,20001,386,536621,Valledupar
+2020,hurto_vehiculos,23001,185,517476,Monteria
+2020,hurto_vehiculos,41001,183,371690,Neiva
+2020,hurto_vehiculos,47001,277,534879,Santa Marta
+2020,hurto_vehiculos,50001,395,554012,Villavicencio
+2020,hurto_vehiculos,52001,301,397905,Pasto
+2020,hurto_vehiculos,54001,708,765533,Cucuta
+2020,hurto_vehiculos,63001,97,299485,Armenia
+2020,hurto_vehiculos,66001,80,477044,Pereira
+2020,hurto_vehiculos,68001,390,601668,Bucaramanga
+2020,hurto_vehiculos,73001,144,538183,Ibague
+2020,hurto_vehiculos,76001,4276,2272432,Cali
+2020,violencia_intrafamiliar,05001,10007,2489955,Medellin
+2020,violencia_intrafamiliar,08001,1657,1260910,Barranquilla
+2020,violencia_intrafamiliar,11001,37310,7717564,Bogota
+2020,violencia_intrafamiliar,13001,2166,997946,Cartagena De Indias
+2020,violencia_intrafamiliar,15001,1536,178975,Tunja
+2020,violencia_intrafamiliar,17001,570,447015,Manizales
+2020,violencia_intrafamiliar,19001,1308,331304,Popayan
+2020,violencia_intrafamiliar,20001,897,536621,Valledupar
+2020,violencia_intrafamiliar,23001,855,517476,Monteria
+2020,violencia_intrafamiliar,41001,1375,371690,Neiva
+2020,violencia_intrafamiliar,47001,1110,534879,Santa Marta
+2020,violencia_intrafamiliar,50001,2072,554012,Villavicencio
+2020,violencia_intrafamiliar,52001,1475,397905,Pasto
+2020,violencia_intrafamiliar,54001,1771,765533,Cucuta
+2020,violencia_intrafamiliar,63001,504,299485,Armenia
+2020,violencia_intrafamiliar,66001,979,477044,Pereira
+2020,violencia_intrafamiliar,68001,2069,601668,Bucaramanga
+2020,violencia_intrafamiliar,73001,1566,538183,Ibague
+2020,violencia_intrafamiliar,76001,5143,2272432,Cali
+2021,delitos_sexuales,05001,2621,2507620,Medellin
+2021,delitos_sexuales,08001,690,1271797,Barranquilla
+2021,delitos_sexuales,11001,6206,7804920,Bogota
+2021,delitos_sexuales,13001,680,1003943,Cartagena De Indias
+2021,delitos_sexuales,15001,153,181676,Tunja
+2021,delitos_sexuales,17001,283,453659,Manizales
+2021,delitos_sexuales,19001,270,336438,Popayan
+2021,delitos_sexuales,20001,448,555190,Valledupar
+2021,delitos_sexuales,23001,506,529652,Monteria
+2021,delitos_sexuales,41001,354,378215,Neiva
+2021,delitos_sexuales,47001,394,547542,Santa Marta
+2021,delitos_sexuales,50001,550,561992,Villavicencio
+2021,delitos_sexuales,52001,385,399607,Pasto
+2021,delitos_sexuales,54001,424,777903,Cucuta
+2021,delitos_sexuales,63001,254,302063,Armenia
+2021,delitos_sexuales,66001,425,480898,Pereira
+2021,delitos_sexuales,68001,444,607264,Bucaramanga
+2021,delitos_sexuales,73001,572,542584,Ibague
+2021,delitos_sexuales,76001,1446,2282418,Cali
+2021,extorsion,05001,636,2507620,Medellin
+2021,extorsion,08001,157,1271797,Barranquilla
+2021,extorsion,11001,1721,7804920,Bogota
+2021,extorsion,13001,135,1003943,Cartagena De Indias
+2021,extorsion,15001,59,181676,Tunja
+2021,extorsion,17001,29,453659,Manizales
+2021,extorsion,19001,114,336438,Popayan
+2021,extorsion,20001,74,555190,Valledupar
+2021,extorsion,23001,35,529652,Monteria
+2021,extorsion,41001,79,378215,Neiva
+2021,extorsion,47001,79,547542,Santa Marta
+2021,extorsion,50001,177,561992,Villavicencio
+2021,extorsion,52001,59,399607,Pasto
+2021,extorsion,54001,157,777903,Cucuta
+2021,extorsion,63001,40,302063,Armenia
+2021,extorsion,66001,41,480898,Pereira
+2021,extorsion,68001,79,607264,Bucaramanga
+2021,extorsion,73001,114,542584,Ibague
+2021,extorsion,76001,567,2282418,Cali
+2021,homicidio,05001,391,2507620,Medellin
+2021,homicidio,08001,355,1271797,Barranquilla
+2021,homicidio,11001,1126,7804920,Bogota
+2021,homicidio,13001,216,1003943,Cartagena De Indias
+2021,homicidio,15001,9,181676,Tunja
+2021,homicidio,17001,49,453659,Manizales
+2021,homicidio,19001,77,336438,Popayan
+2021,homicidio,20001,87,555190,Valledupar
+2021,homicidio,23001,65,529652,Monteria
+2021,homicidio,41001,100,378215,Neiva
+2021,homicidio,47001,163,547542,Santa Marta
+2021,homicidio,50001,111,561992,Villavicencio
+2021,homicidio,52001,49,399607,Pasto
+2021,homicidio,54001,255,777903,Cucuta
+2021,homicidio,63001,98,302063,Armenia
+2021,homicidio,66001,121,480898,Pereira
+2021,homicidio,68001,130,607264,Bucaramanga
+2021,homicidio,73001,88,542584,Ibague
+2021,homicidio,76001,1202,2282418,Cali
+2021,hurto_personas,05001,23703,2507620,Medellin
+2021,hurto_personas,08001,10683,1271797,Barranquilla
+2021,hurto_personas,11001,109428,7804920,Bogota
+2021,hurto_personas,13001,5375,1003943,Cartagena De Indias
+2021,hurto_personas,15001,1008,181676,Tunja
+2021,hurto_personas,17001,1085,453659,Manizales
+2021,hurto_personas,19001,2879,336438,Popayan
+2021,hurto_personas,20001,2723,555190,Valledupar
+2021,hurto_personas,23001,1175,529652,Monteria
+2021,hurto_personas,41001,3662,378215,Neiva
+2021,hurto_personas,47001,3179,547542,Santa Marta
+2021,hurto_personas,50001,4422,561992,Villavicencio
+2021,hurto_personas,52001,3980,399607,Pasto
+2021,hurto_personas,54001,3019,777903,Cucuta
+2021,hurto_personas,63001,1826,302063,Armenia
+2021,hurto_personas,66001,2612,480898,Pereira
+2021,hurto_personas,68001,6289,607264,Bucaramanga
+2021,hurto_personas,73001,4210,542584,Ibague
+2021,hurto_personas,76001,18998,2282418,Cali
+2021,hurto_vehiculos,05001,5671,2507620,Medellin
+2021,hurto_vehiculos,08001,1702,1271797,Barranquilla
+2021,hurto_vehiculos,11001,8627,7804920,Bogota
+2021,hurto_vehiculos,13001,474,1003943,Cartagena De Indias
+2021,hurto_vehiculos,15001,42,181676,Tunja
+2021,hurto_vehiculos,17001,27,453659,Manizales
+2021,hurto_vehiculos,19001,1041,336438,Popayan
+2021,hurto_vehiculos,20001,424,555190,Valledupar
+2021,hurto_vehiculos,23001,204,529652,Monteria
+2021,hurto_vehiculos,41001,368,378215,Neiva
+2021,hurto_vehiculos,47001,213,547542,Santa Marta
+2021,hurto_vehiculos,50001,487,561992,Villavicencio
+2021,hurto_vehiculos,52001,463,399607,Pasto
+2021,hurto_vehiculos,54001,707,777903,Cucuta
+2021,hurto_vehiculos,63001,131,302063,Armenia
+2021,hurto_vehiculos,66001,181,480898,Pereira
+2021,hurto_vehiculos,68001,669,607264,Bucaramanga
+2021,hurto_vehiculos,73001,201,542584,Ibague
+2021,hurto_vehiculos,76001,4732,2282418,Cali
+2021,violencia_intrafamiliar,05001,10103,2507620,Medellin
+2021,violencia_intrafamiliar,08001,2066,1271797,Barranquilla
+2021,violencia_intrafamiliar,11001,36170,7804920,Bogota
+2021,violencia_intrafamiliar,13001,2675,1003943,Cartagena De Indias
+2021,violencia_intrafamiliar,15001,1537,181676,Tunja
+2021,violencia_intrafamiliar,17001,551,453659,Manizales
+2021,violencia_intrafamiliar,19001,1326,336438,Popayan
+2021,violencia_intrafamiliar,20001,1092,555190,Valledupar
+2021,violencia_intrafamiliar,23001,1032,529652,Monteria
+2021,violencia_intrafamiliar,41001,1435,378215,Neiva
+2021,violencia_intrafamiliar,47001,1363,547542,Santa Marta
+2021,violencia_intrafamiliar,50001,2207,561992,Villavicencio
+2021,violencia_intrafamiliar,52001,1623,399607,Pasto
+2021,violencia_intrafamiliar,54001,1993,777903,Cucuta
+2021,violencia_intrafamiliar,63001,476,302063,Armenia
+2021,violencia_intrafamiliar,66001,1420,480898,Pereira
+2021,violencia_intrafamiliar,68001,2105,607264,Bucaramanga
+2021,violencia_intrafamiliar,73001,1688,542584,Ibague
+2021,violencia_intrafamiliar,76001,5827,2282418,Cali
+2022,delitos_sexuales,05001,1522,2514709,Medellin
+2022,delitos_sexuales,08001,431,1274895,Barranquilla
+2022,delitos_sexuales,11001,6597,7849206,Bogota
+2022,delitos_sexuales,13001,642,1006609,Cartagena De Indias
+2022,delitos_sexuales,15001,105,183818,Tunja
+2022,delitos_sexuales,17001,229,458752,Manizales
+2022,delitos_sexuales,19001,245,340713,Popayan
+2022,delitos_sexuales,20001,321,570701,Valledupar
+2022,delitos_sexuales,23001,252,541042,Monteria
+2022,delitos_sexuales,41001,274,384329,Neiva
+2022,delitos_sexuales,47001,301,556937,Santa Marta
+2022,delitos_sexuales,50001,432,567986,Villavicencio
+2022,delitos_sexuales,52001,390,400907,Pasto
+2022,delitos_sexuales,54001,240,783029,Cucuta
+2022,delitos_sexuales,63001,107,303588,Armenia
+2022,delitos_sexuales,66001,309,483139,Pereira
+2022,delitos_sexuales,68001,271,610214,Bucaramanga
+2022,delitos_sexuales,73001,416,545946,Ibague
+2022,delitos_sexuales,76001,1017,2283342,Cali
+2022,extorsion,05001,671,2514709,Medellin
+2022,extorsion,08001,415,1274895,Barranquilla
+2022,extorsion,11001,1336,7849206,Bogota
+2022,extorsion,13001,308,1006609,Cartagena De Indias
+2022,extorsion,15001,29,183818,Tunja
+2022,extorsion,17001,33,458752,Manizales
+2022,extorsion,19001,145,340713,Popayan
+2022,extorsion,20001,107,570701,Valledupar
+2022,extorsion,23001,40,541042,Monteria
+2022,extorsion,41001,68,384329,Neiva
+2022,extorsion,47001,152,556937,Santa Marta
+2022,extorsion,50001,247,567986,Villavicencio
+2022,extorsion,52001,55,400907,Pasto
+2022,extorsion,54001,190,783029,Cucuta
+2022,extorsion,63001,69,303588,Armenia
+2022,extorsion,66001,56,483139,Pereira
+2022,extorsion,68001,81,610214,Bucaramanga
+2022,extorsion,73001,168,545946,Ibague
+2022,extorsion,76001,351,2283342,Cali
+2022,homicidio,05001,358,2514709,Medellin
+2022,homicidio,08001,333,1274895,Barranquilla
+2022,homicidio,11001,1017,7849206,Bogota
+2022,homicidio,13001,366,1006609,Cartagena De Indias
+2022,homicidio,15001,8,183818,Tunja
+2022,homicidio,17001,33,458752,Manizales
+2022,homicidio,19001,74,340713,Popayan
+2022,homicidio,20001,128,570701,Valledupar
+2022,homicidio,23001,109,541042,Monteria
+2022,homicidio,41001,85,384329,Neiva
+2022,homicidio,47001,195,556937,Santa Marta
+2022,homicidio,50001,90,567986,Villavicencio
+2022,homicidio,52001,41,400907,Pasto
+2022,homicidio,54001,245,783029,Cucuta
+2022,homicidio,63001,78,303588,Armenia
+2022,homicidio,66001,113,483139,Pereira
+2022,homicidio,68001,113,610214,Bucaramanga
+2022,homicidio,73001,76,545946,Ibague
+2022,homicidio,76001,986,2283342,Cali
+2022,hurto_personas,05001,28733,2514709,Medellin
+2022,hurto_personas,08001,11597,1274895,Barranquilla
+2022,hurto_personas,11001,137157,7849206,Bogota
+2022,hurto_personas,13001,6380,1006609,Cartagena De Indias
+2022,hurto_personas,15001,1163,183818,Tunja
+2022,hurto_personas,17001,1023,458752,Manizales
+2022,hurto_personas,19001,3465,340713,Popayan
+2022,hurto_personas,20001,3702,570701,Valledupar
+2022,hurto_personas,23001,1539,541042,Monteria
+2022,hurto_personas,41001,5534,384329,Neiva
+2022,hurto_personas,47001,4720,556937,Santa Marta
+2022,hurto_personas,50001,6021,567986,Villavicencio
+2022,hurto_personas,52001,5291,400907,Pasto
+2022,hurto_personas,54001,2935,783029,Cucuta
+2022,hurto_personas,63001,2202,303588,Armenia
+2022,hurto_personas,66001,3696,483139,Pereira
+2022,hurto_personas,68001,7983,610214,Bucaramanga
+2022,hurto_personas,73001,5350,545946,Ibague
+2022,hurto_personas,76001,24426,2283342,Cali
+2022,hurto_vehiculos,05001,6958,2514709,Medellin
+2022,hurto_vehiculos,08001,1470,1274895,Barranquilla
+2022,hurto_vehiculos,11001,8780,7849206,Bogota
+2022,hurto_vehiculos,13001,532,1006609,Cartagena De Indias
+2022,hurto_vehiculos,15001,41,183818,Tunja
+2022,hurto_vehiculos,17001,30,458752,Manizales
+2022,hurto_vehiculos,19001,1154,340713,Popayan
+2022,hurto_vehiculos,20001,614,570701,Valledupar
+2022,hurto_vehiculos,23001,219,541042,Monteria
+2022,hurto_vehiculos,41001,642,384329,Neiva
+2022,hurto_vehiculos,47001,423,556937,Santa Marta
+2022,hurto_vehiculos,50001,620,567986,Villavicencio
+2022,hurto_vehiculos,52001,496,400907,Pasto
+2022,hurto_vehiculos,54001,509,783029,Cucuta
+2022,hurto_vehiculos,63001,112,303588,Armenia
+2022,hurto_vehiculos,66001,261,483139,Pereira
+2022,hurto_vehiculos,68001,487,610214,Bucaramanga
+2022,hurto_vehiculos,73001,357,545946,Ibague
+2022,hurto_vehiculos,76001,4544,2283342,Cali
+2022,violencia_intrafamiliar,05001,8474,2514709,Medellin
+2022,violencia_intrafamiliar,08001,2676,1274895,Barranquilla
+2022,violencia_intrafamiliar,11001,33857,7849206,Bogota
+2022,violencia_intrafamiliar,13001,2735,1006609,Cartagena De Indias
+2022,violencia_intrafamiliar,15001,928,183818,Tunja
+2022,violencia_intrafamiliar,17001,505,458752,Manizales
+2022,violencia_intrafamiliar,19001,1308,340713,Popayan
+2022,violencia_intrafamiliar,20001,1345,570701,Valledupar
+2022,violencia_intrafamiliar,23001,625,541042,Monteria
+2022,violencia_intrafamiliar,41001,755,384329,Neiva
+2022,violencia_intrafamiliar,47001,1584,556937,Santa Marta
+2022,violencia_intrafamiliar,50001,1487,567986,Villavicencio
+2022,violencia_intrafamiliar,52001,2170,400907,Pasto
+2022,violencia_intrafamiliar,54001,878,783029,Cucuta
+2022,violencia_intrafamiliar,63001,300,303588,Armenia
+2022,violencia_intrafamiliar,66001,919,483139,Pereira
+2022,violencia_intrafamiliar,68001,1163,610214,Bucaramanga
+2022,violencia_intrafamiliar,73001,1742,545946,Ibague
+2022,violencia_intrafamiliar,76001,5401,2283342,Cali
+2023,delitos_sexuales,05001,1636,2518480,Medellin
+2023,delitos_sexuales,08001,456,1277216,Barranquilla
+2023,delitos_sexuales,11001,6782,7883928,Bogota
+2023,delitos_sexuales,13001,495,1008354,Cartagena De Indias
+2023,delitos_sexuales,15001,126,185748,Tunja
+2023,delitos_sexuales,17001,232,462721,Manizales
+2023,delitos_sexuales,19001,236,344359,Popayan
+2023,delitos_sexuales,20001,304,585985,Valledupar
+2023,delitos_sexuales,23001,64,552371,Monteria
+2023,delitos_sexuales,41001,237,390199,Neiva
+2023,delitos_sexuales,47001,200,565844,Santa Marta
+2023,delitos_sexuales,50001,498,573473,Villavicencio
+2023,delitos_sexuales,52001,423,401996,Pasto
+2023,delitos_sexuales,54001,267,787444,Cucuta
+2023,delitos_sexuales,63001,134,304311,Armenia
+2023,delitos_sexuales,66001,380,484084,Pereira
+2023,delitos_sexuales,68001,335,612638,Bucaramanga
+2023,delitos_sexuales,73001,394,548695,Ibague
+2023,delitos_sexuales,76001,1164,2280485,Cali
+2023,extorsion,05001,941,2518480,Medellin
+2023,extorsion,08001,877,1277216,Barranquilla
+2023,extorsion,11001,1527,7883928,Bogota
+2023,extorsion,13001,134,1008354,Cartagena De Indias
+2023,extorsion,15001,46,185748,Tunja
+2023,extorsion,17001,37,462721,Manizales
+2023,extorsion,19001,148,344359,Popayan
+2023,extorsion,20001,101,585985,Valledupar
+2023,extorsion,23001,45,552371,Monteria
+2023,extorsion,41001,96,390199,Neiva
+2023,extorsion,47001,134,565844,Santa Marta
+2023,extorsion,50001,244,573473,Villavicencio
+2023,extorsion,52001,52,401996,Pasto
+2023,extorsion,54001,327,787444,Cucuta
+2023,extorsion,63001,61,304311,Armenia
+2023,extorsion,66001,46,484084,Pereira
+2023,extorsion,68001,81,612638,Bucaramanga
+2023,extorsion,73001,118,548695,Ibague
+2023,extorsion,76001,468,2280485,Cali
+2023,homicidio,05001,359,2518480,Medellin
+2023,homicidio,08001,375,1277216,Barranquilla
+2023,homicidio,11001,1084,7883928,Bogota
+2023,homicidio,13001,368,1008354,Cartagena De Indias
+2023,homicidio,15001,6,185748,Tunja
+2023,homicidio,17001,36,462721,Manizales
+2023,homicidio,19001,71,344359,Popayan
+2023,homicidio,20001,126,585985,Valledupar
+2023,homicidio,23001,61,552371,Monteria
+2023,homicidio,41001,92,390199,Neiva
+2023,homicidio,47001,195,565844,Santa Marta
+2023,homicidio,50001,121,573473,Villavicencio
+2023,homicidio,52001,41,401996,Pasto
+2023,homicidio,54001,288,787444,Cucuta
+2023,homicidio,63001,79,304311,Armenia
+2023,homicidio,66001,115,484084,Pereira
+2023,homicidio,68001,123,612638,Bucaramanga
+2023,homicidio,73001,68,548695,Ibague
+2023,homicidio,76001,1005,2280485,Cali
+2023,hurto_personas,05001,32439,2518480,Medellin
+2023,hurto_personas,08001,13470,1277216,Barranquilla
+2023,hurto_personas,11001,158745,7883928,Bogota
+2023,hurto_personas,13001,8004,1008354,Cartagena De Indias
+2023,hurto_personas,15001,1503,185748,Tunja
+2023,hurto_personas,17001,978,462721,Manizales
+2023,hurto_personas,19001,3072,344359,Popayan
+2023,hurto_personas,20001,4360,585985,Valledupar
+2023,hurto_personas,23001,2071,552371,Monteria
+2023,hurto_personas,41001,6254,390199,Neiva
+2023,hurto_personas,47001,5683,565844,Santa Marta
+2023,hurto_personas,50001,7300,573473,Villavicencio
+2023,hurto_personas,52001,6660,401996,Pasto
+2023,hurto_personas,54001,4041,787444,Cucuta
+2023,hurto_personas,63001,2312,304311,Armenia
+2023,hurto_personas,66001,3765,484084,Pereira
+2023,hurto_personas,68001,9402,612638,Bucaramanga
+2023,hurto_personas,73001,5455,548695,Ibague
+2023,hurto_personas,76001,23271,2280485,Cali
+2023,hurto_vehiculos,05001,7547,2518480,Medellin
+2023,hurto_vehiculos,08001,1665,1277216,Barranquilla
+2023,hurto_vehiculos,11001,9801,7883928,Bogota
+2023,hurto_vehiculos,13001,605,1008354,Cartagena De Indias
+2023,hurto_vehiculos,15001,36,185748,Tunja
+2023,hurto_vehiculos,17001,41,462721,Manizales
+2023,hurto_vehiculos,19001,1211,344359,Popayan
+2023,hurto_vehiculos,20001,698,585985,Valledupar
+2023,hurto_vehiculos,23001,206,552371,Monteria
+2023,hurto_vehiculos,41001,591,390199,Neiva
+2023,hurto_vehiculos,47001,424,565844,Santa Marta
+2023,hurto_vehiculos,50001,746,573473,Villavicencio
+2023,hurto_vehiculos,52001,750,401996,Pasto
+2023,hurto_vehiculos,54001,756,787444,Cucuta
+2023,hurto_vehiculos,63001,165,304311,Armenia
+2023,hurto_vehiculos,66001,262,484084,Pereira
+2023,hurto_vehiculos,68001,676,612638,Bucaramanga
+2023,hurto_vehiculos,73001,350,548695,Ibague
+2023,hurto_vehiculos,76001,4791,2280485,Cali
+2023,violencia_intrafamiliar,05001,8663,2518480,Medellin
+2023,violencia_intrafamiliar,08001,2866,1277216,Barranquilla
+2023,violencia_intrafamiliar,11001,36549,7883928,Bogota
+2023,violencia_intrafamiliar,13001,3346,1008354,Cartagena De Indias
+2023,violencia_intrafamiliar,15001,1261,185748,Tunja
+2023,violencia_intrafamiliar,17001,683,462721,Manizales
+2023,violencia_intrafamiliar,19001,1402,344359,Popayan
+2023,violencia_intrafamiliar,20001,1058,585985,Valledupar
+2023,violencia_intrafamiliar,23001,394,552371,Monteria
+2023,violencia_intrafamiliar,41001,671,390199,Neiva
+2023,violencia_intrafamiliar,47001,1483,565844,Santa Marta
+2023,violencia_intrafamiliar,50001,1231,573473,Villavicencio
+2023,violencia_intrafamiliar,52001,1970,401996,Pasto
+2023,violencia_intrafamiliar,54001,943,787444,Cucuta
+2023,violencia_intrafamiliar,63001,582,304311,Armenia
+2023,violencia_intrafamiliar,66001,1102,484084,Pereira
+2023,violencia_intrafamiliar,68001,1284,612638,Bucaramanga
+2023,violencia_intrafamiliar,73001,1853,548695,Ibague
+2023,violencia_intrafamiliar,76001,5271,2280485,Cali
+2024,delitos_sexuales,05001,1841,2524747,Medellin
+2024,delitos_sexuales,08001,550,1279120,Barranquilla
+2024,delitos_sexuales,11001,9668,7918660,Bogota
+2024,delitos_sexuales,13001,471,1010408,Cartagena De Indias
+2024,delitos_sexuales,15001,131,187765,Tunja
+2024,delitos_sexuales,17001,140,467681,Manizales
+2024,delitos_sexuales,19001,249,348444,Popayan
+2024,delitos_sexuales,20001,319,601259,Valledupar
+2024,delitos_sexuales,23001,52,563597,Monteria
+2024,delitos_sexuales,41001,268,396442,Neiva
+2024,delitos_sexuales,47001,298,574486,Santa Marta
+2024,delitos_sexuales,50001,419,579176,Villavicencio
+2024,delitos_sexuales,52001,374,403166,Pasto
+2024,delitos_sexuales,54001,263,790984,Cucuta
+2024,delitos_sexuales,63001,99,305676,Armenia
+2024,delitos_sexuales,66001,296,486042,Pereira
+2024,delitos_sexuales,68001,329,615463,Bucaramanga
+2024,delitos_sexuales,73001,532,552035,Ibague
+2024,delitos_sexuales,76001,1129,2280171,Cali
+2024,extorsion,05001,950,2524747,Medellin
+2024,extorsion,08001,885,1279120,Barranquilla
+2024,extorsion,11001,2641,7918660,Bogota
+2024,extorsion,13001,197,1010408,Cartagena De Indias
+2024,extorsion,15001,30,187765,Tunja
+2024,extorsion,17001,47,467681,Manizales
+2024,extorsion,19001,172,348444,Popayan
+2024,extorsion,20001,166,601259,Valledupar
+2024,extorsion,23001,47,563597,Monteria
+2024,extorsion,41001,115,396442,Neiva
+2024,extorsion,47001,173,574486,Santa Marta
+2024,extorsion,50001,422,579176,Villavicencio
+2024,extorsion,52001,44,403166,Pasto
+2024,extorsion,54001,296,790984,Cucuta
+2024,extorsion,63001,64,305676,Armenia
+2024,extorsion,66001,98,486042,Pereira
+2024,extorsion,68001,96,615463,Bucaramanga
+2024,extorsion,73001,222,552035,Ibague
+2024,extorsion,76001,472,2280171,Cali
+2024,homicidio,05001,309,2524747,Medellin
+2024,homicidio,08001,493,1279120,Barranquilla
+2024,homicidio,11001,1214,7918660,Bogota
+2024,homicidio,13001,381,1010408,Cartagena De Indias
+2024,homicidio,15001,7,187765,Tunja
+2024,homicidio,17001,27,467681,Manizales
+2024,homicidio,19001,60,348444,Popayan
+2024,homicidio,20001,123,601259,Valledupar
+2024,homicidio,23001,72,563597,Monteria
+2024,homicidio,41001,83,396442,Neiva
+2024,homicidio,47001,198,574486,Santa Marta
+2024,homicidio,50001,122,579176,Villavicencio
+2024,homicidio,52001,32,403166,Pasto
+2024,homicidio,54001,291,790984,Cucuta
+2024,homicidio,63001,69,305676,Armenia
+2024,homicidio,66001,149,486042,Pereira
+2024,homicidio,68001,131,615463,Bucaramanga
+2024,homicidio,73001,77,552035,Ibague
+2024,homicidio,76001,950,2280171,Cali
+2024,hurto_personas,05001,25172,2524747,Medellin
+2024,hurto_personas,08001,7490,1279120,Barranquilla
+2024,hurto_personas,11001,130504,7918660,Bogota
+2024,hurto_personas,13001,7249,1010408,Cartagena De Indias
+2024,hurto_personas,15001,1156,187765,Tunja
+2024,hurto_personas,17001,911,467681,Manizales
+2024,hurto_personas,19001,3922,348444,Popayan
+2024,hurto_personas,20001,2770,601259,Valledupar
+2024,hurto_personas,23001,1506,563597,Monteria
+2024,hurto_personas,41001,5387,396442,Neiva
+2024,hurto_personas,47001,4238,574486,Santa Marta
+2024,hurto_personas,50001,5617,579176,Villavicencio
+2024,hurto_personas,52001,6543,403166,Pasto
+2024,hurto_personas,54001,2812,790984,Cucuta
+2024,hurto_personas,63001,1521,305676,Armenia
+2024,hurto_personas,66001,2973,486042,Pereira
+2024,hurto_personas,68001,6909,615463,Bucaramanga
+2024,hurto_personas,73001,4562,552035,Ibague
+2024,hurto_personas,76001,21992,2280171,Cali
+2024,hurto_vehiculos,05001,7618,2524747,Medellin
+2024,hurto_vehiculos,08001,1509,1279120,Barranquilla
+2024,hurto_vehiculos,11001,9656,7918660,Bogota
+2024,hurto_vehiculos,13001,754,1010408,Cartagena De Indias
+2024,hurto_vehiculos,15001,24,187765,Tunja
+2024,hurto_vehiculos,17001,42,467681,Manizales
+2024,hurto_vehiculos,19001,1551,348444,Popayan
+2024,hurto_vehiculos,20001,767,601259,Valledupar
+2024,hurto_vehiculos,23001,163,563597,Monteria
+2024,hurto_vehiculos,41001,568,396442,Neiva
+2024,hurto_vehiculos,47001,364,574486,Santa Marta
+2024,hurto_vehiculos,50001,784,579176,Villavicencio
+2024,hurto_vehiculos,52001,619,403166,Pasto
+2024,hurto_vehiculos,54001,650,790984,Cucuta
+2024,hurto_vehiculos,63001,136,305676,Armenia
+2024,hurto_vehiculos,66001,244,486042,Pereira
+2024,hurto_vehiculos,68001,611,615463,Bucaramanga
+2024,hurto_vehiculos,73001,281,552035,Ibague
+2024,hurto_vehiculos,76001,4618,2280171,Cali
+2024,violencia_intrafamiliar,05001,10959,2524747,Medellin
+2024,violencia_intrafamiliar,08001,2764,1279120,Barranquilla
+2024,violencia_intrafamiliar,11001,43771,7918660,Bogota
+2024,violencia_intrafamiliar,13001,3454,1010408,Cartagena De Indias
+2024,violencia_intrafamiliar,15001,1036,187765,Tunja
+2024,violencia_intrafamiliar,17001,760,467681,Manizales
+2024,violencia_intrafamiliar,19001,1062,348444,Popayan
+2024,violencia_intrafamiliar,20001,1434,601259,Valledupar
+2024,violencia_intrafamiliar,23001,325,563597,Monteria
+2024,violencia_intrafamiliar,41001,882,396442,Neiva
+2024,violencia_intrafamiliar,47001,1513,574486,Santa Marta
+2024,violencia_intrafamiliar,50001,1343,579176,Villavicencio
+2024,violencia_intrafamiliar,52001,2152,403166,Pasto
+2024,violencia_intrafamiliar,54001,975,790984,Cucuta
+2024,violencia_intrafamiliar,63001,376,305676,Armenia
+2024,violencia_intrafamiliar,66001,1063,486042,Pereira
+2024,violencia_intrafamiliar,68001,1925,615463,Bucaramanga
+2024,violencia_intrafamiliar,73001,2284,552035,Ibague
+2024,violencia_intrafamiliar,76001,6494,2280171,Cali
+2025,delitos_sexuales,05001,2380,2528343,Medellin
+2025,delitos_sexuales,08001,463,1279344,Barranquilla
+2025,delitos_sexuales,11001,8939,7942867,Bogota
+2025,delitos_sexuales,13001,527,1011520,Cartagena De Indias
+2025,delitos_sexuales,15001,140,189660,Tunja
+2025,delitos_sexuales,17001,153,472087,Manizales
+2025,delitos_sexuales,19001,254,352150,Popayan
+2025,delitos_sexuales,20001,352,615987,Valledupar
+2025,delitos_sexuales,23001,67,574570,Monteria
+2025,delitos_sexuales,41001,262,402479,Neiva
+2025,delitos_sexuales,47001,234,582394,Santa Marta
+2025,delitos_sexuales,50001,549,584389,Villavicencio
+2025,delitos_sexuales,52001,370,404102,Pasto
+2025,delitos_sexuales,54001,347,793211,Cucuta
+2025,delitos_sexuales,63001,178,306682,Armenia
+2025,delitos_sexuales,66001,269,487359,Pereira
+2025,delitos_sexuales,68001,360,617659,Bucaramanga
+2025,delitos_sexuales,73001,535,554947,Ibague
+2025,delitos_sexuales,76001,1318,2277296,Cali
+2025,extorsion,05001,972,2528343,Medellin
+2025,extorsion,08001,729,1279344,Barranquilla
+2025,extorsion,11001,2228,7942867,Bogota
+2025,extorsion,13001,379,1011520,Cartagena De Indias
+2025,extorsion,15001,57,189660,Tunja
+2025,extorsion,17001,39,472087,Manizales
+2025,extorsion,19001,173,352150,Popayan
+2025,extorsion,20001,190,615987,Valledupar
+2025,extorsion,23001,48,574570,Monteria
+2025,extorsion,41001,127,402479,Neiva
+2025,extorsion,47001,154,582394,Santa Marta
+2025,extorsion,50001,341,584389,Villavicencio
+2025,extorsion,52001,65,404102,Pasto
+2025,extorsion,54001,273,793211,Cucuta
+2025,extorsion,63001,69,306682,Armenia
+2025,extorsion,66001,107,487359,Pereira
+2025,extorsion,68001,114,617659,Bucaramanga
+2025,extorsion,73001,165,554947,Ibague
+2025,extorsion,76001,435,2277296,Cali
+2025,homicidio,05001,333,2528343,Medellin
+2025,homicidio,08001,429,1279344,Barranquilla
+2025,homicidio,11001,1186,7942867,Bogota
+2025,homicidio,13001,360,1011520,Cartagena De Indias
+2025,homicidio,15001,7,189660,Tunja
+2025,homicidio,17001,37,472087,Manizales
+2025,homicidio,19001,72,352150,Popayan
+2025,homicidio,20001,112,615987,Valledupar
+2025,homicidio,23001,43,574570,Monteria
+2025,homicidio,41001,85,402479,Neiva
+2025,homicidio,47001,170,582394,Santa Marta
+2025,homicidio,50001,156,584389,Villavicencio
+2025,homicidio,52001,42,404102,Pasto
+2025,homicidio,54001,344,793211,Cucuta
+2025,homicidio,63001,105,306682,Armenia
+2025,homicidio,66001,206,487359,Pereira
+2025,homicidio,68001,137,617659,Bucaramanga
+2025,homicidio,73001,88,554947,Ibague
+2025,homicidio,76001,1068,2277296,Cali
+2025,hurto_personas,05001,24924,2528343,Medellin
+2025,hurto_personas,08001,10187,1279344,Barranquilla
+2025,hurto_personas,11001,123017,7942867,Bogota
+2025,hurto_personas,13001,6088,1011520,Cartagena De Indias
+2025,hurto_personas,15001,1178,189660,Tunja
+2025,hurto_personas,17001,673,472087,Manizales
+2025,hurto_personas,19001,3888,352150,Popayan
+2025,hurto_personas,20001,2834,615987,Valledupar
+2025,hurto_personas,23001,1421,574570,Monteria
+2025,hurto_personas,41001,4476,402479,Neiva
+2025,hurto_personas,47001,2720,582394,Santa Marta
+2025,hurto_personas,50001,4939,584389,Villavicencio
+2025,hurto_personas,52001,6499,404102,Pasto
+2025,hurto_personas,54001,2183,793211,Cucuta
+2025,hurto_personas,63001,960,306682,Armenia
+2025,hurto_personas,66001,2265,487359,Pereira
+2025,hurto_personas,68001,5383,617659,Bucaramanga
+2025,hurto_personas,73001,4461,554947,Ibague
+2025,hurto_personas,76001,17985,2277296,Cali
+2025,hurto_vehiculos,05001,6000,2528343,Medellin
+2025,hurto_vehiculos,08001,1533,1279344,Barranquilla
+2025,hurto_vehiculos,11001,8117,7942867,Bogota
+2025,hurto_vehiculos,13001,483,1011520,Cartagena De Indias
+2025,hurto_vehiculos,15001,22,189660,Tunja
+2025,hurto_vehiculos,17001,38,472087,Manizales
+2025,hurto_vehiculos,19001,1303,352150,Popayan
+2025,hurto_vehiculos,20001,526,615987,Valledupar
+2025,hurto_vehiculos,23001,157,574570,Monteria
+2025,hurto_vehiculos,41001,390,402479,Neiva
+2025,hurto_vehiculos,47001,209,582394,Santa Marta
+2025,hurto_vehiculos,50001,922,584389,Villavicencio
+2025,hurto_vehiculos,52001,482,404102,Pasto
+2025,hurto_vehiculos,54001,712,793211,Cucuta
+2025,hurto_vehiculos,63001,117,306682,Armenia
+2025,hurto_vehiculos,66001,136,487359,Pereira
+2025,hurto_vehiculos,68001,608,617659,Bucaramanga
+2025,hurto_vehiculos,73001,296,554947,Ibague
+2025,hurto_vehiculos,76001,4975,2277296,Cali
+2025,violencia_intrafamiliar,05001,10638,2528343,Medellin
+2025,violencia_intrafamiliar,08001,3066,1279344,Barranquilla
+2025,violencia_intrafamiliar,11001,47359,7942867,Bogota
+2025,violencia_intrafamiliar,13001,3125,1011520,Cartagena De Indias
+2025,violencia_intrafamiliar,15001,1172,189660,Tunja
+2025,violencia_intrafamiliar,17001,475,472087,Manizales
+2025,violencia_intrafamiliar,19001,1102,352150,Popayan
+2025,violencia_intrafamiliar,20001,1226,615987,Valledupar
+2025,violencia_intrafamiliar,23001,556,574570,Monteria
+2025,violencia_intrafamiliar,41001,1131,402479,Neiva
+2025,violencia_intrafamiliar,47001,1517,582394,Santa Marta
+2025,violencia_intrafamiliar,50001,1744,584389,Villavicencio
+2025,violencia_intrafamiliar,52001,1991,404102,Pasto
+2025,violencia_intrafamiliar,54001,1162,793211,Cucuta
+2025,violencia_intrafamiliar,63001,453,306682,Armenia
+2025,violencia_intrafamiliar,66001,1077,487359,Pereira
+2025,violencia_intrafamiliar,68001,1595,617659,Bucaramanga
+2025,violencia_intrafamiliar,73001,2004,554947,Ibague
+2025,violencia_intrafamiliar,76001,6058,2277296,Cali
+2026,delitos_sexuales,05001,1981,2526795,Medellin
+2026,delitos_sexuales,08001,412,1275854,Barranquilla
+2026,delitos_sexuales,11001,7475,7945996,Bogota
+2026,delitos_sexuales,13001,528,1010995,Cartagena De Indias
+2026,delitos_sexuales,15001,129,191372,Tunja
+2026,delitos_sexuales,17001,149,475690,Manizales
+2026,delitos_sexuales,19001,217,355347,Popayan
+2026,delitos_sexuales,20001,250,629217,Valledupar
+2026,delitos_sexuales,23001,113,585029,Monteria
+2026,delitos_sexuales,41001,238,408218,Neiva
+2026,delitos_sexuales,47001,190,588662,Santa Marta
+2026,delitos_sexuales,50001,468,588645,Villavicencio
+2026,delitos_sexuales,52001,342,404775,Pasto
+2026,delitos_sexuales,54001,306,792180,Cucuta
+2026,delitos_sexuales,63001,153,307103,Armenia
+2026,delitos_sexuales,66001,259,487820,Pereira
+2026,delitos_sexuales,68001,304,618548,Bucaramanga
+2026,delitos_sexuales,73001,462,557317,Ibague
+2026,delitos_sexuales,76001,1123,2269983,Cali
+2026,extorsion,05001,890,2526795,Medellin
+2026,extorsion,08001,655,1275854,Barranquilla
+2026,extorsion,11001,1846,7945996,Bogota
+2026,extorsion,13001,294,1010995,Cartagena De Indias
+2026,extorsion,15001,39,191372,Tunja
+2026,extorsion,17001,27,475690,Manizales
+2026,extorsion,19001,202,355347,Popayan
+2026,extorsion,20001,175,629217,Valledupar
+2026,extorsion,23001,37,585029,Monteria
+2026,extorsion,41001,108,408218,Neiva
+2026,extorsion,47001,103,588662,Santa Marta
+2026,extorsion,50001,287,588645,Villavicencio
+2026,extorsion,52001,45,404775,Pasto
+2026,extorsion,54001,211,792180,Cucuta
+2026,extorsion,63001,44,307103,Armenia
+2026,extorsion,66001,88,487820,Pereira
+2026,extorsion,68001,84,618548,Bucaramanga
+2026,extorsion,73001,193,557317,Ibague
+2026,extorsion,76001,406,2269983,Cali
+2026,homicidio,05001,200,2526795,Medellin
+2026,homicidio,08001,500,1275854,Barranquilla
+2026,homicidio,11001,900,7945996,Bogota
+2026,homicidio,13001,242,1010995,Cartagena De Indias
+2026,homicidio,15001,5,191372,Tunja
+2026,homicidio,17001,34,475690,Manizales
+2026,homicidio,19001,57,355347,Popayan
+2026,homicidio,20001,97,629217,Valledupar
+2026,homicidio,23001,34,585029,Monteria
+2026,homicidio,41001,61,408218,Neiva
+2026,homicidio,47001,95,588662,Santa Marta
+2026,homicidio,50001,95,588645,Villavicencio
+2026,homicidio,52001,29,404775,Pasto
+2026,homicidio,54001,239,792180,Cucuta
+2026,homicidio,63001,92,307103,Armenia
+2026,homicidio,66001,136,487820,Pereira
+2026,homicidio,68001,126,618548,Bucaramanga
+2026,homicidio,73001,73,557317,Ibague
+2026,homicidio,76001,932,2269983,Cali
+2026,hurto_personas,05001,20749,2526795,Medellin
+2026,hurto_personas,08001,7486,1275854,Barranquilla
+2026,hurto_personas,11001,92061,7945996,Bogota
+2026,hurto_personas,13001,3404,1010995,Cartagena De Indias
+2026,hurto_personas,15001,912,191372,Tunja
+2026,hurto_personas,17001,543,475690,Manizales
+2026,hurto_personas,19001,3583,355347,Popayan
+2026,hurto_personas,20001,2194,629217,Valledupar
+2026,hurto_personas,23001,869,585029,Monteria
+2026,hurto_personas,41001,3873,408218,Neiva
+2026,hurto_personas,47001,1408,588662,Santa Marta
+2026,hurto_personas,50001,3719,588645,Villavicencio
+2026,hurto_personas,52001,5152,404775,Pasto
+2026,hurto_personas,54001,1925,792180,Cucuta
+2026,hurto_personas,63001,389,307103,Armenia
+2026,hurto_personas,66001,2089,487820,Pereira
+2026,hurto_personas,68001,3950,618548,Bucaramanga
+2026,hurto_personas,73001,4065,557317,Ibague
+2026,hurto_personas,76001,11769,2269983,Cali
+2026,hurto_vehiculos,05001,4248,2526795,Medellin
+2026,hurto_vehiculos,08001,946,1275854,Barranquilla
+2026,hurto_vehiculos,11001,6418,7945996,Bogota
+2026,hurto_vehiculos,13001,398,1010995,Cartagena De Indias
+2026,hurto_vehiculos,15001,15,191372,Tunja
+2026,hurto_vehiculos,17001,27,475690,Manizales
+2026,hurto_vehiculos,19001,1038,355347,Popayan
+2026,hurto_vehiculos,20001,548,629217,Valledupar
+2026,hurto_vehiculos,23001,100,585029,Monteria
+2026,hurto_vehiculos,41001,373,408218,Neiva
+2026,hurto_vehiculos,47001,176,588662,Santa Marta
+2026,hurto_vehiculos,50001,794,588645,Villavicencio
+2026,hurto_vehiculos,52001,429,404775,Pasto
+2026,hurto_vehiculos,54001,780,792180,Cucuta
+2026,hurto_vehiculos,63001,73,307103,Armenia
+2026,hurto_vehiculos,66001,237,487820,Pereira
+2026,hurto_vehiculos,68001,447,618548,Bucaramanga
+2026,hurto_vehiculos,73001,278,557317,Ibague
+2026,hurto_vehiculos,76001,4385,2269983,Cali
+2026,violencia_intrafamiliar,05001,9657,2526795,Medellin
+2026,violencia_intrafamiliar,08001,2641,1275854,Barranquilla
+2026,violencia_intrafamiliar,11001,44311,7945996,Bogota
+2026,violencia_intrafamiliar,13001,3329,1010995,Cartagena De Indias
+2026,violencia_intrafamiliar,15001,1196,191372,Tunja
+2026,violencia_intrafamiliar,17001,576,475690,Manizales
+2026,violencia_intrafamiliar,19001,1076,355347,Popayan
+2026,violencia_intrafamiliar,20001,813,629217,Valledupar
+2026,violencia_intrafamiliar,23001,549,585029,Monteria
+2026,violencia_intrafamiliar,41001,1200,408218,Neiva
+2026,violencia_intrafamiliar,47001,1381,588662,Santa Marta
+2026,violencia_intrafamiliar,50001,1840,588645,Villavicencio
+2026,violencia_intrafamiliar,52001,1678,404775,Pasto
+2026,violencia_intrafamiliar,54001,1786,792180,Cucuta
+2026,violencia_intrafamiliar,63001,375,307103,Armenia
+2026,violencia_intrafamiliar,66001,1096,487820,Pereira
+2026,violencia_intrafamiliar,68001,1372,618548,Bucaramanga
+2026,violencia_intrafamiliar,73001,1919,557317,Ibague
+2026,violencia_intrafamiliar,76001,4987,2269983,Cali

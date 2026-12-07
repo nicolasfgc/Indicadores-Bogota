@@ -1,0 +1,69 @@
+anio,indicador,lugar,valor
+2015,victimizacion,28 ciudades,18.8248609095
+2015,victimizacion,Bogotá,24.9938180976
+2016,inseguridad_barrio,28 ciudades,34.153241573
+2016,inseguridad_barrio,Bogotá,44.0801445496
+2017,inseguridad_barrio,28 ciudades,33.2472176924
+2017,inseguridad_barrio,Bogotá,41.481945996
+2017,victimizacion,28 ciudades,16.7339651991
+2017,victimizacion,Bogotá,25.3400698414
+2018,victimizacion,28 ciudades,18.6361016051
+2018,victimizacion,Bogotá,26.4894461938
+2018,victimizacion,Total nacional,15.5593646108
+2019,denuncia,Bogotá,36.087
+2019,denuncia,Total nacional,30.189
+2019,inseguridad_barrio,28 ciudades,34.3969544818
+2019,inseguridad_barrio,Bogotá,44.1301178611
+2019,inseguridad_barrio,Total nacional,23.8739196215
+2019,inseguridad_ciudad,28 ciudades,63.3931871113
+2019,inseguridad_ciudad,Bogotá,83.9890520634
+2019,inseguridad_ciudad,Total nacional,44.5664948964
+2019,victimizacion,28 ciudades,11.726
+2019,victimizacion,Bogotá,15.639
+2019,victimizacion,Total nacional,10.005
+2020,denuncia,Bogotá,32.397
+2020,denuncia,Total nacional,27.081
+2020,inseguridad_barrio,28 ciudades,29.289
+2020,inseguridad_barrio,Bogotá,32.283
+2020,inseguridad_barrio,Total nacional,20.034
+2020,inseguridad_ciudad,28 ciudades,55.012
+2020,inseguridad_ciudad,Bogotá,68.967
+2020,inseguridad_ciudad,Total nacional,38.987
+2020,victimizacion,Bogotá,14.59
+2020,victimizacion,Total nacional,8.679
+2021,denuncia,13 ciudades,33.097
+2021,denuncia,Bogotá,35.386
+2021,denuncia,Total nacional,28.8
+2021,inseguridad_barrio,28 ciudades,30.311
+2021,inseguridad_barrio,Bogotá,43.033
+2021,inseguridad_barrio,Total nacional,20.236
+2021,inseguridad_ciudad,28 ciudades,59.878
+2021,inseguridad_ciudad,Bogotá,77.779
+2021,inseguridad_ciudad,Total nacional,44.011
+2021,victimizacion,13 ciudades,10.21
+2021,victimizacion,Bogotá,13.557
+2021,victimizacion,Total nacional,7.974
+2022,inseguridad_barrio,13 ciudades,33.159
+2022,inseguridad_barrio,28 ciudades,34.319
+2022,inseguridad_barrio,Bogotá,41.319
+2022,inseguridad_barrio,Total nacional,23.718
+2022,inseguridad_ciudad,13 ciudades,71.095
+2022,inseguridad_ciudad,28 ciudades,71.548
+2022,inseguridad_ciudad,Bogotá,83.775
+2022,inseguridad_ciudad,Total nacional,52.932
+2023,denuncia,13 ciudades,37.201
+2023,denuncia,28 ciudades,34.747
+2023,denuncia,Bogotá,43.12
+2023,denuncia,Total nacional,30.771
+2023,victimizacion,13 ciudades,10.994
+2023,victimizacion,28 ciudades,10.802
+2023,victimizacion,Bogotá,14.685
+2023,victimizacion,Total nacional,8.38
+2024,inseguridad_barrio,13 ciudades,30.026
+2024,inseguridad_barrio,28 ciudades,32.144
+2024,inseguridad_barrio,Bogotá,39.034
+2024,inseguridad_barrio,Total nacional,22.218
+2024,inseguridad_ciudad,13 ciudades,62.264
+2024,inseguridad_ciudad,28 ciudades,62.947
+2024,inseguridad_ciudad,Bogotá,78.693
+2024,inseguridad_ciudad,Total nacional,46.289

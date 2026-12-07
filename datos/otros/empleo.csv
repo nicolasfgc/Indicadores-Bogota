@@ -1,0 +1,3291 @@
+fecha,medida,valor,lugar
+2007-03-01,desocupados,1188.3379,13 ciudades
+2007-03-01,fuerza_trabajo,8950.3532,13 ciudades
+2007-03-01,ocupados,7762.0152,13 ciudades
+2007-03-01,pet,13632.595,13 ciudades
+2007-03-01,td,13.277,13 ciudades
+2007-03-01,tgp,65.6541,13 ciudades
+2007-03-01,to,56.9372,13 ciudades
+2007-03-01,desocupados,387.9885,Bogotá
+2007-03-01,fuerza_trabajo,3397.2217,Bogotá
+2007-03-01,ocupados,3009.2332,Bogotá
+2007-03-01,pet,4964.1367,Bogotá
+2007-03-01,td,11.4208,Bogotá
+2007-03-01,tgp,68.4353,Bogotá
+2007-03-01,to,60.6195,Bogotá
+2007-04-01,desocupados,1111.0566,13 ciudades
+2007-04-01,fuerza_trabajo,8992.7657,13 ciudades
+2007-04-01,ocupados,7881.709,13 ciudades
+2007-04-01,pet,13655.1577,13 ciudades
+2007-04-01,td,12.355,13 ciudades
+2007-04-01,tgp,65.8562,13 ciudades
+2007-04-01,to,57.7196,13 ciudades
+2007-04-01,desocupados,347.9356,Bogotá
+2007-04-01,fuerza_trabajo,3380.5009,Bogotá
+2007-04-01,ocupados,3032.5653,Bogotá
+2007-04-01,pet,4973.209,Bogotá
+2007-04-01,td,10.2924,Bogotá
+2007-04-01,tgp,67.9742,Bogotá
+2007-04-01,to,60.978,Bogotá
+2007-05-01,desocupados,1070.7452,13 ciudades
+2007-05-01,fuerza_trabajo,9010.1028,13 ciudades
+2007-05-01,ocupados,7939.3575,13 ciudades
+2007-05-01,pet,13677.3997,13 ciudades
+2007-05-01,td,11.8838,13 ciudades
+2007-05-01,tgp,65.8758,13 ciudades
+2007-05-01,to,58.0473,13 ciudades
+2007-05-01,desocupados,358.0898,Bogotá
+2007-05-01,fuerza_trabajo,3403.1647,Bogotá
+2007-05-01,ocupados,3045.0749,Bogotá
+2007-05-01,pet,4982.1643,Bogotá
+2007-05-01,td,10.5223,Bogotá
+2007-05-01,tgp,68.307,Bogotá
+2007-05-01,to,61.1195,Bogotá
+2007-06-01,desocupados,1044.4082,13 ciudades
+2007-06-01,fuerza_trabajo,9038.5198,13 ciudades
+2007-06-01,ocupados,7994.1116,13 ciudades
+2007-06-01,pet,13700.3087,13 ciudades
+2007-06-01,td,11.5551,13 ciudades
+2007-06-01,tgp,65.9731,13 ciudades
+2007-06-01,to,58.3499,13 ciudades
+2007-06-01,desocupados,365.761,Bogotá
+2007-06-01,fuerza_trabajo,3427.4831,Bogotá
+2007-06-01,ocupados,3061.7221,Bogotá
+2007-06-01,pet,4991.4037,Bogotá
+2007-06-01,td,10.6714,Bogotá
+2007-06-01,tgp,68.6677,Bogotá
+2007-06-01,to,61.3399,Bogotá
+2007-07-01,desocupados,1042.4169,13 ciudades
+2007-07-01,fuerza_trabajo,9084.6259,13 ciudades
+2007-07-01,ocupados,8042.209,13 ciudades
+2007-07-01,pet,13722.8563,13 ciudades
+2007-07-01,td,11.4745,13 ciudades
+2007-07-01,tgp,66.2007,13 ciudades
+2007-07-01,to,58.6045,13 ciudades
+2007-07-01,desocupados,387.9775,Bogotá
+2007-07-01,fuerza_trabajo,3451.183,Bogotá
+2007-07-01,ocupados,3063.2056,Bogotá
+2007-07-01,pet,5000.522,Bogotá
+2007-07-01,td,11.2419,Bogotá
+2007-07-01,tgp,69.0165,Bogotá
+2007-07-01,to,61.2577,Bogotá
+2007-08-01,desocupados,1040.4471,13 ciudades
+2007-08-01,fuerza_trabajo,9067.975,13 ciudades
+2007-08-01,ocupados,8027.5278,13 ciudades
+2007-08-01,pet,13745.5267,13 ciudades
+2007-08-01,td,11.4739,13 ciudades
+2007-08-01,tgp,65.9704,13 ciudades
+2007-08-01,to,58.401,13 ciudades
+2007-08-01,desocupados,379.4978,Bogotá
+2007-08-01,fuerza_trabajo,3417.3214,Bogotá
+2007-08-01,ocupados,3037.8236,Bogotá
+2007-08-01,pet,5009.717,Bogotá
+2007-08-01,td,11.1051,Bogotá
+2007-08-01,tgp,68.2139,Bogotá
+2007-08-01,to,60.6386,Bogotá
+2007-09-01,desocupados,1010.6028,13 ciudades
+2007-09-01,fuerza_trabajo,9115.6416,13 ciudades
+2007-09-01,ocupados,8105.0388,13 ciudades
+2007-09-01,pet,13768.0663,13 ciudades
+2007-09-01,td,11.0865,13 ciudades
+2007-09-01,tgp,66.2086,13 ciudades
+2007-09-01,to,58.8684,13 ciudades
+2007-09-01,desocupados,365.706,Bogotá
+2007-09-01,fuerza_trabajo,3436.2395,Bogotá
+2007-09-01,ocupados,3070.5335,Bogotá
+2007-09-01,pet,5018.8897,Bogotá
+2007-09-01,td,10.6426,Bogotá
+2007-09-01,tgp,68.4661,Bogotá
+2007-09-01,to,61.1795,Bogotá
+2007-10-01,desocupados,987.4201,13 ciudades
+2007-10-01,fuerza_trabajo,9208.9186,13 ciudades
+2007-10-01,ocupados,8221.4985,13 ciudades
+2007-10-01,pet,13790.5093,13 ciudades
+2007-10-01,td,10.7224,13 ciudades
+2007-10-01,tgp,66.7772,13 ciudades
+2007-10-01,to,59.6171,13 ciudades
+2007-10-01,desocupados,353.2108,Bogotá
+2007-10-01,fuerza_trabajo,3456.2258,Bogotá
+2007-10-01,ocupados,3103.015,Bogotá
+2007-10-01,pet,5028.0393,Bogotá
+2007-10-01,td,10.2196,Bogotá
+2007-10-01,tgp,68.739,Bogotá
+2007-10-01,to,61.7142,Bogotá
+2007-11-01,desocupados,916.5784,13 ciudades
+2007-11-01,fuerza_trabajo,9265.369,13 ciudades
+2007-11-01,ocupados,8348.7907,13 ciudades
+2007-11-01,pet,13812.8557,13 ciudades
+2007-11-01,td,9.8925,13 ciudades
+2007-11-01,tgp,67.0779,13 ciudades
+2007-11-01,to,60.4422,13 ciudades
+2007-11-01,desocupados,315.9476,Bogotá
+2007-11-01,fuerza_trabajo,3480.9681,Bogotá
+2007-11-01,ocupados,3165.0205,Bogotá
+2007-11-01,pet,5037.1717,Bogotá
+2007-11-01,td,9.0764,Bogotá
+2007-11-01,tgp,69.1056,Bogotá
+2007-11-01,to,62.8333,Bogotá
+2007-12-01,desocupados,900.585,13 ciudades
+2007-12-01,fuerza_trabajo,9207.7204,13 ciudades
+2007-12-01,ocupados,8307.1353,13 ciudades
+2007-12-01,pet,13834.885,13 ciudades
+2007-12-01,td,9.7808,13 ciudades
+2007-12-01,tgp,66.5544,13 ciudades
+2007-12-01,to,60.0448,13 ciudades
+2007-12-01,desocupados,309.9908,Bogotá
+2007-12-01,fuerza_trabajo,3450.4014,Bogotá
+2007-12-01,ocupados,3140.4106,Bogotá
+2007-12-01,pet,5046.187,Bogotá
+2007-12-01,td,8.9842,Bogotá
+2007-12-01,tgp,68.3764,Bogotá
+2007-12-01,to,62.2333,Bogotá
+2008-01-01,desocupados,961.7104,13 ciudades
+2008-01-01,fuerza_trabajo,9181.1113,13 ciudades
+2008-01-01,ocupados,8219.401,13 ciudades
+2008-01-01,pet,13857.102,13 ciudades
+2008-01-01,td,10.4749,13 ciudades
+2008-01-01,tgp,66.2556,13 ciudades
+2008-01-01,to,59.3154,13 ciudades
+2008-01-01,desocupados,324.4613,Bogotá
+2008-01-01,fuerza_trabajo,3464,Bogotá
+2008-01-01,ocupados,3139.5387,Bogotá
+2008-01-01,pet,5055.29,Bogotá
+2008-01-01,td,9.3667,Bogotá
+2008-01-01,tgp,68.5223,Bogotá
+2008-01-01,to,62.104,Bogotá
+2008-02-01,desocupados,1082.0556,13 ciudades
+2008-02-01,fuerza_trabajo,9218.6556,13 ciudades
+2008-02-01,ocupados,8136.6,13 ciudades
+2008-02-01,pet,13879.2903,13 ciudades
+2008-02-01,td,11.7377,13 ciudades
+2008-02-01,tgp,66.4202,13 ciudades
+2008-02-01,to,58.624,13 ciudades
+2008-02-01,desocupados,380.9556,Bogotá
+2008-02-01,fuerza_trabajo,3513.1979,Bogotá
+2008-02-01,ocupados,3132.2423,Bogotá
+2008-02-01,pet,5064.3797,Bogotá
+2008-02-01,td,10.8436,Bogotá
+2008-02-01,tgp,69.3707,Bogotá
+2008-02-01,to,61.8485,Bogotá
+2008-03-01,desocupados,1154.0582,13 ciudades
+2008-03-01,fuerza_trabajo,9318.1301,13 ciudades
+2008-03-01,ocupados,8164.0719,13 ciudades
+2008-03-01,pet,13901.224,13 ciudades
+2008-03-01,td,12.3851,13 ciudades
+2008-03-01,tgp,67.031,13 ciudades
+2008-03-01,to,58.7292,13 ciudades
+2008-03-01,desocupados,409.412,Bogotá
+2008-03-01,fuerza_trabajo,3598.6775,Bogotá
+2008-03-01,ocupados,3189.2655,Bogotá
+2008-03-01,pet,5073.3637,Bogotá
+2008-03-01,td,11.3767,Bogotá
+2008-03-01,tgp,70.9328,Bogotá
+2008-03-01,to,62.8629,Bogotá
+2008-04-01,desocupados,1130.8963,13 ciudades
+2008-04-01,fuerza_trabajo,9383.8364,13 ciudades
+2008-04-01,ocupados,8252.94,13 ciudades
+2008-04-01,pet,13923.1603,13 ciudades
+2008-04-01,td,12.0515,13 ciudades
+2008-04-01,tgp,67.3973,13 ciudades
+2008-04-01,to,59.2749,13 ciudades
+2008-04-01,desocupados,396.3706,Bogotá
+2008-04-01,fuerza_trabajo,3631.0306,Bogotá
+2008-04-01,ocupados,3234.66,Bogotá
+2008-04-01,pet,5082.342,Bogotá
+2008-04-01,td,10.9162,Bogotá
+2008-04-01,tgp,71.444,Bogotá
+2008-04-01,to,63.6451,Bogotá
+2008-05-01,desocupados,1098.8174,13 ciudades
+2008-05-01,fuerza_trabajo,9374.2507,13 ciudades
+2008-05-01,ocupados,8275.4333,13 ciudades
+2008-05-01,pet,13944.8787,13 ciudades
+2008-05-01,td,11.7217,13 ciudades
+2008-05-01,tgp,67.2236,13 ciudades
+2008-05-01,to,59.3439,13 ciudades
+2008-05-01,desocupados,368.2663,Bogotá
+2008-05-01,fuerza_trabajo,3605.8483,Bogotá
+2008-05-01,ocupados,3237.5819,Bogotá
+2008-05-01,pet,5091.2197,Bogotá
+2008-05-01,td,10.213,Bogotá
+2008-05-01,tgp,70.8248,Bogotá
+2008-05-01,to,63.5915,Bogotá
+2008-06-01,desocupados,1083.4028,13 ciudades
+2008-06-01,fuerza_trabajo,9312.7085,13 ciudades
+2008-06-01,ocupados,8229.3058,13 ciudades
+2008-06-01,pet,13967.129,13 ciudades
+2008-06-01,td,11.6336,13 ciudades
+2008-06-01,tgp,66.6759,13 ciudades
+2008-06-01,to,58.9191,13 ciudades
+2008-06-01,desocupados,346.0156,Bogotá
+2008-06-01,fuerza_trabajo,3525.1067,Bogotá
+2008-06-01,ocupados,3179.0911,Bogotá
+2008-06-01,pet,5100.295,Bogotá
+2008-06-01,td,9.8157,Bogotá
+2008-06-01,tgp,69.1157,Bogotá
+2008-06-01,to,62.3315,Bogotá
+2008-07-01,desocupados,1104.4135,13 ciudades
+2008-07-01,fuerza_trabajo,9348.0963,13 ciudades
+2008-07-01,ocupados,8243.6827,13 ciudades
+2008-07-01,pet,13989.1923,13 ciudades
+2008-07-01,td,11.8143,13 ciudades
+2008-07-01,tgp,66.8237,13 ciudades
+2008-07-01,to,58.9289,13 ciudades
+2008-07-01,desocupados,356.9092,Bogotá
+2008-07-01,fuerza_trabajo,3564.9642,Bogotá
+2008-07-01,ocupados,3208.055,Bogotá
+2008-07-01,pet,5109.2733,Bogotá
+2008-07-01,td,10.0116,Bogotá
+2008-07-01,tgp,69.7744,Bogotá
+2008-07-01,to,62.7889,Bogotá
+2008-08-01,desocupados,1099.0005,13 ciudades
+2008-08-01,fuerza_trabajo,9376.717,13 ciudades
+2008-08-01,ocupados,8277.7165,13 ciudades
+2008-08-01,pet,14011.582,13 ciudades
+2008-08-01,td,11.7205,13 ciudades
+2008-08-01,tgp,66.9212,13 ciudades
+2008-08-01,to,59.0777,13 ciudades
+2008-08-01,desocupados,367.7164,Bogotá
+2008-08-01,fuerza_trabajo,3583.6243,Bogotá
+2008-08-01,ocupados,3215.908,Bogotá
+2008-08-01,pet,5118.355,Bogotá
+2008-08-01,td,10.261,Bogotá
+2008-08-01,tgp,70.0152,Bogotá
+2008-08-01,to,62.8309,Bogotá
+2008-09-01,desocupados,1088.2223,13 ciudades
+2008-09-01,fuerza_trabajo,9445.1926,13 ciudades
+2008-09-01,ocupados,8356.9703,13 ciudades
+2008-09-01,pet,14034.052,13 ciudades
+2008-09-01,td,11.5214,13 ciudades
+2008-09-01,tgp,67.302,13 ciudades
+2008-09-01,to,59.5478,13 ciudades
+2008-09-01,desocupados,364.341,Bogotá
+2008-09-01,fuerza_trabajo,3621.0038,Bogotá
+2008-09-01,ocupados,3256.6628,Bogotá
+2008-09-01,pet,5127.443,Bogotá
+2008-09-01,td,10.0619,Bogotá
+2008-09-01,tgp,70.6201,Bogotá
+2008-09-01,to,63.5144,Bogotá
+2008-10-01,desocupados,1054.4207,13 ciudades
+2008-10-01,fuerza_trabajo,9420.3235,13 ciudades
+2008-10-01,ocupados,8365.9028,13 ciudades
+2008-10-01,pet,14056.602,13 ciudades
+2008-10-01,td,11.193,13 ciudades
+2008-10-01,tgp,67.0171,13 ciudades
+2008-10-01,to,59.5158,13 ciudades
+2008-10-01,desocupados,360.7086,Bogotá
+2008-10-01,fuerza_trabajo,3593.9644,Bogotá
+2008-10-01,ocupados,3233.2558,Bogotá
+2008-10-01,pet,5136.537,Bogotá
+2008-10-01,td,10.0365,Bogotá
+2008-10-01,tgp,69.9686,Bogotá
+2008-10-01,to,62.9462,Bogotá
+2008-11-01,desocupados,1017.4207,13 ciudades
+2008-11-01,fuerza_trabajo,9379.4061,13 ciudades
+2008-11-01,ocupados,8361.9854,13 ciudades
+2008-11-01,pet,14079.2223,13 ciudades
+2008-11-01,td,10.8474,13 ciudades
+2008-11-01,tgp,66.6188,13 ciudades
+2008-11-01,to,59.3924,13 ciudades
+2008-11-01,desocupados,329.5057,Bogotá
+2008-11-01,fuerza_trabajo,3559.9092,Bogotá
+2008-11-01,ocupados,3230.4035,Bogotá
+2008-11-01,pet,5145.6387,Bogotá
+2008-11-01,td,9.256,Bogotá
+2008-11-01,tgp,69.183,Bogotá
+2008-11-01,to,62.7794,Bogotá
+2008-12-01,desocupados,1000.5144,13 ciudades
+2008-12-01,fuerza_trabajo,9348.9503,13 ciudades
+2008-12-01,ocupados,8348.4359,13 ciudades
+2008-12-01,pet,14101.6457,13 ciudades
+2008-12-01,td,10.7019,13 ciudades
+2008-12-01,tgp,66.2969,13 ciudades
+2008-12-01,to,59.2019,13 ciudades
+2008-12-01,desocupados,322.8208,Bogotá
+2008-12-01,fuerza_trabajo,3559.1799,Bogotá
+2008-12-01,ocupados,3236.3591,Bogotá
+2008-12-01,pet,5154.647,Bogotá
+2008-12-01,td,9.0701,Bogotá
+2008-12-01,tgp,69.048,Bogotá
+2008-12-01,to,62.7853,Bogotá
+2009-01-01,desocupados,1127.9448,13 ciudades
+2009-01-01,fuerza_trabajo,9332.5432,13 ciudades
+2009-01-01,ocupados,8204.5984,13 ciudades
+2009-01-01,pet,14124.3673,13 ciudades
+2009-01-01,td,12.0861,13 ciudades
+2009-01-01,tgp,66.0741,13 ciudades
+2009-01-01,to,58.0883,13 ciudades
+2009-01-01,desocupados,355.9233,Bogotá
+2009-01-01,fuerza_trabajo,3544.6699,Bogotá
+2009-01-01,ocupados,3188.7466,Bogotá
+2009-01-01,pet,5163.7617,Bogotá
+2009-01-01,td,10.0411,Bogotá
+2009-01-01,tgp,68.6451,Bogotá
+2009-01-01,to,61.7524,Bogotá
+2009-02-01,desocupados,1250.2949,13 ciudades
+2009-02-01,fuerza_trabajo,9472.0545,13 ciudades
+2009-02-01,ocupados,8221.7596,13 ciudades
+2009-02-01,pet,14147.127,13 ciudades
+2009-02-01,td,13.1998,13 ciudades
+2009-02-01,tgp,66.9539,13 ciudades
+2009-02-01,to,58.1161,13 ciudades
+2009-02-01,desocupados,412.7631,Bogotá
+2009-02-01,fuerza_trabajo,3621.0045,Bogotá
+2009-02-01,ocupados,3208.2414,Bogotá
+2009-02-01,pet,5172.8823,Bogotá
+2009-02-01,td,11.3991,Bogotá
+2009-02-01,tgp,69.9997,Bogotá
+2009-02-01,to,62.0204,Bogotá
+2009-03-01,desocupados,1352.3221,13 ciudades
+2009-03-01,fuerza_trabajo,9611.9499,13 ciudades
+2009-03-01,ocupados,8259.6278,13 ciudades
+2009-03-01,pet,14169.4227,13 ciudades
+2009-03-01,td,14.0692,13 ciudades
+2009-03-01,tgp,67.8359,13 ciudades
+2009-03-01,to,58.2919,13 ciudades
+2009-03-01,desocupados,457.8341,Bogotá
+2009-03-01,fuerza_trabajo,3662.4963,Bogotá
+2009-03-01,ocupados,3204.6622,Bogotá
+2009-03-01,pet,5181.81,Bogotá
+2009-03-01,td,12.5006,Bogotá
+2009-03-01,tgp,70.6799,Bogotá
+2009-03-01,to,61.8445,Bogotá
+2009-04-01,desocupados,1305.0787,13 ciudades
+2009-04-01,fuerza_trabajo,9749.3068,13 ciudades
+2009-04-01,ocupados,8444.228,13 ciudades
+2009-04-01,pet,14191.735,13 ciudades
+2009-04-01,td,13.3864,13 ciudades
+2009-04-01,tgp,68.6971,13 ciudades
+2009-04-01,to,59.501,13 ciudades
+2009-04-01,desocupados,439.5257,Bogotá
+2009-04-01,fuerza_trabajo,3695.655,Bogotá
+2009-04-01,ocupados,3256.1293,Bogotá
+2009-04-01,pet,5190.7453,Bogotá
+2009-04-01,td,11.893,Bogotá
+2009-04-01,tgp,71.197,Bogotá
+2009-04-01,to,62.7295,Bogotá
+2009-05-01,desocupados,1268.0295,13 ciudades
+2009-05-01,fuerza_trabajo,9754.6962,13 ciudades
+2009-05-01,ocupados,8486.6667,13 ciudades
+2009-05-01,pet,14213.795,13 ciudades
+2009-05-01,td,12.9992,13 ciudades
+2009-05-01,tgp,68.6284,13 ciudades
+2009-05-01,to,59.7073,13 ciudades
+2009-05-01,desocupados,428.2612,Bogotá
+2009-05-01,fuerza_trabajo,3674.0811,Bogotá
+2009-05-01,ocupados,3245.8199,Bogotá
+2009-05-01,pet,5199.587,Bogotá
+2009-05-01,td,11.6563,Bogotá
+2009-05-01,tgp,70.661,Bogotá
+2009-05-01,to,62.4246,Bogotá
+2009-06-01,desocupados,1266.0466,13 ciudades
+2009-06-01,fuerza_trabajo,9816.5115,13 ciudades
+2009-06-01,ocupados,8550.4649,13 ciudades
+2009-06-01,pet,14236.604,13 ciudades
+2009-06-01,td,12.8971,13 ciudades
+2009-06-01,tgp,68.9526,13 ciudades
+2009-06-01,to,60.0597,13 ciudades
+2009-06-01,desocupados,420.1755,Bogotá
+2009-06-01,fuerza_trabajo,3694.4433,Bogotá
+2009-06-01,ocupados,3274.2678,Bogotá
+2009-06-01,pet,5208.7347,Bogotá
+2009-06-01,td,11.3732,Bogotá
+2009-06-01,tgp,70.9278,Bogotá
+2009-06-01,to,62.8611,Bogotá
+2009-07-01,desocupados,1273.6699,13 ciudades
+2009-07-01,fuerza_trabajo,9873.4138,13 ciudades
+2009-07-01,ocupados,8599.7439,13 ciudades
+2009-07-01,pet,14259.1437,13 ciudades
+2009-07-01,td,12.9,13 ciudades
+2009-07-01,tgp,69.2427,13 ciudades
+2009-07-01,to,60.3104,13 ciudades
+2009-07-01,desocupados,429.8119,Bogotá
+2009-07-01,fuerza_trabajo,3731.1551,Bogotá
+2009-07-01,ocupados,3301.3432,Bogotá
+2009-07-01,pet,5217.788,Bogotá
+2009-07-01,td,11.5195,Bogotá
+2009-07-01,tgp,71.5084,Bogotá
+2009-07-01,to,63.2709,Bogotá
+2009-08-01,desocupados,1297.5974,13 ciudades
+2009-08-01,fuerza_trabajo,9879.5643,13 ciudades
+2009-08-01,ocupados,8581.9669,13 ciudades
+2009-08-01,pet,14281.9163,13 ciudades
+2009-08-01,td,13.1342,13 ciudades
+2009-08-01,tgp,69.1753,13 ciudades
+2009-08-01,to,60.0897,13 ciudades
+2009-08-01,desocupados,433.7545,Bogotá
+2009-08-01,fuerza_trabajo,3744.5031,Bogotá
+2009-08-01,ocupados,3310.7486,Bogotá
+2009-08-01,pet,5226.9463,Bogotá
+2009-08-01,td,11.5838,Bogotá
+2009-08-01,tgp,71.6384,Bogotá
+2009-08-01,to,63.34,Bogotá
+2009-09-01,desocupados,1290.1292,13 ciudades
+2009-09-01,fuerza_trabajo,9860.6038,13 ciudades
+2009-09-01,ocupados,8570.4746,13 ciudades
+2009-09-01,pet,14304.6547,13 ciudades
+2009-09-01,td,13.0837,13 ciudades
+2009-09-01,tgp,68.9328,13 ciudades
+2009-09-01,to,59.9139,13 ciudades
+2009-09-01,desocupados,430.5216,Bogotá
+2009-09-01,fuerza_trabajo,3734.8795,Bogotá
+2009-09-01,ocupados,3304.3579,Bogotá
+2009-09-01,pet,5236.1093,Bogotá
+2009-09-01,td,11.5271,Bogotá
+2009-09-01,tgp,71.3293,Bogotá
+2009-09-01,to,63.1071,Bogotá
+2009-10-01,desocupados,1278.5782,13 ciudades
+2009-10-01,fuerza_trabajo,9877.8418,13 ciudades
+2009-10-01,ocupados,8599.2636,13 ciudades
+2009-10-01,pet,14327.3743,13 ciudades
+2009-10-01,td,12.9439,13 ciudades
+2009-10-01,tgp,68.9438,13 ciudades
+2009-10-01,to,60.0198,13 ciudades
+2009-10-01,desocupados,427.3189,Bogotá
+2009-10-01,fuerza_trabajo,3732.1214,Bogotá
+2009-10-01,ocupados,3304.8025,Bogotá
+2009-10-01,pet,5245.2733,Bogotá
+2009-10-01,td,11.4498,Bogotá
+2009-10-01,tgp,71.1521,Bogotá
+2009-10-01,to,63.0053,Bogotá
+2009-11-01,desocupados,1257.6778,13 ciudades
+2009-11-01,fuerza_trabajo,9968.0462,13 ciudades
+2009-11-01,ocupados,8710.3684,13 ciudades
+2009-11-01,pet,14350.0547,13 ciudades
+2009-11-01,td,12.6171,13 ciudades
+2009-11-01,tgp,69.4635,13 ciudades
+2009-11-01,to,60.6992,13 ciudades
+2009-11-01,desocupados,422.1231,Bogotá
+2009-11-01,fuerza_trabajo,3760.6153,Bogotá
+2009-11-01,ocupados,3338.4922,Bogotá
+2009-11-01,pet,5254.4343,Bogotá
+2009-11-01,td,11.2248,Bogotá
+2009-11-01,tgp,71.5703,Bogotá
+2009-11-01,to,63.5367,Bogotá
+2009-12-01,desocupados,1244.1087,13 ciudades
+2009-12-01,fuerza_trabajo,10040.1609,13 ciudades
+2009-12-01,ocupados,8796.0522,13 ciudades
+2009-12-01,pet,14372.4563,13 ciudades
+2009-12-01,td,12.3913,13 ciudades
+2009-12-01,tgp,69.857,13 ciudades
+2009-12-01,to,61.2008,13 ciudades
+2009-12-01,desocupados,425.1314,Bogotá
+2009-12-01,fuerza_trabajo,3812.3335,Bogotá
+2009-12-01,ocupados,3387.2021,Bogotá
+2009-12-01,pet,5263.488,Bogotá
+2009-12-01,td,11.1515,Bogotá
+2009-12-01,tgp,72.4298,Bogotá
+2009-12-01,to,64.3528,Bogotá
+2010-01-01,desocupados,1339.7775,13 ciudades
+2010-01-01,fuerza_trabajo,10019.9541,13 ciudades
+2010-01-01,ocupados,8680.177,13 ciudades
+2010-01-01,pet,14395.061,13 ciudades
+2010-01-01,td,13.3711,13 ciudades
+2010-01-01,tgp,69.6069,13 ciudades
+2010-01-01,to,60.2997,13 ciudades
+2010-01-01,desocupados,473.1414,Bogotá
+2010-01-01,fuerza_trabajo,3822.2378,Bogotá
+2010-01-01,ocupados,3349.0968,Bogotá
+2010-01-01,pet,5272.6293,Bogotá
+2010-01-01,td,12.3786,Bogotá
+2010-01-01,tgp,72.4921,Bogotá
+2010-01-01,to,63.5185,Bogotá
+2010-02-01,desocupados,1384.1455,13 ciudades
+2010-02-01,fuerza_trabajo,10010.2664,13 ciudades
+2010-02-01,ocupados,8626.1212,13 ciudades
+2010-02-01,pet,14417.6277,13 ciudades
+2010-02-01,td,13.8273,13 ciudades
+2010-02-01,tgp,69.4307,13 ciudades
+2010-02-01,to,59.8304,13 ciudades
+2010-02-01,desocupados,496.6139,Bogotá
+2010-02-01,fuerza_trabajo,3829.4035,Bogotá
+2010-02-01,ocupados,3332.79,Bogotá
+2010-02-01,pet,5281.756,Bogotá
+2010-02-01,td,12.9684,Bogotá
+2010-02-01,tgp,72.5025,Bogotá
+2010-02-01,to,63.1,Bogotá
+2010-03-01,desocupados,1387.887,13 ciudades
+2010-03-01,fuerza_trabajo,9982.5107,13 ciudades
+2010-03-01,ocupados,8594.625,13 ciudades
+2010-03-01,pet,14439.6633,13 ciudades
+2010-03-01,td,13.9032,13 ciudades
+2010-03-01,tgp,69.1326,13 ciudades
+2010-03-01,to,59.521,13 ciudades
+2010-03-01,desocupados,491.9837,Bogotá
+2010-03-01,fuerza_trabajo,3794.081,Bogotá
+2010-03-01,ocupados,3302.0977,Bogotá
+2010-03-01,pet,5290.6667,Bogotá
+2010-03-01,td,12.9671,Bogotá
+2010-03-01,tgp,71.7127,Bogotá
+2010-03-01,to,62.4136,Bogotá
+2010-04-01,desocupados,1291.5437,13 ciudades
+2010-04-01,fuerza_trabajo,9997.6287,13 ciudades
+2010-04-01,ocupados,8706.086,13 ciudades
+2010-04-01,pet,14461.6593,13 ciudades
+2010-04-01,td,12.9185,13 ciudades
+2010-04-01,tgp,69.132,13 ciudades
+2010-04-01,to,60.2012,13 ciudades
+2010-04-01,desocupados,435.465,Bogotá
+2010-04-01,fuerza_trabajo,3791.909,Bogotá
+2010-04-01,ocupados,3356.444,Bogotá
+2010-04-01,pet,5299.554,Bogotá
+2010-04-01,td,11.4841,Bogotá
+2010-04-01,tgp,71.5515,Bogotá
+2010-04-01,to,63.3345,Bogotá
+2010-05-01,desocupados,1268.094,13 ciudades
+2010-05-01,fuerza_trabajo,9995.0543,13 ciudades
+2010-05-01,ocupados,8726.96,13 ciudades
+2010-05-01,pet,14483.3747,13 ciudades
+2010-05-01,td,12.6872,13 ciudades
+2010-05-01,tgp,69.0105,13 ciudades
+2010-05-01,to,60.255,13 ciudades
+2010-05-01,desocupados,424.2347,Bogotá
+2010-05-01,fuerza_trabajo,3801.3787,Bogotá
+2010-05-01,ocupados,3377.144,Bogotá
+2010-05-01,pet,5308.318,Bogotá
+2010-05-01,td,11.16,Bogotá
+2010-05-01,tgp,71.6117,Bogotá
+2010-05-01,to,63.6199,Bogotá
+2010-06-01,desocupados,1290.1413,13 ciudades
+2010-06-01,fuerza_trabajo,10050.4077,13 ciudades
+2010-06-01,ocupados,8760.265,13 ciudades
+2010-06-01,pet,14505.7727,13 ciudades
+2010-06-01,td,12.8367,13 ciudades
+2010-06-01,tgp,69.2856,13 ciudades
+2010-06-01,to,60.3916,13 ciudades
+2010-06-01,desocupados,437.759,Bogotá
+2010-06-01,fuerza_trabajo,3835.8397,Bogotá
+2010-06-01,ocupados,3398.0807,Bogotá
+2010-06-01,pet,5317.3477,Bogotá
+2010-06-01,td,11.4123,Bogotá
+2010-06-01,tgp,72.1382,Bogotá
+2010-06-01,to,63.9056,Bogotá
+2010-07-01,desocupados,1330.137,13 ciudades
+2010-07-01,fuerza_trabajo,10117.5207,13 ciudades
+2010-07-01,ocupados,8787.3823,13 ciudades
+2010-07-01,pet,14527.874,13 ciudades
+2010-07-01,td,13.1469,13 ciudades
+2010-07-01,tgp,69.6421,13 ciudades
+2010-07-01,to,60.4864,13 ciudades
+2010-07-01,desocupados,455.9837,Bogotá
+2010-07-01,fuerza_trabajo,3868.3657,Bogotá
+2010-07-01,ocupados,3412.382,Bogotá
+2010-07-01,pet,5326.245,Bogotá
+2010-07-01,td,11.7875,Bogotá
+2010-07-01,tgp,72.6284,Bogotá
+2010-07-01,to,64.0673,Bogotá
+2010-08-01,desocupados,1314.6687,13 ciudades
+2010-08-01,fuerza_trabajo,10150.1337,13 ciudades
+2010-08-01,ocupados,8835.4663,13 ciudades
+2010-08-01,pet,14550.1657,13 ciudades
+2010-08-01,td,12.9522,13 ciudades
+2010-08-01,tgp,69.7596,13 ciudades
+2010-08-01,to,60.7242,13 ciudades
+2010-08-01,desocupados,428.069,Bogotá
+2010-08-01,fuerza_trabajo,3878.2327,Bogotá
+2010-08-01,ocupados,3450.1637,Bogotá
+2010-08-01,pet,5335.2,Bogotá
+2010-08-01,td,11.0377,Bogotá
+2010-08-01,tgp,72.6914,Bogotá
+2010-08-01,to,64.6679,Bogotá
+2010-09-01,desocupados,1272.4127,13 ciudades
+2010-09-01,fuerza_trabajo,10190.7037,13 ciudades
+2010-09-01,ocupados,8918.292,13 ciudades
+2010-09-01,pet,14572.3963,13 ciudades
+2010-09-01,td,12.486,13 ciudades
+2010-09-01,tgp,69.9316,13 ciudades
+2010-09-01,to,61.1999,13 ciudades
+2010-09-01,desocupados,404.3643,Bogotá
+2010-09-01,fuerza_trabajo,3899.6233,Bogotá
+2010-09-01,ocupados,3495.259,Bogotá
+2010-09-01,pet,5344.1123,Bogotá
+2010-09-01,td,10.3693,Bogotá
+2010-09-01,tgp,72.9705,Bogotá
+2010-09-01,to,65.4039,Bogotá
+2010-10-01,desocupados,1199.8593,13 ciudades
+2010-10-01,fuerza_trabajo,10189.503,13 ciudades
+2010-10-01,ocupados,8989.6433,13 ciudades
+2010-10-01,pet,14594.5697,13 ciudades
+2010-10-01,td,11.7754,13 ciudades
+2010-10-01,tgp,69.8171,13 ciudades
+2010-10-01,to,61.5958,13 ciudades
+2010-10-01,desocupados,362.3807,Bogotá
+2010-10-01,fuerza_trabajo,3930.7033,Bogotá
+2010-10-01,ocupados,3568.3227,Bogotá
+2010-10-01,pet,5352.9807,Bogotá
+2010-10-01,td,9.2192,Bogotá
+2010-10-01,tgp,73.4302,Bogotá
+2010-10-01,to,66.6605,Bogotá
+2010-11-01,desocupados,1154.4833,13 ciudades
+2010-11-01,fuerza_trabajo,10268.5087,13 ciudades
+2010-11-01,ocupados,9114.024,13 ciudades
+2010-11-01,pet,14616.6653,13 ciudades
+2010-11-01,td,11.243,13 ciudades
+2010-11-01,tgp,70.2521,13 ciudades
+2010-11-01,to,62.3536,13 ciudades
+2010-11-01,desocupados,347.652,Bogotá
+2010-11-01,fuerza_trabajo,3981.3507,Bogotá
+2010-11-01,ocupados,3633.699,Bogotá
+2010-11-01,pet,5361.7987,Bogotá
+2010-11-01,td,8.732,Bogotá
+2010-11-01,tgp,74.254,Bogotá
+2010-11-01,to,67.7702,Bogotá
+2010-12-01,desocupados,1150.2593,13 ciudades
+2010-12-01,fuerza_trabajo,10271.7263,13 ciudades
+2010-12-01,ocupados,9121.4657,13 ciudades
+2010-12-01,pet,14638.4573,13 ciudades
+2010-12-01,td,11.1983,13 ciudades
+2010-12-01,tgp,70.1695,13 ciudades
+2010-12-01,to,62.3117,13 ciudades
+2010-12-01,desocupados,349.6933,Bogotá
+2010-12-01,fuerza_trabajo,4020.2223,Bogotá
+2010-12-01,ocupados,3670.5293,Bogotá
+2010-12-01,pet,5370.4683,Bogotá
+2010-12-01,td,8.6984,Bogotá
+2010-12-01,tgp,74.8579,Bogotá
+2010-12-01,to,68.3465,Bogotá
+2011-01-01,desocupados,1266.8847,13 ciudades
+2011-01-01,fuerza_trabajo,10257.9537,13 ciudades
+2011-01-01,ocupados,8991.0687,13 ciudades
+2011-01-01,pet,14660.401,13 ciudades
+2011-01-01,td,12.3503,13 ciudades
+2011-01-01,tgp,69.9705,13 ciudades
+2011-01-01,to,61.3289,13 ciudades
+2011-01-01,desocupados,399.3407,Bogotá
+2011-01-01,fuerza_trabajo,4018.2327,Bogotá
+2011-01-01,ocupados,3618.8923,Bogotá
+2011-01-01,pet,5379.1743,Bogotá
+2011-01-01,td,9.9382,Bogotá
+2011-01-01,tgp,74.6998,Bogotá
+2011-01-01,to,67.276,Bogotá
+2011-02-01,desocupados,1352.299,13 ciudades
+2011-02-01,fuerza_trabajo,10229.9337,13 ciudades
+2011-02-01,ocupados,8877.635,13 ciudades
+2011-02-01,pet,14682.2567,13 ciudades
+2011-02-01,td,13.219,13 ciudades
+2011-02-01,tgp,69.6755,13 ciudades
+2011-02-01,to,60.4651,13 ciudades
+2011-02-01,desocupados,453.0843,Bogotá
+2011-02-01,fuerza_trabajo,4001.7247,Bogotá
+2011-02-01,ocupados,3548.6403,Bogotá
+2011-02-01,pet,5387.8183,Bogotá
+2011-02-01,td,11.3222,Bogotá
+2011-02-01,tgp,74.2736,Bogotá
+2011-02-01,to,65.8641,Bogotá
+2011-03-01,desocupados,1381.4167,13 ciudades
+2011-03-01,fuerza_trabajo,10227.0217,13 ciudades
+2011-03-01,ocupados,8845.606,13 ciudades
+2011-03-01,pet,14703.544,13 ciudades
+2011-03-01,td,13.5075,13 ciudades
+2011-03-01,tgp,69.5548,13 ciudades
+2011-03-01,to,60.1597,13 ciudades
+2011-03-01,desocupados,471.0297,Bogotá
+2011-03-01,fuerza_trabajo,3992.942,Bogotá
+2011-03-01,ocupados,3521.9123,Bogotá
+2011-03-01,pet,5396.2123,Bogotá
+2011-03-01,td,11.7966,Bogotá
+2011-03-01,tgp,73.9953,Bogotá
+2011-03-01,to,65.2664,Bogotá
+2011-04-01,desocupados,1282.4517,13 ciudades
+2011-04-01,fuerza_trabajo,10244.479,13 ciudades
+2011-04-01,ocupados,8962.028,13 ciudades
+2011-04-01,pet,14724.733,13 ciudades
+2011-04-01,td,12.5185,13 ciudades
+2011-04-01,tgp,69.5733,13 ciudades
+2011-04-01,to,60.8638,13 ciudades
+2011-04-01,desocupados,437.6983,Bogotá
+2011-04-01,fuerza_trabajo,3991.5647,Bogotá
+2011-04-01,ocupados,3553.8663,Bogotá
+2011-04-01,pet,5404.5383,Bogotá
+2011-04-01,td,10.9656,Bogotá
+2011-04-01,tgp,73.8558,Bogotá
+2011-04-01,to,65.7571,Bogotá
+2011-05-01,desocupados,1211.151,13 ciudades
+2011-05-01,fuerza_trabajo,10262.7237,13 ciudades
+2011-05-01,ocupados,9051.5727,13 ciudades
+2011-05-01,pet,14745.59,13 ciudades
+2011-05-01,td,11.8015,13 ciudades
+2011-05-01,tgp,69.5986,13 ciudades
+2011-05-01,to,61.3849,13 ciudades
+2011-05-01,desocupados,398.882,Bogotá
+2011-05-01,fuerza_trabajo,3997.314,Bogotá
+2011-05-01,ocupados,3598.4323,Bogotá
+2011-05-01,pet,5412.701,Bogotá
+2011-05-01,td,9.9788,Bogotá
+2011-05-01,tgp,73.8506,Bogotá
+2011-05-01,to,66.4813,Bogotá
+2011-06-01,desocupados,1203.979,13 ciudades
+2011-06-01,fuerza_trabajo,10310.7607,13 ciudades
+2011-06-01,ocupados,9106.7813,13 ciudades
+2011-06-01,pet,14767.025,13 ciudades
+2011-06-01,td,11.6769,13 ciudades
+2011-06-01,tgp,69.8229,13 ciudades
+2011-06-01,to,61.6697,13 ciudades
+2011-06-01,desocupados,391.0227,Bogotá
+2011-06-01,fuerza_trabajo,4031.109,Bogotá
+2011-06-01,ocupados,3640.0867,Bogotá
+2011-06-01,pet,5421.064,Bogotá
+2011-06-01,td,9.7001,Bogotá
+2011-06-01,tgp,74.3601,Bogotá
+2011-06-01,to,67.1471,Bogotá
+2011-07-01,desocupados,1195.3207,13 ciudades
+2011-07-01,fuerza_trabajo,10364.512,13 ciudades
+2011-07-01,ocupados,9169.1923,13 ciudades
+2011-07-01,pet,14788.1227,13 ciudades
+2011-07-01,td,11.5328,13 ciudades
+2011-07-01,tgp,70.0867,13 ciudades
+2011-07-01,to,62.0038,13 ciudades
+2011-07-01,desocupados,394.9683,Bogotá
+2011-07-01,fuerza_trabajo,4076.0583,Bogotá
+2011-07-01,ocupados,3681.0907,Bogotá
+2011-07-01,pet,5429.2583,Bogotá
+2011-07-01,td,9.69,Bogotá
+2011-07-01,tgp,75.0758,Bogotá
+2011-07-01,to,67.801,Bogotá
+2011-08-01,desocupados,1170.5543,13 ciudades
+2011-08-01,fuerza_trabajo,10345.8643,13 ciudades
+2011-08-01,ocupados,9175.3107,13 ciudades
+2011-08-01,pet,14809.314,13 ciudades
+2011-08-01,td,11.3142,13 ciudades
+2011-08-01,tgp,69.8605,13 ciudades
+2011-08-01,to,61.9564,13 ciudades
+2011-08-01,desocupados,379.2993,Bogotá
+2011-08-01,fuerza_trabajo,4078.011,Bogotá
+2011-08-01,ocupados,3698.712,Bogotá
+2011-08-01,pet,5437.4593,Bogotá
+2011-08-01,td,9.3011,Bogotá
+2011-08-01,tgp,74.9985,Bogotá
+2011-08-01,to,68.0228,Bogotá
+2011-09-01,desocupados,1119.3763,13 ciudades
+2011-09-01,fuerza_trabajo,10386.65,13 ciudades
+2011-09-01,ocupados,9267.2757,13 ciudades
+2011-09-01,pet,14830.3867,13 ciudades
+2011-09-01,td,10.7771,13 ciudades
+2011-09-01,tgp,70.0363,13 ciudades
+2011-09-01,to,62.4884,13 ciudades
+2011-09-01,desocupados,342.8433,Bogotá
+2011-09-01,fuerza_trabajo,4090.8377,Bogotá
+2011-09-01,ocupados,3747.9947,Bogotá
+2011-09-01,pet,5445.5737,Bogotá
+2011-09-01,td,8.3808,Bogotá
+2011-09-01,tgp,75.1223,Bogotá
+2011-09-01,to,68.8264,Bogotá
+2011-10-01,desocupados,1096.7213,13 ciudades
+2011-10-01,fuerza_trabajo,10494.3733,13 ciudades
+2011-10-01,ocupados,9397.6527,13 ciudades
+2011-10-01,pet,14851.3207,13 ciudades
+2011-10-01,td,10.4506,13 ciudades
+2011-10-01,tgp,70.6629,13 ciudades
+2011-10-01,to,63.2782,13 ciudades
+2011-10-01,desocupados,330.0157,Bogotá
+2011-10-01,fuerza_trabajo,4117.5037,Bogotá
+2011-10-01,ocupados,3787.488,Bogotá
+2011-10-01,pet,5453.602,Bogotá
+2011-10-01,td,8.0149,Bogotá
+2011-10-01,tgp,75.5006,Bogotá
+2011-10-01,to,69.4493,Bogotá
+2011-11-01,desocupados,1104.205,13 ciudades
+2011-11-01,fuerza_trabajo,10601.844,13 ciudades
+2011-11-01,ocupados,9497.64,13 ciudades
+2011-11-01,pet,14872.1277,13 ciudades
+2011-11-01,td,10.4152,13 ciudades
+2011-11-01,tgp,71.2867,13 ciudades
+2011-11-01,to,63.862,13 ciudades
+2011-11-01,desocupados,332.2647,Bogotá
+2011-11-01,fuerza_trabajo,4153.0377,Bogotá
+2011-11-01,ocupados,3820.773,Bogotá
+2011-11-01,pet,5461.5417,Bogotá
+2011-11-01,td,8.0005,Bogotá
+2011-11-01,tgp,76.0415,Bogotá
+2011-11-01,to,69.9578,Bogotá
+2011-12-01,desocupados,1112.207,13 ciudades
+2011-12-01,fuerza_trabajo,10607.2317,13 ciudades
+2011-12-01,ocupados,9495.024,13 ciudades
+2011-12-01,pet,14892.5823,13 ciudades
+2011-12-01,td,10.4854,13 ciudades
+2011-12-01,tgp,71.2249,13 ciudades
+2011-12-01,to,63.7567,13 ciudades
+2011-12-01,desocupados,362.415,Bogotá
+2011-12-01,fuerza_trabajo,4153.4683,Bogotá
+2011-12-01,ocupados,3791.0533,Bogotá
+2011-12-01,pet,5469.3107,Bogotá
+2011-12-01,td,8.7256,Bogotá
+2011-12-01,tgp,75.9413,Bogotá
+2011-12-01,to,69.315,Bogotá
+2012-01-01,desocupados,1210.3767,13 ciudades
+2012-01-01,fuerza_trabajo,10664.8777,13 ciudades
+2012-01-01,ocupados,9454.501,13 ciudades
+2012-01-01,pet,15149.1817,13 ciudades
+2012-01-01,td,11.3492,13 ciudades
+2012-01-01,tgp,70.399,13 ciudades
+2012-01-01,to,62.4093,13 ciudades
+2012-01-01,desocupados,406.9507,Bogotá
+2012-01-01,fuerza_trabajo,4187.409,Bogotá
+2012-01-01,ocupados,3780.458,Bogotá
+2012-01-01,pet,5563.09,Bogotá
+2012-01-01,td,9.7184,Bogotá
+2012-01-01,tgp,75.2713,Bogotá
+2012-01-01,to,67.9561,Bogotá
+2012-02-01,desocupados,1277.504,13 ciudades
+2012-02-01,fuerza_trabajo,10436.1967,13 ciudades
+2012-02-01,ocupados,9158.6923,13 ciudades
+2012-02-01,pet,14933.5583,13 ciudades
+2012-02-01,td,12.2411,13 ciudades
+2012-02-01,tgp,69.8842,13 ciudades
+2012-02-01,to,61.3296,13 ciudades
+2012-02-01,desocupados,450.9907,Bogotá
+2012-02-01,fuerza_trabajo,4095.4297,Bogotá
+2012-02-01,ocupados,3644.439,Bogotá
+2012-02-01,pet,5484.759,Bogotá
+2012-02-01,td,11.012,Bogotá
+2012-02-01,tgp,74.6693,Bogotá
+2012-02-01,to,66.4467,Bogotá
+2012-03-01,desocupados,1305.395,13 ciudades
+2012-03-01,fuerza_trabajo,10463.4847,13 ciudades
+2012-03-01,ocupados,9158.09,13 ciudades
+2012-03-01,pet,14953.6463,13 ciudades
+2012-03-01,td,12.4757,13 ciudades
+2012-03-01,tgp,69.9728,13 ciudades
+2012-03-01,to,61.2432,13 ciudades
+2012-03-01,desocupados,446.0407,Bogotá
+2012-03-01,fuerza_trabajo,4113.977,Bogotá
+2012-03-01,ocupados,3667.9363,Bogotá
+2012-03-01,pet,5492.272,Bogotá
+2012-03-01,td,10.8421,Bogotá
+2012-03-01,tgp,74.9048,Bogotá
+2012-03-01,to,66.7836,Bogotá
+2012-04-01,desocupados,1238.8187,13 ciudades
+2012-04-01,fuerza_trabajo,10481.1367,13 ciudades
+2012-04-01,ocupados,9242.3177,13 ciudades
+2012-04-01,pet,14973.6173,13 ciudades
+2012-04-01,td,11.8195,13 ciudades
+2012-04-01,tgp,69.9974,13 ciudades
+2012-04-01,to,61.724,13 ciudades
+2012-04-01,desocupados,403.933,Bogotá
+2012-04-01,fuerza_trabajo,4110.822,Bogotá
+2012-04-01,ocupados,3706.889,Bogotá
+2012-04-01,pet,5499.6967,Bogotá
+2012-04-01,td,9.8261,Bogotá
+2012-04-01,tgp,74.7463,Bogotá
+2012-04-01,to,67.4017,Bogotá
+2012-05-01,desocupados,1231.551,13 ciudades
+2012-05-01,fuerza_trabajo,10594.7137,13 ciudades
+2012-05-01,ocupados,9363.163,13 ciudades
+2012-05-01,pet,14993.2453,13 ciudades
+2012-05-01,td,11.6242,13 ciudades
+2012-05-01,tgp,70.6632,13 ciudades
+2012-05-01,to,62.4492,13 ciudades
+2012-05-01,desocupados,401.849,Bogotá
+2012-05-01,fuerza_trabajo,4153.3103,Bogotá
+2012-05-01,ocupados,3751.4617,Bogotá
+2012-05-01,pet,5506.955,Bogotá
+2012-05-01,td,9.6754,Bogotá
+2012-05-01,tgp,75.4194,Bogotá
+2012-05-01,to,68.1223,Bogotá
+2012-06-01,desocupados,1245.9113,13 ciudades
+2012-06-01,fuerza_trabajo,10627.711,13 ciudades
+2012-06-01,ocupados,9381.7993,13 ciudades
+2012-06-01,pet,15013.1837,13 ciudades
+2012-06-01,td,11.7232,13 ciudades
+2012-06-01,tgp,70.7892,13 ciudades
+2012-06-01,to,62.4904,13 ciudades
+2012-06-01,desocupados,411.131,Bogotá
+2012-06-01,fuerza_trabajo,4172.2287,Bogotá
+2012-06-01,ocupados,3761.098,Bogotá
+2012-06-01,pet,5514.2887,Bogotá
+2012-06-01,td,9.854,Bogotá
+2012-06-01,tgp,75.6621,Bogotá
+2012-06-01,to,68.2064,Bogotá
+2012-07-01,desocupados,1263.2727,13 ciudades
+2012-07-01,fuerza_trabajo,10713.0207,13 ciudades
+2012-07-01,ocupados,9449.749,13 ciudades
+2012-07-01,pet,15032.7923,13 ciudades
+2012-07-01,td,11.7919,13 ciudades
+2012-07-01,tgp,71.2643,13 ciudades
+2012-07-01,to,62.8609,13 ciudades
+2012-07-01,desocupados,440.7113,Bogotá
+2012-07-01,fuerza_trabajo,4226.639,Bogotá
+2012-07-01,ocupados,3785.9283,Bogotá
+2012-07-01,pet,5521.457,Bogotá
+2012-07-01,td,10.427,Bogotá
+2012-07-01,tgp,76.5493,Bogotá
+2012-07-01,to,68.5676,Bogotá
+2012-08-01,desocupados,1215.4893,13 ciudades
+2012-08-01,fuerza_trabajo,10704.6207,13 ciudades
+2012-08-01,ocupados,9489.1327,13 ciudades
+2012-08-01,pet,15052.4967,13 ciudades
+2012-08-01,td,11.3548,13 ciudades
+2012-08-01,tgp,71.1153,13 ciudades
+2012-08-01,to,63.0403,13 ciudades
+2012-08-01,desocupados,414.1033,Bogotá
+2012-08-01,fuerza_trabajo,4227.8683,Bogotá
+2012-08-01,ocupados,3813.7653,Bogotá
+2012-08-01,pet,5528.6187,Bogotá
+2012-08-01,td,9.7946,Bogotá
+2012-08-01,tgp,76.4724,Bogotá
+2012-08-01,to,68.9822,Bogotá
+2012-09-01,desocupados,1187.7723,13 ciudades
+2012-09-01,fuerza_trabajo,10688.4193,13 ciudades
+2012-09-01,ocupados,9500.6487,13 ciudades
+2012-09-01,pet,15072.1,13 ciudades
+2012-09-01,td,11.1127,13 ciudades
+2012-09-01,tgp,70.9153,13 ciudades
+2012-09-01,to,63.0347,13 ciudades
+2012-09-01,desocupados,404.459,Bogotá
+2012-09-01,fuerza_trabajo,4213.3053,Bogotá
+2012-09-01,ocupados,3808.8463,Bogotá
+2012-09-01,pet,5535.6923,Bogotá
+2012-09-01,td,9.5996,Bogotá
+2012-09-01,tgp,76.1116,Bogotá
+2012-09-01,to,68.8052,Bogotá
+2012-10-01,desocupados,1141.2037,13 ciudades
+2012-10-01,fuerza_trabajo,10681.5193,13 ciudades
+2012-10-01,ocupados,9540.3173,13 ciudades
+2012-10-01,pet,15091.5793,13 ciudades
+2012-10-01,td,10.6839,13 ciudades
+2012-10-01,tgp,70.778,13 ciudades
+2012-10-01,to,63.2162,13 ciudades
+2012-10-01,desocupados,373.687,Bogotá
+2012-10-01,fuerza_trabajo,4195.3403,Bogotá
+2012-10-01,ocupados,3821.653,Bogotá
+2012-10-01,pet,5542.6833,Bogotá
+2012-10-01,td,8.9072,Bogotá
+2012-10-01,tgp,75.6915,Bogotá
+2012-10-01,to,68.9495,Bogotá
+2012-11-01,desocupados,1120.637,13 ciudades
+2012-11-01,fuerza_trabajo,10705.87,13 ciudades
+2012-11-01,ocupados,9585.234,13 ciudades
+2012-11-01,pet,15110.9607,13 ciudades
+2012-11-01,td,10.4675,13 ciudades
+2012-11-01,tgp,70.8484,13 ciudades
+2012-11-01,to,63.4323,13 ciudades
+2012-11-01,desocupados,360.714,Bogotá
+2012-11-01,fuerza_trabajo,4201.2697,Bogotá
+2012-11-01,ocupados,3840.5553,Bogotá
+2012-11-01,pet,5549.59,Bogotá
+2012-11-01,td,8.5858,Bogotá
+2012-11-01,tgp,75.7041,Bogotá
+2012-11-01,to,69.2043,Bogotá
+2012-12-01,desocupados,1109.453,13 ciudades
+2012-12-01,fuerza_trabajo,10700.0747,13 ciudades
+2012-12-01,ocupados,9590.622,13 ciudades
+2012-12-01,pet,15130.0107,13 ciudades
+2012-12-01,td,10.3686,13 ciudades
+2012-12-01,tgp,70.7209,13 ciudades
+2012-12-01,to,63.3881,13 ciudades
+2012-12-01,desocupados,366.796,Bogotá
+2012-12-01,fuerza_trabajo,4201.2803,Bogotá
+2012-12-01,ocupados,3834.4843,Bogotá
+2012-12-01,pet,5556.342,Bogotá
+2012-12-01,td,8.7306,Bogotá
+2012-12-01,tgp,75.6123,Bogotá
+2012-12-01,to,69.0109,Bogotá
+2013-01-01,desocupados,1144.5073,13 ciudades
+2013-01-01,fuerza_trabajo,10715.3913,13 ciudades
+2013-01-01,ocupados,9570.884,13 ciudades
+2013-01-01,pet,15371.0733,13 ciudades
+2013-01-01,td,10.681,13 ciudades
+2013-01-01,tgp,69.7114,13 ciudades
+2013-01-01,to,62.2656,13 ciudades
+2013-01-01,desocupados,376.4483,Bogotá
+2013-01-01,fuerza_trabajo,4222.3867,Bogotá
+2013-01-01,ocupados,3845.938,Bogotá
+2013-01-01,pet,5637.9657,Bogotá
+2013-01-01,td,8.9155,Bogotá
+2013-01-01,tgp,74.892,Bogotá
+2013-01-01,to,68.215,Bogotá
+2013-02-01,desocupados,1287.242,13 ciudades
+2013-02-01,fuerza_trabajo,10607.473,13 ciudades
+2013-02-01,ocupados,9320.2307,13 ciudades
+2013-02-01,pet,15168.257,13 ciudades
+2013-02-01,td,12.1352,13 ciudades
+2013-02-01,tgp,69.932,13 ciudades
+2013-02-01,to,61.4456,13 ciudades
+2013-02-01,desocupados,441.9463,Bogotá
+2013-02-01,fuerza_trabajo,4174.0473,Bogotá
+2013-02-01,ocupados,3732.1007,Bogotá
+2013-02-01,pet,5569.759,Bogotá
+2013-02-01,td,10.588,Bogotá
+2013-02-01,tgp,74.9413,Bogotá
+2013-02-01,to,67.0065,Bogotá
+2013-03-01,desocupados,1331.6703,13 ciudades
+2013-03-01,fuerza_trabajo,10588.9163,13 ciudades
+2013-03-01,ocupados,9257.246,13 ciudades
+2013-03-01,pet,15186.84,13 ciudades
+2013-03-01,td,12.5761,13 ciudades
+2013-03-01,tgp,69.7243,13 ciudades
+2013-03-01,to,60.9557,13 ciudades
+2013-03-01,desocupados,438.3667,Bogotá
+2013-03-01,fuerza_trabajo,4177.4653,Bogotá
+2013-03-01,ocupados,3739.0983,Bogotá
+2013-03-01,pet,5576.215,Bogotá
+2013-03-01,td,10.4936,Bogotá
+2013-03-01,tgp,74.9158,Bogotá
+2013-03-01,to,67.0544,Bogotá
+2013-04-01,desocupados,1245.0713,13 ciudades
+2013-04-01,fuerza_trabajo,10557.548,13 ciudades
+2013-04-01,ocupados,9312.476,13 ciudades
+2013-04-01,pet,15205.3343,13 ciudades
+2013-04-01,td,11.7932,13 ciudades
+2013-04-01,tgp,69.4332,13 ciudades
+2013-04-01,to,61.2448,13 ciudades
+2013-04-01,desocupados,388.978,Bogotá
+2013-04-01,fuerza_trabajo,4162.3413,Bogotá
+2013-04-01,ocupados,3773.3637,Bogotá
+2013-04-01,pet,5582.598,Bogotá
+2013-04-01,td,9.3452,Bogotá
+2013-04-01,tgp,74.5592,Bogotá
+2013-04-01,to,67.5915,Bogotá
+2013-05-01,desocupados,1193.7777,13 ciudades
+2013-05-01,fuerza_trabajo,10611.946,13 ciudades
+2013-05-01,ocupados,9418.1683,13 ciudades
+2013-05-01,pet,15223.5397,13 ciudades
+2013-05-01,td,11.2494,13 ciudades
+2013-05-01,tgp,69.7075,13 ciudades
+2013-05-01,to,61.8658,13 ciudades
+2013-05-01,desocupados,370.457,Bogotá
+2013-05-01,fuerza_trabajo,4190.5337,Bogotá
+2013-05-01,ocupados,3820.077,Bogotá
+2013-05-01,pet,5588.8437,Bogotá
+2013-05-01,td,8.8403,Bogotá
+2013-05-01,tgp,74.9803,Bogotá
+2013-05-01,to,68.3518,Bogotá
+2013-06-01,desocupados,1178.743,13 ciudades
+2013-06-01,fuerza_trabajo,10643.833,13 ciudades
+2013-06-01,ocupados,9465.09,13 ciudades
+2013-06-01,pet,15242.2833,13 ciudades
+2013-06-01,td,11.0744,13 ciudades
+2013-06-01,tgp,69.831,13 ciudades
+2013-06-01,to,62.0976,13 ciudades
+2013-06-01,desocupados,387.9197,Bogotá
+2013-06-01,fuerza_trabajo,4184.4227,Bogotá
+2013-06-01,ocupados,3796.5037,Bogotá
+2013-06-01,pet,5595.2323,Bogotá
+2013-06-01,td,9.2706,Bogotá
+2013-06-01,tgp,74.7855,Bogotá
+2013-06-01,to,67.8525,Bogotá
+2013-07-01,desocupados,1159.4603,13 ciudades
+2013-07-01,fuerza_trabajo,10726.599,13 ciudades
+2013-07-01,ocupados,9567.1387,13 ciudades
+2013-07-01,pet,15260.7517,13 ciudades
+2013-07-01,td,10.8092,13 ciudades
+2013-07-01,tgp,70.2888,13 ciudades
+2013-07-01,to,62.6911,13 ciudades
+2013-07-01,desocupados,403.739,Bogotá
+2013-07-01,fuerza_trabajo,4224.0823,Bogotá
+2013-07-01,ocupados,3820.3437,Bogotá
+2013-07-01,pet,5601.485,Bogotá
+2013-07-01,td,9.558,Bogotá
+2013-07-01,tgp,75.41,Bogotá
+2013-07-01,to,68.2023,Bogotá
+2013-08-01,desocupados,1152.5943,13 ciudades
+2013-08-01,fuerza_trabajo,10743.7933,13 ciudades
+2013-08-01,ocupados,9591.199,13 ciudades
+2013-08-01,pet,15279.3547,13 ciudades
+2013-08-01,td,10.728,13 ciudades
+2013-08-01,tgp,70.3158,13 ciudades
+2013-08-01,to,62.7723,13 ciudades
+2013-08-01,desocupados,407.5047,Bogotá
+2013-08-01,fuerza_trabajo,4251.0063,Bogotá
+2013-08-01,ocupados,3843.5017,Bogotá
+2013-08-01,pet,5607.741,Bogotá
+2013-08-01,td,9.5861,Bogotá
+2013-08-01,tgp,75.806,Bogotá
+2013-08-01,to,68.5392,Bogotá
+2013-09-01,desocupados,1107.0677,13 ciudades
+2013-09-01,fuerza_trabajo,10744.492,13 ciudades
+2013-09-01,ocupados,9637.4243,13 ciudades
+2013-09-01,pet,15297.8863,13 ciudades
+2013-09-01,td,10.3036,13 ciudades
+2013-09-01,tgp,70.2351,13 ciudades
+2013-09-01,to,62.9984,13 ciudades
+2013-09-01,desocupados,379.9443,Bogotá
+2013-09-01,fuerza_trabajo,4247.6477,Bogotá
+2013-09-01,ocupados,3867.703,Bogotá
+2013-09-01,pet,5613.9313,Bogotá
+2013-09-01,td,8.9448,Bogotá
+2013-09-01,tgp,75.6626,Bogotá
+2013-09-01,to,68.8947,Bogotá
+2013-10-01,desocupados,1054.7817,13 ciudades
+2013-10-01,fuerza_trabajo,10696.4853,13 ciudades
+2013-10-01,ocupados,9641.7033,13 ciudades
+2013-10-01,pet,15316.3467,13 ciudades
+2013-10-01,td,9.861,13 ciudades
+2013-10-01,tgp,69.8371,13 ciudades
+2013-10-01,to,62.9504,13 ciudades
+2013-10-01,desocupados,353.6063,Bogotá
+2013-10-01,fuerza_trabajo,4206.5533,Bogotá
+2013-10-01,ocupados,3852.9467,Bogotá
+2013-10-01,pet,5620.058,Bogotá
+2013-10-01,td,8.4061,Bogotá
+2013-10-01,tgp,74.8489,Bogotá
+2013-10-01,to,68.5571,Bogotá
+2013-11-01,desocupados,1015.798,13 ciudades
+2013-11-01,fuerza_trabajo,10687.8157,13 ciudades
+2013-11-01,ocupados,9672.0177,13 ciudades
+2013-11-01,pet,15334.729,13 ciudades
+2013-11-01,td,9.5043,13 ciudades
+2013-11-01,tgp,69.6968,13 ciudades
+2013-11-01,to,63.0726,13 ciudades
+2013-11-01,desocupados,326.7633,Bogotá
+2013-11-01,fuerza_trabajo,4177.3753,Bogotá
+2013-11-01,ocupados,3850.612,Bogotá
+2013-11-01,pet,5626.116,Bogotá
+2013-11-01,td,7.8222,Bogotá
+2013-11-01,tgp,74.2497,Bogotá
+2013-11-01,to,68.4417,Bogotá
+2013-12-01,desocupados,1012.191,13 ciudades
+2013-12-01,fuerza_trabajo,10708.68,13 ciudades
+2013-12-01,ocupados,9696.4893,13 ciudades
+2013-12-01,pet,15352.8433,13 ciudades
+2013-12-01,td,9.4521,13 ciudades
+2013-12-01,tgp,69.7505,13 ciudades
+2013-12-01,to,63.1576,13 ciudades
+2013-12-01,desocupados,335.136,Bogotá
+2013-12-01,fuerza_trabajo,4189.4697,Bogotá
+2013-12-01,ocupados,3854.3337,Bogotá
+2013-12-01,pet,5632.0427,Bogotá
+2013-12-01,td,7.9995,Bogotá
+2013-12-01,tgp,74.3863,Bogotá
+2013-12-01,to,68.4358,Bogotá
+2014-02-01,desocupados,1214.2443,13 ciudades
+2014-02-01,fuerza_trabajo,10700.539,13 ciudades
+2014-02-01,ocupados,9486.2937,13 ciudades
+2014-02-01,pet,15389.228,13 ciudades
+2014-02-01,td,11.3475,13 ciudades
+2014-02-01,tgp,69.5327,13 ciudades
+2014-02-01,to,61.6424,13 ciudades
+2014-02-01,desocupados,420.674,Bogotá
+2014-02-01,fuerza_trabajo,4227.6997,Bogotá
+2014-02-01,ocupados,3807.0253,Bogotá
+2014-02-01,pet,5643.82,Bogotá
+2014-02-01,td,9.9504,Bogotá
+2014-02-01,tgp,74.9085,Bogotá
+2014-02-01,to,67.4548,Bogotá
+2014-03-01,desocupados,1245.385,13 ciudades
+2014-03-01,fuerza_trabajo,10675.4403,13 ciudades
+2014-03-01,ocupados,9430.055,13 ciudades
+2014-03-01,pet,15406.9107,13 ciudades
+2014-03-01,td,11.6659,13 ciudades
+2014-03-01,tgp,69.2899,13 ciudades
+2014-03-01,to,61.2067,13 ciudades
+2014-03-01,desocupados,431.276,Bogotá
+2014-03-01,fuerza_trabajo,4221.4917,Bogotá
+2014-03-01,ocupados,3790.2153,Bogotá
+2014-03-01,pet,5649.4803,Bogotá
+2014-03-01,td,10.2162,Bogotá
+2014-03-01,tgp,74.7235,Bogotá
+2014-03-01,to,67.0896,Bogotá
+2014-04-01,desocupados,1138.434,13 ciudades
+2014-04-01,fuerza_trabajo,10705.0017,13 ciudades
+2014-04-01,ocupados,9566.569,13 ciudades
+2014-04-01,pet,15424.517,13 ciudades
+2014-04-01,td,10.6346,13 ciudades
+2014-04-01,tgp,69.4025,13 ciudades
+2014-04-01,to,62.0218,13 ciudades
+2014-04-01,desocupados,387.552,Bogotá
+2014-04-01,fuerza_trabajo,4232.4257,Bogotá
+2014-04-01,ocupados,3844.8737,Bogotá
+2014-04-01,pet,5655.072,Bogotá
+2014-04-01,td,9.1567,Bogotá
+2014-04-01,tgp,74.843,Bogotá
+2014-04-01,to,67.9898,Bogotá
+2014-05-01,desocupados,1100.1883,13 ciudades
+2014-05-01,fuerza_trabajo,10735.3843,13 ciudades
+2014-05-01,ocupados,9635.1977,13 ciudades
+2014-05-01,pet,15441.8417,13 ciudades
+2014-05-01,td,10.2482,13 ciudades
+2014-05-01,tgp,69.5214,13 ciudades
+2014-05-01,to,62.3967,13 ciudades
+2014-05-01,desocupados,368.1277,Bogotá
+2014-05-01,fuerza_trabajo,4241.2807,Bogotá
+2014-05-01,ocupados,3873.1527,Bogotá
+2014-05-01,pet,5660.5307,Bogotá
+2014-05-01,td,8.6796,Bogotá
+2014-05-01,tgp,74.9273,Bogotá
+2014-05-01,to,68.4238,Bogotá
+2014-06-01,desocupados,1108.5597,13 ciudades
+2014-06-01,fuerza_trabajo,10797.0817,13 ciudades
+2014-06-01,ocupados,9688.5233,13 ciudades
+2014-06-01,pet,15459.666,13 ciudades
+2014-06-01,td,10.2672,13 ciudades
+2014-06-01,tgp,69.8403,13 ciudades
+2014-06-01,to,62.6697,13 ciudades
+2014-06-01,desocupados,378.467,Bogotá
+2014-06-01,fuerza_trabajo,4269.3033,Bogotá
+2014-06-01,ocupados,3890.836,Bogotá
+2014-06-01,pet,5666.103,Bogotá
+2014-06-01,td,8.8648,Bogotá
+2014-06-01,tgp,75.3481,Bogotá
+2014-06-01,to,68.6686,Bogotá
+2014-07-01,desocupados,1137.2557,13 ciudades
+2014-07-01,fuerza_trabajo,10831.6087,13 ciudades
+2014-07-01,ocupados,9694.3533,13 ciudades
+2014-07-01,pet,15477.1973,13 ciudades
+2014-07-01,td,10.4994,13 ciudades
+2014-07-01,tgp,69.9843,13 ciudades
+2014-07-01,to,62.6364,13 ciudades
+2014-07-01,desocupados,406.7173,Bogotá
+2014-07-01,fuerza_trabajo,4262.0703,Bogotá
+2014-07-01,ocupados,3855.3523,Bogotá
+2014-07-01,pet,5671.5423,Bogotá
+2014-07-01,td,9.5427,Bogotá
+2014-07-01,tgp,75.1483,Bogotá
+2014-07-01,to,67.9771,Bogotá
+2014-08-01,desocupados,1116.097,13 ciudades
+2014-08-01,fuerza_trabajo,10839.759,13 ciudades
+2014-08-01,ocupados,9723.6603,13 ciudades
+2014-08-01,pet,15494.841,13 ciudades
+2014-08-01,td,10.2963,13 ciudades
+2014-08-01,tgp,69.9572,13 ciudades
+2014-08-01,to,62.7542,13 ciudades
+2014-08-01,desocupados,402.4743,Bogotá
+2014-08-01,fuerza_trabajo,4281.207,Bogotá
+2014-08-01,ocupados,3878.732,Bogotá
+2014-08-01,pet,5676.9677,Bogotá
+2014-08-01,td,9.401,Bogotá
+2014-08-01,tgp,75.4136,Bogotá
+2014-08-01,to,68.324,Bogotá
+2014-09-01,desocupados,1076.663,13 ciudades
+2014-09-01,fuerza_trabajo,10910.222,13 ciudades
+2014-09-01,ocupados,9833.558,13 ciudades
+2014-09-01,pet,15512.396,13 ciudades
+2014-09-01,td,9.8684,13 ciudades
+2014-09-01,tgp,70.3323,13 ciudades
+2014-09-01,to,63.3916,13 ciudades
+2014-09-01,desocupados,373.075,Bogotá
+2014-09-01,fuerza_trabajo,4301.1863,Bogotá
+2014-09-01,ocupados,3928.1107,Bogotá
+2014-09-01,pet,5682.3237,Bogotá
+2014-09-01,td,8.6738,Bogotá
+2014-09-01,tgp,75.6941,Bogotá
+2014-09-01,to,69.1286,Bogotá
+2014-10-01,desocupados,1035.4987,13 ciudades
+2014-10-01,fuerza_trabajo,10963.0863,13 ciudades
+2014-10-01,ocupados,9927.5867,13 ciudades
+2014-10-01,pet,15529.9057,13 ciudades
+2014-10-01,td,9.4453,13 ciudades
+2014-10-01,tgp,70.5934,13 ciudades
+2014-10-01,to,63.9256,13 ciudades
+2014-10-01,desocupados,352.4113,Bogotá
+2014-10-01,fuerza_trabajo,4326.9243,Bogotá
+2014-10-01,ocupados,3974.5127,Bogotá
+2014-10-01,pet,5687.616,Bogotá
+2014-10-01,td,8.1446,Bogotá
+2014-10-01,tgp,76.0762,Bogotá
+2014-10-01,to,69.8801,Bogotá
+2014-11-01,desocupados,1010.6277,13 ciudades
+2014-11-01,fuerza_trabajo,10994.2973,13 ciudades
+2014-11-01,ocupados,9983.6707,13 ciudades
+2014-11-01,pet,15547.3757,13 ciudades
+2014-11-01,td,9.1923,13 ciudades
+2014-11-01,tgp,70.7148,13 ciudades
+2014-11-01,to,64.2145,13 ciudades
+2014-11-01,desocupados,335.0103,Bogotá
+2014-11-01,fuerza_trabajo,4290.1247,Bogotá
+2014-11-01,ocupados,3955.1147,Bogotá
+2014-11-01,pet,5692.8527,Bogotá
+2014-11-01,td,7.8089,Bogotá
+2014-11-01,tgp,75.3598,Bogotá
+2014-11-01,to,69.4751,Bogotá
+2014-12-01,desocupados,1006.1037,13 ciudades
+2014-12-01,fuerza_trabajo,10936.787,13 ciudades
+2014-12-01,ocupados,9930.683,13 ciudades
+2014-12-01,pet,15564.6623,13 ciudades
+2014-12-01,td,9.1993,13 ciudades
+2014-12-01,tgp,70.2668,13 ciudades
+2014-12-01,to,63.8028,13 ciudades
+2014-12-01,desocupados,334.294,Bogotá
+2014-12-01,fuerza_trabajo,4267.0903,Bogotá
+2014-12-01,ocupados,3932.7967,Bogotá
+2014-12-01,pet,5697.985,Bogotá
+2014-12-01,td,7.8342,Bogotá
+2014-12-01,tgp,74.8877,Bogotá
+2014-12-01,to,69.0208,Bogotá
+2015-01-01,desocupados,1117.308,13 ciudades
+2015-01-01,fuerza_trabajo,10889.149,13 ciudades
+2015-01-01,ocupados,9771.8417,13 ciudades
+2015-01-01,pet,15582.136,13 ciudades
+2015-01-01,td,10.2607,13 ciudades
+2015-01-01,tgp,69.8823,13 ciudades
+2015-01-01,to,62.7118,13 ciudades
+2015-01-01,desocupados,377.0253,Bogotá
+2015-01-01,fuerza_trabajo,4248.7907,Bogotá
+2015-01-01,ocupados,3871.7657,Bogotá
+2015-01-01,pet,5703.135,Bogotá
+2015-01-01,td,8.8737,Bogotá
+2015-01-01,tgp,74.4992,Bogotá
+2015-01-01,to,67.8884,Bogotá
+2015-02-01,desocupados,1163.406,13 ciudades
+2015-02-01,fuerza_trabajo,10864.103,13 ciudades
+2015-02-01,ocupados,9700.6973,13 ciudades
+2015-02-01,pet,15599.6493,13 ciudades
+2015-02-01,td,10.7087,13 ciudades
+2015-02-01,tgp,69.6433,13 ciudades
+2015-02-01,to,62.1854,13 ciudades
+2015-02-01,desocupados,386.1027,Bogotá
+2015-02-01,fuerza_trabajo,4258.217,Bogotá
+2015-02-01,ocupados,3872.1143,Bogotá
+2015-02-01,pet,5708.2537,Bogotá
+2015-02-01,td,9.0672,Bogotá
+2015-02-01,tgp,74.5975,Bogotá
+2015-02-01,to,67.8336,Bogotá
+2015-03-01,desocupados,1190.655,13 ciudades
+2015-03-01,fuerza_trabajo,10856.5,13 ciudades
+2015-03-01,ocupados,9665.8463,13 ciudades
+2015-03-01,pet,15616.834,13 ciudades
+2015-03-01,td,10.9672,13 ciudades
+2015-03-01,tgp,69.5179,13 ciudades
+2015-03-01,to,61.8938,13 ciudades
+2015-03-01,desocupados,387.5887,Bogotá
+2015-03-01,fuerza_trabajo,4268.8847,Bogotá
+2015-03-01,ocupados,3881.296,Bogotá
+2015-03-01,pet,5713.2403,Bogotá
+2015-03-01,td,9.0794,Bogotá
+2015-03-01,tgp,74.7192,Bogotá
+2015-03-01,to,67.9351,Bogotá
+2015-04-01,desocupados,1143.5977,13 ciudades
+2015-04-01,fuerza_trabajo,10890.1323,13 ciudades
+2015-04-01,ocupados,9746.5347,13 ciudades
+2015-04-01,pet,15634.1093,13 ciudades
+2015-04-01,td,10.5012,13 ciudades
+2015-04-01,tgp,69.6562,13 ciudades
+2015-04-01,to,62.3415,13 ciudades
+2015-04-01,desocupados,370.5673,Bogotá
+2015-04-01,fuerza_trabajo,4280.414,Bogotá
+2015-04-01,ocupados,3909.8463,Bogotá
+2015-04-01,pet,5718.2107,Bogotá
+2015-04-01,td,8.6573,Bogotá
+2015-04-01,tgp,74.8558,Bogotá
+2015-04-01,to,68.3753,Bogotá
+2015-05-01,desocupados,1130.2033,13 ciudades
+2015-05-01,fuerza_trabajo,10907.7893,13 ciudades
+2015-05-01,ocupados,9777.586,13 ciudades
+2015-05-01,pet,15651.289,13 ciudades
+2015-05-01,td,10.3614,13 ciudades
+2015-05-01,tgp,69.6926,13 ciudades
+2015-05-01,to,62.4714,13 ciudades
+2015-05-01,desocupados,376.329,Bogotá
+2015-05-01,fuerza_trabajo,4278.6483,Bogotá
+2015-05-01,ocupados,3902.319,Bogotá
+2015-05-01,pet,5723.1197,Bogotá
+2015-05-01,td,8.7955,Bogotá
+2015-05-01,tgp,74.7608,Bogotá
+2015-05-01,to,68.1852,Bogotá
+2015-06-01,desocupados,1113.695,13 ciudades
+2015-06-01,fuerza_trabajo,10907.129,13 ciudades
+2015-06-01,ocupados,9793.4343,13 ciudades
+2015-06-01,pet,15669.1677,13 ciudades
+2015-06-01,td,10.2107,13 ciudades
+2015-06-01,tgp,69.6089,13 ciudades
+2015-06-01,to,62.5013,13 ciudades
+2015-06-01,desocupados,382.8513,Bogotá
+2015-06-01,fuerza_trabajo,4234.8377,Bogotá
+2015-06-01,ocupados,3851.986,Bogotá
+2015-06-01,pet,5728.1937,Bogotá
+2015-06-01,td,9.0405,Bogotá
+2015-06-01,tgp,73.9297,Bogotá
+2015-06-01,to,67.2461,Bogotá
+2015-07-01,desocupados,1061.3563,13 ciudades
+2015-07-01,fuerza_trabajo,10895.9587,13 ciudades
+2015-07-01,ocupados,9834.6033,13 ciudades
+2015-07-01,pet,15686.999,13 ciudades
+2015-07-01,td,9.7408,13 ciudades
+2015-07-01,tgp,69.4585,13 ciudades
+2015-07-01,to,62.6927,13 ciudades
+2015-07-01,desocupados,363.7917,Bogotá
+2015-07-01,fuerza_trabajo,4207.0163,Bogotá
+2015-07-01,ocupados,3843.225,Bogotá
+2015-07-01,pet,5733.2223,Bogotá
+2015-07-01,td,8.6473,Bogotá
+2015-07-01,tgp,73.3796,Bogotá
+2015-07-01,to,67.0343,Bogotá
+2015-08-01,desocupados,1075.5293,13 ciudades
+2015-08-01,fuerza_trabajo,10924.0167,13 ciudades
+2015-08-01,ocupados,9848.488,13 ciudades
+2015-08-01,pet,15705.2,13 ciudades
+2015-08-01,td,9.8455,13 ciudades
+2015-08-01,tgp,69.5567,13 ciudades
+2015-08-01,to,62.7085,13 ciudades
+2015-08-01,desocupados,375.5627,Bogotá
+2015-08-01,fuerza_trabajo,4215.3857,Bogotá
+2015-08-01,ocupados,3839.8233,Bogotá
+2015-08-01,pet,5738.321,Bogotá
+2015-08-01,td,8.9093,Bogotá
+2015-08-01,tgp,73.4603,Bogotá
+2015-08-01,to,66.9155,Bogotá
+2015-09-01,desocupados,1076.4453,13 ciudades
+2015-09-01,fuerza_trabajo,10945.3067,13 ciudades
+2015-09-01,ocupados,9868.8613,13 ciudades
+2015-09-01,pet,15723.569,13 ciudades
+2015-09-01,td,9.8348,13 ciudades
+2015-09-01,tgp,69.6108,13 ciudades
+2015-09-01,to,62.7648,13 ciudades
+2015-09-01,desocupados,378.434,Bogotá
+2015-09-01,fuerza_trabajo,4241.732,Bogotá
+2015-09-01,ocupados,3863.2983,Bogotá
+2015-09-01,pet,5743.4377,Bogotá
+2015-09-01,td,8.9217,Bogotá
+2015-09-01,tgp,73.8535,Bogotá
+2015-09-01,to,67.2646,Bogotá
+2015-10-01,desocupados,1072.8373,13 ciudades
+2015-10-01,fuerza_trabajo,10989.566,13 ciudades
+2015-10-01,ocupados,9916.7283,13 ciudades
+2015-10-01,pet,15742.0833,13 ciudades
+2015-10-01,td,9.7623,13 ciudades
+2015-10-01,tgp,69.8101,13 ciudades
+2015-10-01,to,62.995,13 ciudades
+2015-10-01,desocupados,388.9987,Bogotá
+2015-10-01,fuerza_trabajo,4285.6783,Bogotá
+2015-10-01,ocupados,3896.6797,Bogotá
+2015-10-01,pet,5748.571,Bogotá
+2015-10-01,td,9.0767,Bogotá
+2015-10-01,tgp,74.5521,Bogotá
+2015-10-01,to,67.7852,Bogotá
+2015-11-01,desocupados,1010.5437,13 ciudades
+2015-11-01,fuerza_trabajo,11007.4123,13 ciudades
+2015-11-01,ocupados,9996.8677,13 ciudades
+2015-11-01,pet,15760.7097,13 ciudades
+2015-11-01,td,9.1806,13 ciudades
+2015-11-01,tgp,69.8408,13 ciudades
+2015-11-01,to,63.429,13 ciudades
+2015-11-01,desocupados,360.852,Bogotá
+2015-11-01,fuerza_trabajo,4298.715,Bogotá
+2015-11-01,ocupados,3937.863,Bogotá
+2015-11-01,pet,5753.7183,Bogotá
+2015-11-01,td,8.3944,Bogotá
+2015-11-01,tgp,74.7119,Bogotá
+2015-11-01,to,68.4403,Bogotá
+2015-12-01,desocupados,1016.5183,13 ciudades
+2015-12-01,fuerza_trabajo,11001.046,13 ciudades
+2015-12-01,ocupados,9984.527,13 ciudades
+2015-12-01,pet,15779.2203,13 ciudades
+2015-12-01,td,9.2402,13 ciudades
+2015-12-01,tgp,69.7186,13 ciudades
+2015-12-01,to,63.2764,13 ciudades
+2015-12-01,desocupados,367.6733,Bogotá
+2015-12-01,fuerza_trabajo,4292.5867,Bogotá
+2015-12-01,ocupados,3924.9137,Bogotá
+2015-12-01,pet,5758.823,Bogotá
+2015-12-01,td,8.5653,Bogotá
+2015-12-01,tgp,74.5393,Bogotá
+2015-12-01,to,68.1548,Bogotá
+2016-01-01,desocupados,1209.0753,13 ciudades
+2016-01-01,fuerza_trabajo,10982.035,13 ciudades
+2016-01-01,ocupados,9772.959,13 ciudades
+2016-01-01,pet,15797.998,13 ciudades
+2016-01-01,td,11.0096,13 ciudades
+2016-01-01,tgp,69.5154,13 ciudades
+2016-01-01,to,61.862,13 ciudades
+2016-01-01,desocupados,451.1003,Bogotá
+2016-01-01,fuerza_trabajo,4267.0567,Bogotá
+2016-01-01,ocupados,3815.9567,Bogotá
+2016-01-01,pet,5763.993,Bogotá
+2016-01-01,td,10.5717,Bogotá
+2016-01-01,tgp,74.0295,Bogotá
+2016-01-01,to,66.2034,Bogotá
+2016-02-01,desocupados,1291.6593,13 ciudades
+2016-02-01,fuerza_trabajo,10986.3613,13 ciudades
+2016-02-01,ocupados,9694.7023,13 ciudades
+2016-02-01,pet,15816.821,13 ciudades
+2016-02-01,td,11.7569,13 ciudades
+2016-02-01,tgp,69.46,13 ciudades
+2016-02-01,to,61.2936,13 ciudades
+2016-02-01,desocupados,477.151,Bogotá
+2016-02-01,fuerza_trabajo,4272.7207,Bogotá
+2016-02-01,ocupados,3795.57,Bogotá
+2016-02-01,pet,5769.1707,Bogotá
+2016-02-01,td,11.1674,Bogotá
+2016-02-01,tgp,74.0613,Bogotá
+2016-02-01,to,65.7906,Bogotá
+2016-03-01,desocupados,1302.6927,13 ciudades
+2016-03-01,fuerza_trabajo,10963.4153,13 ciudades
+2016-03-01,ocupados,9660.7223,13 ciudades
+2016-03-01,pet,15835.4437,13 ciudades
+2016-03-01,td,11.8822,13 ciudades
+2016-03-01,tgp,69.2334,13 ciudades
+2016-03-01,to,61.007,13 ciudades
+2016-03-01,desocupados,457.418,Bogotá
+2016-03-01,fuerza_trabajo,4258.866,Bogotá
+2016-03-01,ocupados,3801.448,Bogotá
+2016-03-01,pet,5774.2993,Bogotá
+2016-03-01,td,10.7404,Bogotá
+2016-03-01,tgp,73.7555,Bogotá
+2016-03-01,to,65.8339,Bogotá
+2016-04-01,desocupados,1114.581,13 ciudades
+2016-04-01,fuerza_trabajo,10935.232,13 ciudades
+2016-04-01,ocupados,9820.6497,13 ciudades
+2016-04-01,pet,15854.056,13 ciudades
+2016-04-01,td,10.1926,13 ciudades
+2016-04-01,tgp,68.9743,13 ciudades
+2016-04-01,to,61.9441,13 ciudades
+2016-04-01,desocupados,370.822,Bogotá
+2016-04-01,fuerza_trabajo,4248.6213,Bogotá
+2016-04-01,ocupados,3877.799,Bogotá
+2016-04-01,pet,5779.4323,Bogotá
+2016-04-01,td,8.7281,Bogotá
+2016-04-01,tgp,73.5128,Bogotá
+2016-04-01,to,67.0965,Bogotá
+2016-05-01,desocupados,1057.3113,13 ciudades
+2016-05-01,fuerza_trabajo,10824.6463,13 ciudades
+2016-05-01,ocupados,9767.3347,13 ciudades
+2016-05-01,pet,15872.4123,13 ciudades
+2016-05-01,td,9.7676,13 ciudades
+2016-05-01,tgp,68.1979,13 ciudades
+2016-05-01,to,61.5365,13 ciudades
+2016-05-01,desocupados,343.4413,Bogotá
+2016-05-01,fuerza_trabajo,4172.3417,Bogotá
+2016-05-01,ocupados,3828.9003,Bogotá
+2016-05-01,pet,5784.5127,Bogotá
+2016-05-01,td,8.2314,Bogotá
+2016-05-01,tgp,72.1295,Bogotá
+2016-05-01,to,66.1923,Bogotá
+2016-06-01,desocupados,1064.788,13 ciudades
+2016-06-01,fuerza_trabajo,10872.193,13 ciudades
+2016-06-01,ocupados,9807.4037,13 ciudades
+2016-06-01,pet,15891.106,13 ciudades
+2016-06-01,td,9.7937,13 ciudades
+2016-06-01,tgp,68.4168,13 ciudades
+2016-06-01,to,61.7163,13 ciudades
+2016-06-01,desocupados,364.8977,Bogotá
+2016-06-01,fuerza_trabajo,4199.0513,Bogotá
+2016-06-01,ocupados,3834.1537,Bogotá
+2016-06-01,pet,5789.7023,Bogotá
+2016-06-01,td,8.69,Bogotá
+2016-06-01,tgp,72.5262,Bogotá
+2016-06-01,to,66.2237,Bogotá
+2016-07-01,desocupados,1115.659,13 ciudades
+2016-07-01,fuerza_trabajo,10879.4363,13 ciudades
+2016-07-01,ocupados,9763.778,13 ciudades
+2016-07-01,pet,15909.5037,13 ciudades
+2016-07-01,td,10.2548,13 ciudades
+2016-07-01,tgp,68.3833,13 ciudades
+2016-07-01,to,61.3707,13 ciudades
+2016-07-01,desocupados,384.766,Bogotá
+2016-07-01,fuerza_trabajo,4201.784,Bogotá
+2016-07-01,ocupados,3817.0183,Bogotá
+2016-07-01,pet,5794.8327,Bogotá
+2016-07-01,td,9.1572,Bogotá
+2016-07-01,tgp,72.5092,Bogotá
+2016-07-01,to,65.8693,Bogotá
+2016-08-01,desocupados,1145.6733,13 ciudades
+2016-08-01,fuerza_trabajo,10934.3593,13 ciudades
+2016-08-01,ocupados,9788.6873,13 ciudades
+2016-08-01,pet,15927.9993,13 ciudades
+2016-08-01,td,10.4777,13 ciudades
+2016-08-01,tgp,68.6487,13 ciudades
+2016-08-01,to,61.4558,13 ciudades
+2016-08-01,desocupados,411.9177,Bogotá
+2016-08-01,fuerza_trabajo,4248.7933,Bogotá
+2016-08-01,ocupados,3836.876,Bogotá
+2016-08-01,pet,5800.0143,Bogotá
+2016-08-01,td,9.6949,Bogotá
+2016-08-01,tgp,73.2549,Bogotá
+2016-08-01,to,66.1529,Bogotá
+2016-09-01,desocupados,1105.5503,13 ciudades
+2016-09-01,fuerza_trabajo,10934.2593,13 ciudades
+2016-09-01,ocupados,9828.712,13 ciudades
+2016-09-01,pet,15946.4193,13 ciudades
+2016-09-01,td,10.1109,13 ciudades
+2016-09-01,tgp,68.5687,13 ciudades
+2016-09-01,to,61.6359,13 ciudades
+2016-09-01,desocupados,393.5003,Bogotá
+2016-09-01,fuerza_trabajo,4231.4183,Bogotá
+2016-09-01,ocupados,3837.9183,Bogotá
+2016-09-01,pet,5805.198,Bogotá
+2016-09-01,td,9.2995,Bogotá
+2016-09-01,tgp,72.8902,Bogotá
+2016-09-01,to,66.1118,Bogotá
+2016-10-01,desocupados,1057.0327,13 ciudades
+2016-10-01,fuerza_trabajo,10970.1813,13 ciudades
+2016-10-01,ocupados,9913.151,13 ciudades
+2016-10-01,pet,15964.8283,13 ciudades
+2016-10-01,td,9.6355,13 ciudades
+2016-10-01,tgp,68.7147,13 ciudades
+2016-10-01,to,62.0937,13 ciudades
+2016-10-01,desocupados,376.078,Bogotá
+2016-10-01,fuerza_trabajo,4249.8927,Bogotá
+2016-10-01,ocupados,3873.815,Bogotá
+2016-10-01,pet,5810.389,Bogotá
+2016-10-01,td,8.8491,Bogotá
+2016-10-01,tgp,73.143,Bogotá
+2016-10-01,to,66.6705,Bogotá
+2016-11-01,desocupados,1015.631,13 ciudades
+2016-11-01,fuerza_trabajo,10998.7063,13 ciudades
+2016-11-01,ocupados,9983.0763,13 ciudades
+2016-11-01,pet,15983.3307,13 ciudades
+2016-11-01,td,9.2341,13 ciudades
+2016-11-01,tgp,68.8136,13 ciudades
+2016-11-01,to,62.4593,13 ciudades
+2016-11-01,desocupados,350.844,Bogotá
+2016-11-01,fuerza_trabajo,4237.201,Bogotá
+2016-11-01,ocupados,3886.357,Bogotá
+2016-11-01,pet,5815.5943,Bogotá
+2016-11-01,td,8.2801,Bogotá
+2016-11-01,tgp,72.8593,Bogotá
+2016-11-01,to,66.8265,Bogotá
+2016-12-01,desocupados,1041.988,13 ciudades
+2016-12-01,fuerza_trabajo,11012.4437,13 ciudades
+2016-12-01,ocupados,9970.457,13 ciudades
+2016-12-01,pet,16001.8097,13 ciudades
+2016-12-01,td,9.4619,13 ciudades
+2016-12-01,tgp,68.82,13 ciudades
+2016-12-01,to,62.3083,13 ciudades
+2016-12-01,desocupados,373.9857,Bogotá
+2016-12-01,fuerza_trabajo,4263.273,Bogotá
+2016-12-01,ocupados,3889.2873,Bogotá
+2016-12-01,pet,5820.7653,Bogotá
+2016-12-01,td,8.7723,Bogotá
+2016-12-01,tgp,73.2425,Bogotá
+2016-12-01,to,66.8175,Bogotá
+2017-01-01,desocupados,1199.9747,13 ciudades
+2017-01-01,fuerza_trabajo,10993.1293,13 ciudades
+2017-01-01,ocupados,9793.1563,13 ciudades
+2017-01-01,pet,16020.7607,13 ciudades
+2017-01-01,td,10.9157,13 ciudades
+2017-01-01,tgp,68.618,13 ciudades
+2017-01-01,to,61.1279,13 ciudades
+2017-01-01,desocupados,449.1623,Bogotá
+2017-01-01,fuerza_trabajo,4235.7877,Bogotá
+2017-01-01,ocupados,3786.6257,Bogotá
+2017-01-01,pet,5826.0237,Bogotá
+2017-01-01,td,10.604,Bogotá
+2017-01-01,tgp,72.7046,Bogotá
+2017-01-01,to,64.995,Bogotá
+2017-02-01,desocupados,1289.546,13 ciudades
+2017-02-01,fuerza_trabajo,10968.7303,13 ciudades
+2017-02-01,ocupados,9679.1857,13 ciudades
+2017-02-01,pet,16040.0723,13 ciudades
+2017-02-01,td,11.7566,13 ciudades
+2017-02-01,tgp,68.3833,13 ciudades
+2017-02-01,to,60.3438,13 ciudades
+2017-02-01,desocupados,489.729,Bogotá
+2017-02-01,fuerza_trabajo,4217.1423,Bogotá
+2017-02-01,ocupados,3727.4137,Bogotá
+2017-02-01,pet,5831.3247,Bogotá
+2017-02-01,td,11.6128,Bogotá
+2017-02-01,tgp,72.3188,Bogotá
+2017-02-01,to,63.9205,Bogotá
+2017-03-01,desocupados,1317.1437,13 ciudades
+2017-03-01,fuerza_trabajo,10926.224,13 ciudades
+2017-03-01,ocupados,9609.081,13 ciudades
+2017-03-01,pet,16059.378,13 ciudades
+2017-03-01,td,12.0549,13 ciudades
+2017-03-01,tgp,68.0364,13 ciudades
+2017-03-01,to,59.8347,13 ciudades
+2017-03-01,desocupados,498.697,Bogotá
+2017-03-01,fuerza_trabajo,4185.8203,Bogotá
+2017-03-01,ocupados,3687.1237,Bogotá
+2017-03-01,pet,5836.5543,Bogotá
+2017-03-01,td,11.914,Bogotá
+2017-03-01,tgp,71.7173,Bogotá
+2017-03-01,to,63.173,Bogotá
+2017-04-01,desocupados,1220.6137,13 ciudades
+2017-04-01,fuerza_trabajo,10926.7343,13 ciudades
+2017-04-01,ocupados,9706.1213,13 ciudades
+2017-04-01,pet,16079.2183,13 ciudades
+2017-04-01,td,11.1709,13 ciudades
+2017-04-01,tgp,67.9556,13 ciudades
+2017-04-01,to,60.3644,13 ciudades
+2017-04-01,desocupados,458.0617,Bogotá
+2017-04-01,fuerza_trabajo,4192.6907,Bogotá
+2017-04-01,ocupados,3734.629,Bogotá
+2017-04-01,pet,5841.84,Bogotá
+2017-04-01,td,10.9252,Bogotá
+2017-04-01,tgp,71.77,Bogotá
+2017-04-01,to,63.929,Bogotá
+2017-05-01,desocupados,1193.9407,13 ciudades
+2017-05-01,fuerza_trabajo,10939.491,13 ciudades
+2017-05-01,ocupados,9745.551,13 ciudades
+2017-05-01,pet,16099.441,13 ciudades
+2017-05-01,td,10.914,13 ciudades
+2017-05-01,tgp,67.9495,13 ciudades
+2017-05-01,to,60.5335,13 ciudades
+2017-05-01,desocupados,455.423,Bogotá
+2017-05-01,fuerza_trabajo,4209.1327,Bogotá
+2017-05-01,ocupados,3753.71,Bogotá
+2017-05-01,pet,5847.129,Bogotá
+2017-05-01,td,10.8199,Bogotá
+2017-05-01,tgp,71.9863,Bogotá
+2017-05-01,to,64.1975,Bogotá
+2017-06-01,desocupados,1209.4957,13 ciudades
+2017-06-01,fuerza_trabajo,11009.6383,13 ciudades
+2017-06-01,ocupados,9800.143,13 ciudades
+2017-06-01,pet,16121.0563,13 ciudades
+2017-06-01,td,10.9858,13 ciudades
+2017-06-01,tgp,68.2935,13 ciudades
+2017-06-01,to,60.7909,13 ciudades
+2017-06-01,desocupados,462.0653,Bogotá
+2017-06-01,fuerza_trabajo,4222.345,Bogotá
+2017-06-01,ocupados,3760.28,Bogotá
+2017-06-01,pet,5852.6663,Bogotá
+2017-06-01,td,10.9433,Bogotá
+2017-06-01,tgp,72.144,Bogotá
+2017-06-01,to,64.249,Bogotá
+2017-07-01,desocupados,1234.5473,13 ciudades
+2017-07-01,fuerza_trabajo,11007.207,13 ciudades
+2017-07-01,ocupados,9772.659,13 ciudades
+2017-07-01,pet,16143.229,13 ciudades
+2017-07-01,td,11.2158,13 ciudades
+2017-07-01,tgp,68.1847,13 ciudades
+2017-07-01,to,60.5372,13 ciudades
+2017-07-01,desocupados,471.433,Bogotá
+2017-07-01,fuerza_trabajo,4203.94,Bogotá
+2017-07-01,ocupados,3732.5073,Bogotá
+2017-07-01,pet,5858.2237,Bogotá
+2017-07-01,td,11.2141,Bogotá
+2017-07-01,tgp,71.7613,Bogotá
+2017-07-01,to,63.714,Bogotá
+2017-08-01,desocupados,1227.0533,13 ciudades
+2017-08-01,fuerza_trabajo,11029.22,13 ciudades
+2017-08-01,ocupados,9802.1653,13 ciudades
+2017-08-01,pet,16166.5287,13 ciudades
+2017-08-01,td,11.1255,13 ciudades
+2017-08-01,tgp,68.2226,13 ciudades
+2017-08-01,to,60.6325,13 ciudades
+2017-08-01,desocupados,451.201,Bogotá
+2017-08-01,fuerza_trabajo,4204.587,Bogotá
+2017-08-01,ocupados,3753.3863,Bogotá
+2017-08-01,pet,5863.941,Bogotá
+2017-08-01,td,10.7312,Bogotá
+2017-08-01,tgp,71.7024,Bogotá
+2017-08-01,to,64.0079,Bogotá
+2017-09-01,desocupados,1213.0017,13 ciudades
+2017-09-01,fuerza_trabajo,11014.3907,13 ciudades
+2017-09-01,ocupados,9801.388,13 ciudades
+2017-09-01,pet,16190.775,13 ciudades
+2017-09-01,td,11.0129,13 ciudades
+2017-09-01,tgp,68.0288,13 ciudades
+2017-09-01,to,60.5369,13 ciudades
+2017-09-01,desocupados,441.0337,Bogotá
+2017-09-01,fuerza_trabajo,4221.8327,Bogotá
+2017-09-01,ocupados,3780.7993,Bogotá
+2017-09-01,pet,5869.7973,Bogotá
+2017-09-01,td,10.4465,Bogotá
+2017-09-01,tgp,71.9247,Bogotá
+2017-09-01,to,64.4111,Bogotá
+2017-10-01,desocupados,1138.2937,13 ciudades
+2017-10-01,fuerza_trabajo,11010.9547,13 ciudades
+2017-10-01,ocupados,9872.6613,13 ciudades
+2017-10-01,pet,16215.9963,13 ciudades
+2017-10-01,td,10.3378,13 ciudades
+2017-10-01,tgp,67.9018,13 ciudades
+2017-10-01,to,60.8822,13 ciudades
+2017-10-01,desocupados,400.7103,Bogotá
+2017-10-01,fuerza_trabajo,4228.7767,Bogotá
+2017-10-01,ocupados,3828.0667,Bogotá
+2017-10-01,pet,5875.839,Bogotá
+2017-10-01,td,9.4758,Bogotá
+2017-10-01,tgp,71.9689,Bogotá
+2017-10-01,to,65.1493,Bogotá
+2017-11-01,desocupados,1121.7443,13 ciudades
+2017-11-01,fuerza_trabajo,10995.0243,13 ciudades
+2017-11-01,ocupados,9873.2807,13 ciudades
+2017-11-01,pet,16242.25,13 ciudades
+2017-11-01,td,10.2023,13 ciudades
+2017-11-01,tgp,67.694,13 ciudades
+2017-11-01,to,60.7876,13 ciudades
+2017-11-01,desocupados,406.461,Bogotá
+2017-11-01,fuerza_trabajo,4230.6,Bogotá
+2017-11-01,ocupados,3824.139,Bogotá
+2017-11-01,pet,5882.1357,Bogotá
+2017-11-01,td,9.6076,Bogotá
+2017-11-01,tgp,71.9229,Bogotá
+2017-11-01,to,65.0128,Bogotá
+2017-12-01,desocupados,1088.746,13 ciudades
+2017-12-01,fuerza_trabajo,10969.572,13 ciudades
+2017-12-01,ocupados,9880.8257,13 ciudades
+2017-12-01,pet,16269.2437,13 ciudades
+2017-12-01,td,9.9251,13 ciudades
+2017-12-01,tgp,67.4252,13 ciudades
+2017-12-01,to,60.7332,13 ciudades
+2017-12-01,desocupados,398.892,Bogotá
+2017-12-01,fuerza_trabajo,4201.28,Bogotá
+2017-12-01,ocupados,3802.388,Bogotá
+2017-12-01,pet,5888.6737,Bogotá
+2017-12-01,td,9.4945,Bogotá
+2017-12-01,tgp,71.3451,Bogotá
+2017-12-01,to,64.5712,Bogotá
+2018-01-01,desocupados,1235.6937,13 ciudades
+2018-01-01,fuerza_trabajo,10924.4223,13 ciudades
+2018-01-01,ocupados,9688.7287,13 ciudades
+2018-01-01,pet,16297.5803,13 ciudades
+2018-01-01,td,11.3113,13 ciudades
+2018-01-01,tgp,67.0309,13 ciudades
+2018-01-01,to,59.4489,13 ciudades
+2018-01-01,desocupados,456.601,Bogotá
+2018-01-01,fuerza_trabajo,4164.331,Bogotá
+2018-01-01,ocupados,3707.73,Bogotá
+2018-01-01,pet,5895.661,Bogotá
+2018-01-01,td,10.9646,Bogotá
+2018-01-01,tgp,70.6338,Bogotá
+2018-01-01,to,62.8891,Bogotá
+2018-02-01,desocupados,1316.5467,13 ciudades
+2018-02-01,fuerza_trabajo,10902.9907,13 ciudades
+2018-02-01,ocupados,9586.4443,13 ciudades
+2018-02-01,pet,16327.0293,13 ciudades
+2018-02-01,td,12.0751,13 ciudades
+2018-02-01,tgp,66.7788,13 ciudades
+2018-02-01,to,58.7152,13 ciudades
+2018-02-01,desocupados,486.8613,Bogotá
+2018-02-01,fuerza_trabajo,4146.611,Bogotá
+2018-02-01,ocupados,3659.7493,Bogotá
+2018-02-01,pet,5903.0957,Bogotá
+2018-02-01,td,11.7412,Bogotá
+2018-02-01,tgp,70.2447,Bogotá
+2018-02-01,to,61.9971,Bogotá
+2018-03-01,desocupados,1354.8183,13 ciudades
+2018-03-01,fuerza_trabajo,10936.751,13 ciudades
+2018-03-01,ocupados,9581.9347,13 ciudades
+2018-03-01,pet,16356.8613,13 ciudades
+2018-03-01,td,12.3878,13 ciudades
+2018-03-01,tgp,66.8634,13 ciudades
+2018-03-01,to,58.5805,13 ciudades
+2018-03-01,desocupados,497.0987,Bogotá
+2018-03-01,fuerza_trabajo,4161.0923,Bogotá
+2018-03-01,ocupados,3663.9933,Bogotá
+2018-03-01,pet,5910.8343,Bogotá
+2018-03-01,td,11.9464,Bogotá
+2018-03-01,tgp,70.3977,Bogotá
+2018-03-01,to,61.9878,Bogotá
+2018-04-01,desocupados,1254.7673,13 ciudades
+2018-04-01,fuerza_trabajo,10980.0257,13 ciudades
+2018-04-01,ocupados,9725.26,13 ciudades
+2018-04-01,pet,16387.835,13 ciudades
+2018-04-01,td,11.4277,13 ciudades
+2018-04-01,tgp,67.0011,13 ciudades
+2018-04-01,to,59.3444,13 ciudades
+2018-04-01,desocupados,450.9473,Bogotá
+2018-04-01,fuerza_trabajo,4192.208,Bogotá
+2018-04-01,ocupados,3741.2603,Bogotá
+2018-04-01,pet,5919.132,Bogotá
+2018-04-01,td,10.7568,Bogotá
+2018-04-01,tgp,70.8247,Bogotá
+2018-04-01,to,63.2062,Bogotá
+2018-05-01,desocupados,1201.3223,13 ciudades
+2018-05-01,fuerza_trabajo,11080.8913,13 ciudades
+2018-05-01,ocupados,9879.5697,13 ciudades
+2018-05-01,pet,16419.5793,13 ciudades
+2018-05-01,td,10.8414,13 ciudades
+2018-05-01,tgp,67.4858,13 ciudades
+2018-05-01,to,60.1694,13 ciudades
+2018-05-01,desocupados,438.1067,Bogotá
+2018-05-01,fuerza_trabajo,4262.856,Bogotá
+2018-05-01,ocupados,3824.749,Bogotá
+2018-05-01,pet,5927.943,Bogotá
+2018-05-01,td,10.2773,Bogotá
+2018-05-01,tgp,71.9112,Bogotá
+2018-05-01,to,64.5207,Bogotá
+2018-06-01,desocupados,1214.741,13 ciudades
+2018-06-01,fuerza_trabajo,11073.2137,13 ciudades
+2018-06-01,ocupados,9858.472,13 ciudades
+2018-06-01,pet,16453.555,13 ciudades
+2018-06-01,td,10.9701,13 ciudades
+2018-06-01,tgp,67.2998,13 ciudades
+2018-06-01,to,59.917,13 ciudades
+2018-06-01,desocupados,454.6393,Bogotá
+2018-06-01,fuerza_trabajo,4238.0897,Bogotá
+2018-06-01,ocupados,3783.45,Bogotá
+2018-06-01,pet,5937.7147,Bogotá
+2018-06-01,td,10.7275,Bogotá
+2018-06-01,tgp,71.3758,Bogotá
+2018-06-01,to,63.719,Bogotá
+2018-07-01,desocupados,1200.2993,13 ciudades
+2018-07-01,fuerza_trabajo,11159.1187,13 ciudades
+2018-07-01,ocupados,9958.818,13 ciudades
+2018-07-01,pet,16488.3517,13 ciudades
+2018-07-01,td,10.7562,13 ciudades
+2018-07-01,tgp,67.6788,13 ciudades
+2018-07-01,to,60.3991,13 ciudades
+2018-07-01,desocupados,460.016,Bogotá
+2018-07-01,fuerza_trabajo,4305.1353,Bogotá
+2018-07-01,ocupados,3845.1187,Bogotá
+2018-07-01,pet,5948.1223,Bogotá
+2018-07-01,td,10.6853,Bogotá
+2018-07-01,tgp,72.3781,Bogotá
+2018-07-01,to,64.6442,Bogotá
+2018-08-01,desocupados,1191.198,13 ciudades
+2018-08-01,fuerza_trabajo,11087.5127,13 ciudades
+2018-08-01,ocupados,9896.315,13 ciudades
+2018-08-01,pet,16524.7277,13 ciudades
+2018-08-01,td,10.7436,13 ciudades
+2018-08-01,tgp,67.0965,13 ciudades
+2018-08-01,to,59.8879,13 ciudades
+2018-08-01,desocupados,440.72,Bogotá
+2018-08-01,fuerza_trabajo,4239.7307,Bogotá
+2018-08-01,ocupados,3799.0103,Bogotá
+2018-08-01,pet,5959.425,Bogotá
+2018-08-01,td,10.395,Bogotá
+2018-08-01,tgp,71.1433,Bogotá
+2018-08-01,to,63.7479,Bogotá
+2018-09-01,desocupados,1175.7323,13 ciudades
+2018-09-01,fuerza_trabajo,11158.4277,13 ciudades
+2018-09-01,ocupados,9982.6957,13 ciudades
+2018-09-01,pet,16562.2447,13 ciudades
+2018-09-01,td,10.5367,13 ciudades
+2018-09-01,tgp,67.3727,13 ciudades
+2018-09-01,to,60.2738,13 ciudades
+2018-09-01,desocupados,411.9293,Bogotá
+2018-09-01,fuerza_trabajo,4299.251,Bogotá
+2018-09-01,ocupados,3887.3213,Bogotá
+2018-09-01,pet,5971.499,Bogotá
+2018-09-01,td,9.5814,Bogotá
+2018-09-01,tgp,71.9962,Bogotá
+2018-09-01,to,65.0979,Bogotá
+2018-10-01,desocupados,1179.9267,13 ciudades
+2018-10-01,fuerza_trabajo,11128.7787,13 ciudades
+2018-10-01,ocupados,9948.8517,13 ciudades
+2018-10-01,pet,16600.72,13 ciudades
+2018-10-01,td,10.6025,13 ciudades
+2018-10-01,tgp,67.0379,13 ciudades
+2018-10-01,to,59.9302,13 ciudades
+2018-10-01,desocupados,412.7013,Bogotá
+2018-10-01,fuerza_trabajo,4249.2267,Bogotá
+2018-10-01,ocupados,3836.5253,Bogotá
+2018-10-01,pet,5984.239,Bogotá
+2018-10-01,td,9.7124,Bogotá
+2018-10-01,tgp,71.007,Bogotá
+2018-10-01,to,64.1105,Bogotá
+2018-11-01,desocupados,1171.1867,13 ciudades
+2018-11-01,fuerza_trabajo,11147.1493,13 ciudades
+2018-11-01,ocupados,9975.961,13 ciudades
+2018-11-01,pet,16639.994,13 ciudades
+2018-11-01,td,10.5066,13 ciudades
+2018-11-01,tgp,66.9901,13 ciudades
+2018-11-01,to,59.9517,13 ciudades
+2018-11-01,desocupados,415.408,Bogotá
+2018-11-01,fuerza_trabajo,4265.5607,Bogotá
+2018-11-01,ocupados,3850.1527,Bogotá
+2018-11-01,pet,5997.5573,Bogotá
+2018-11-01,td,9.7386,Bogotá
+2018-11-01,tgp,71.1216,Bogotá
+2018-11-01,to,64.1953,Bogotá
+2018-12-01,desocupados,1180.8687,13 ciudades
+2018-12-01,fuerza_trabajo,11129.1653,13 ciudades
+2018-12-01,ocupados,9948.2953,13 ciudades
+2018-12-01,pet,16679.43,13 ciudades
+2018-12-01,td,10.6106,13 ciudades
+2018-12-01,tgp,66.7239,13 ciudades
+2018-12-01,to,59.6441,13 ciudades
+2018-12-01,desocupados,433.8387,Bogotá
+2018-12-01,fuerza_trabajo,4262.4603,Bogotá
+2018-12-01,ocupados,3828.622,Bogotá
+2018-12-01,pet,6011.1853,Bogotá
+2018-12-01,td,10.1781,Bogotá
+2018-12-01,tgp,70.9088,Bogotá
+2018-12-01,to,63.6916,Bogotá
+2019-01-01,desocupados,1303.82,13 ciudades
+2019-01-01,fuerza_trabajo,11108.2263,13 ciudades
+2019-01-01,ocupados,9804.406,13 ciudades
+2019-01-01,pet,16719.7007,13 ciudades
+2019-01-01,td,11.7374,13 ciudades
+2019-01-01,tgp,66.4379,13 ciudades
+2019-01-01,to,58.6398,13 ciudades
+2019-01-01,desocupados,487.0607,Bogotá
+2019-01-01,fuerza_trabajo,4281.0587,Bogotá
+2019-01-01,ocupados,3793.9983,Bogotá
+2019-01-01,pet,6025.3117,Bogotá
+2019-01-01,td,11.3771,Bogotá
+2019-01-01,tgp,71.0512,Bogotá
+2019-01-01,to,62.9677,Bogotá
+2019-02-01,desocupados,1407.2033,13 ciudades
+2019-02-01,fuerza_trabajo,11135.4023,13 ciudades
+2019-02-01,ocupados,9728.1983,13 ciudades
+2019-02-01,pet,16760.1903,13 ciudades
+2019-02-01,td,12.6372,13 ciudades
+2019-02-01,tgp,66.4396,13 ciudades
+2019-02-01,to,58.0435,13 ciudades
+2019-02-01,desocupados,549.631,Bogotá
+2019-02-01,fuerza_trabajo,4317.5137,Bogotá
+2019-02-01,ocupados,3767.883,Bogotá
+2019-02-01,pet,6039.682,Bogotá
+2019-02-01,td,12.7303,Bogotá
+2019-02-01,tgp,71.4858,Bogotá
+2019-02-01,to,62.3855,Bogotá
+2019-03-01,desocupados,1456.1877,13 ciudades
+2019-03-01,fuerza_trabajo,11156.391,13 ciudades
+2019-03-01,ocupados,9700.2027,13 ciudades
+2019-03-01,pet,16799.8307,13 ciudades
+2019-03-01,td,13.0525,13 ciudades
+2019-03-01,tgp,66.4078,13 ciudades
+2019-03-01,to,57.7399,13 ciudades
+2019-03-01,desocupados,575.069,Bogotá
+2019-03-01,fuerza_trabajo,4330.936,Bogotá
+2019-03-01,ocupados,3755.8673,Bogotá
+2019-03-01,pet,6053.8657,Bogotá
+2019-03-01,td,13.2782,Bogotá
+2019-03-01,tgp,71.54,Bogotá
+2019-03-01,to,62.0408,Bogotá
+2019-04-01,desocupados,1364.6563,13 ciudades
+2019-04-01,fuerza_trabajo,11177.1547,13 ciudades
+2019-04-01,ocupados,9812.497,13 ciudades
+2019-04-01,pet,16839.3247,13 ciudades
+2019-04-01,td,12.2093,13 ciudades
+2019-04-01,tgp,66.3753,13 ciudades
+2019-04-01,to,58.2713,13 ciudades
+2019-04-01,desocupados,514.656,Bogotá
+2019-04-01,fuerza_trabajo,4311.6943,Bogotá
+2019-04-01,ocupados,3797.0387,Bogotá
+2019-04-01,pet,6068.0737,Bogotá
+2019-04-01,td,11.9363,Bogotá
+2019-04-01,tgp,71.0554,Bogotá
+2019-04-01,to,62.574,Bogotá
+2019-05-01,desocupados,1327.767,13 ciudades
+2019-05-01,fuerza_trabajo,11229.2047,13 ciudades
+2019-05-01,ocupados,9901.4383,13 ciudades
+2019-05-01,pet,16878.05,13 ciudades
+2019-05-01,td,11.8242,13 ciudades
+2019-05-01,tgp,66.5314,13 ciudades
+2019-05-01,to,58.6646,13 ciudades
+2019-05-01,desocupados,476.5927,Bogotá
+2019-05-01,fuerza_trabajo,4325.2147,Bogotá
+2019-05-01,ocupados,3848.6223,Bogotá
+2019-05-01,pet,6082.0417,Bogotá
+2019-05-01,td,11.0189,Bogotá
+2019-05-01,tgp,71.1145,Bogotá
+2019-05-01,to,63.2785,Bogotá
+2019-06-01,desocupados,1278.7037,13 ciudades
+2019-06-01,fuerza_trabajo,11240.994,13 ciudades
+2019-06-01,ocupados,9962.2903,13 ciudades
+2019-06-01,pet,16917.568,13 ciudades
+2019-06-01,td,11.3754,13 ciudades
+2019-06-01,tgp,66.4457,13 ciudades
+2019-06-01,to,58.8872,13 ciudades
+2019-06-01,desocupados,445.0587,Bogotá
+2019-06-01,fuerza_trabajo,4332.2363,Bogotá
+2019-06-01,ocupados,3887.1773,Bogotá
+2019-06-01,pet,6096.2913,Bogotá
+2019-06-01,td,10.2732,Bogotá
+2019-06-01,tgp,71.0635,Bogotá
+2019-06-01,to,63.763,Bogotá
+2019-07-01,desocupados,1264.6397,13 ciudades
+2019-07-01,fuerza_trabajo,11323.1977,13 ciudades
+2019-07-01,ocupados,10058.558,13 ciudades
+2019-07-01,pet,16955.9577,13 ciudades
+2019-07-01,td,11.1686,13 ciudades
+2019-07-01,tgp,66.7801,13 ciudades
+2019-07-01,to,59.3217,13 ciudades
+2019-07-01,desocupados,455.2,Bogotá
+2019-07-01,fuerza_trabajo,4394.4257,Bogotá
+2019-07-01,ocupados,3939.2253,Bogotá
+2019-07-01,pet,6110.0903,Bogotá
+2019-07-01,td,10.3586,Bogotá
+2019-07-01,tgp,71.9208,Bogotá
+2019-07-01,to,64.4708,Bogotá
+2019-08-01,desocupados,1263.2863,13 ciudades
+2019-08-01,fuerza_trabajo,11289.8907,13 ciudades
+2019-08-01,ocupados,10026.604,13 ciudades
+2019-08-01,pet,16993.9243,13 ciudades
+2019-08-01,td,11.1895,13 ciudades
+2019-08-01,tgp,66.4349,13 ciudades
+2019-08-01,to,59.0011,13 ciudades
+2019-08-01,desocupados,450.0397,Bogotá
+2019-08-01,fuerza_trabajo,4341.7243,Bogotá
+2019-08-01,ocupados,3891.6843,Bogotá
+2019-08-01,pet,6123.659,Bogotá
+2019-08-01,td,10.3655,Bogotá
+2019-08-01,tgp,70.9008,Bogotá
+2019-08-01,to,63.5516,Bogotá
+2019-09-01,desocupados,1244.907,13 ciudades
+2019-09-01,fuerza_trabajo,11279.755,13 ciudades
+2019-09-01,ocupados,10034.8487,13 ciudades
+2019-09-01,pet,17030.974,13 ciudades
+2019-09-01,td,11.0366,13 ciudades
+2019-09-01,tgp,66.2308,13 ciudades
+2019-09-01,to,58.9212,13 ciudades
+2019-09-01,desocupados,440.4513,Bogotá
+2019-09-01,fuerza_trabajo,4326.2187,Bogotá
+2019-09-01,ocupados,3885.7677,Bogotá
+2019-09-01,pet,6136.802,Bogotá
+2019-09-01,td,10.181,Bogotá
+2019-09-01,tgp,70.4963,Bogotá
+2019-09-01,to,63.3191,Bogotá
+2019-10-01,desocupados,1232.6083,13 ciudades
+2019-10-01,fuerza_trabajo,11273.321,13 ciudades
+2019-10-01,ocupados,10040.713,13 ciudades
+2019-10-01,pet,17067.1797,13 ciudades
+2019-10-01,td,10.9339,13 ciudades
+2019-10-01,tgp,66.0526,13 ciudades
+2019-10-01,to,58.8305,13 ciudades
+2019-10-01,desocupados,433.1763,Bogotá
+2019-10-01,fuerza_trabajo,4313.1997,Bogotá
+2019-10-01,ocupados,3880.0237,Bogotá
+2019-10-01,pet,6149.5473,Bogotá
+2019-10-01,td,10.043,Bogotá
+2019-10-01,tgp,70.1385,Bogotá
+2019-10-01,to,63.0945,Bogotá
+2019-11-01,desocupados,1197.443,13 ciudades
+2019-11-01,fuerza_trabajo,11358.8123,13 ciudades
+2019-11-01,ocupados,10161.37,13 ciudades
+2019-11-01,pet,17102.5857,13 ciudades
+2019-11-01,td,10.542,13 ciudades
+2019-11-01,tgp,66.4158,13 ciudades
+2019-11-01,to,59.4142,13 ciudades
+2019-11-01,desocupados,419.5043,Bogotá
+2019-11-01,fuerza_trabajo,4376.6817,Bogotá
+2019-11-01,ocupados,3957.178,Bogotá
+2019-11-01,pet,6161.918,Bogotá
+2019-11-01,td,9.585,Bogotá
+2019-11-01,tgp,71.0279,Bogotá
+2019-11-01,to,64.2199,Bogotá
+2019-12-01,desocupados,1220.186,13 ciudades
+2019-12-01,fuerza_trabajo,11413.563,13 ciudades
+2019-12-01,ocupados,10193.3777,13 ciudades
+2019-12-01,pet,17136.9147,13 ciudades
+2019-12-01,td,10.6907,13 ciudades
+2019-12-01,tgp,66.6022,13 ciudades
+2019-12-01,to,59.482,13 ciudades
+2019-12-01,desocupados,426.3517,Bogotá
+2019-12-01,fuerza_trabajo,4377.447,Bogotá
+2019-12-01,ocupados,3951.0957,Bogotá
+2019-12-01,pet,6173.829,Bogotá
+2019-12-01,td,9.7397,Bogotá
+2019-12-01,tgp,70.9033,Bogotá
+2019-12-01,to,63.9975,Bogotá
+2020-01-01,desocupados,1333.0337,13 ciudades
+2020-01-01,fuerza_trabajo,11424.2257,13 ciudades
+2020-01-01,ocupados,10091.1923,13 ciudades
+2020-01-01,pet,17171.004,13 ciudades
+2020-01-01,td,11.6685,13 ciudades
+2020-01-01,tgp,66.5321,13 ciudades
+2020-01-01,to,58.7688,13 ciudades
+2020-01-01,desocupados,468.4123,Bogotá
+2020-01-01,fuerza_trabajo,4374.9647,Bogotá
+2020-01-01,ocupados,3906.5527,Bogotá
+2020-01-01,pet,6185.581,Bogotá
+2020-01-01,td,10.7067,Bogotá
+2020-01-01,tgp,70.7284,Bogotá
+2020-01-01,to,63.1558,Bogotá
+2020-02-01,desocupados,1386.4183,13 ciudades
+2020-02-01,fuerza_trabajo,11407.5697,13 ciudades
+2020-02-01,ocupados,10021.1507,13 ciudades
+2020-02-01,pet,17204.5503,13 ciudades
+2020-02-01,td,12.1535,13 ciudades
+2020-02-01,tgp,66.3055,13 ciudades
+2020-02-01,to,58.2471,13 ciudades
+2020-02-01,desocupados,482.4627,Bogotá
+2020-02-01,fuerza_trabajo,4359.455,Bogotá
+2020-02-01,ocupados,3876.9923,Bogotá
+2020-02-01,pet,6197.0787,Bogotá
+2020-02-01,td,11.067,Bogotá
+2020-02-01,tgp,70.3469,Bogotá
+2020-02-01,to,62.5616,Bogotá
+2020-03-01,desocupados,1460.8797,13 ciudades
+2020-03-01,fuerza_trabajo,11110.4,13 ciudades
+2020-03-01,ocupados,9649.519,13 ciudades
+2020-03-01,pet,17237.2983,13 ciudades
+2020-03-01,td,13.1488,13 ciudades
+2020-03-01,tgp,64.4556,13 ciudades
+2020-03-01,to,55.9805,13 ciudades
+2020-03-01,desocupados,513.1697,Bogotá
+2020-03-01,fuerza_trabajo,4235.6973,Bogotá
+2020-03-01,ocupados,3722.5277,Bogotá
+2020-03-01,pet,6208.2487,Bogotá
+2020-03-01,td,12.1154,Bogotá
+2020-03-01,tgp,68.2269,Bogotá
+2020-03-01,to,59.961,Bogotá
+2020-04-01,desocupados,1725.417,13 ciudades
+2020-04-01,fuerza_trabajo,10494.7493,13 ciudades
+2020-04-01,ocupados,8769.3317,13 ciudades
+2020-04-01,pet,17269.665,13 ciudades
+2020-04-01,td,16.4408,13 ciudades
+2020-04-01,tgp,60.7698,13 ciudades
+2020-04-01,to,50.7788,13 ciudades
+2020-04-01,desocupados,584.7553,Bogotá
+2020-04-01,fuerza_trabajo,3926.1837,Bogotá
+2020-04-01,ocupados,3341.4283,Bogotá
+2020-04-01,pet,6219.2433,Bogotá
+2020-04-01,td,14.8937,Bogotá
+2020-04-01,tgp,63.1296,Bogotá
+2020-04-01,to,53.7272,Bogotá
+2020-05-01,desocupados,2150.682,13 ciudades
+2020-05-01,fuerza_trabajo,10198.466,13 ciudades
+2020-05-01,ocupados,8047.7837,13 ciudades
+2020-05-01,pet,17301.4047,13 ciudades
+2020-05-01,td,21.0883,13 ciudades
+2020-05-01,tgp,58.9459,13 ciudades
+2020-05-01,to,46.5152,13 ciudades
+2020-05-01,desocupados,744.303,Bogotá
+2020-05-01,fuerza_trabajo,3796.068,Bogotá
+2020-05-01,ocupados,3051.765,Bogotá
+2020-05-01,pet,6229.9853,Bogotá
+2020-05-01,td,19.6072,Bogotá
+2020-05-01,tgp,60.9322,Bogotá
+2020-05-01,to,48.9851,Bogotá
+2020-06-01,desocupados,2570.8737,13 ciudades
+2020-06-01,fuerza_trabajo,10220.0933,13 ciudades
+2020-06-01,ocupados,7649.22,13 ciudades
+2020-06-01,pet,17333.6483,13 ciudades
+2020-06-01,td,25.1551,13 ciudades
+2020-06-01,tgp,58.961,13 ciudades
+2020-06-01,to,44.1293,13 ciudades
+2020-06-01,desocupados,911.89,Bogotá
+2020-06-01,fuerza_trabajo,3801.2957,Bogotá
+2020-06-01,ocupados,2889.4057,Bogotá
+2020-06-01,pet,6240.873,Bogotá
+2020-06-01,td,23.9889,Bogotá
+2020-06-01,tgp,60.9097,Bogotá
+2020-06-01,to,46.2981,Bogotá
+2020-07-01,desocupados,2711.506,13 ciudades
+2020-07-01,fuerza_trabajo,10611.458,13 ciudades
+2020-07-01,ocupados,7899.9527,13 ciudades
+2020-07-01,pet,17364.1277,13 ciudades
+2020-07-01,td,25.5526,13 ciudades
+2020-07-01,tgp,61.1114,13 ciudades
+2020-07-01,to,45.4958,13 ciudades
+2020-07-01,desocupados,1030.3023,Bogotá
+2020-07-01,fuerza_trabajo,4034.014,Bogotá
+2020-07-01,ocupados,3003.7117,Bogotá
+2020-07-01,pet,6251.2197,Bogotá
+2020-07-01,td,25.5404,Bogotá
+2020-07-01,tgp,64.5316,Bogotá
+2020-07-01,to,48.05,Bogotá
+2020-08-01,desocupados,2559.4197,13 ciudades
+2020-08-01,fuerza_trabajo,10729.3657,13 ciudades
+2020-08-01,ocupados,8169.947,13 ciudades
+2020-08-01,pet,17392.225,13 ciudades
+2020-08-01,td,23.8543,13 ciudades
+2020-08-01,tgp,61.6906,13 ciudades
+2020-08-01,to,46.9747,13 ciudades
+2020-08-01,desocupados,1002.6343,Bogotá
+2020-08-01,fuerza_trabajo,4104.2623,Bogotá
+2020-08-01,ocupados,3101.6283,Bogotá
+2020-08-01,pet,6260.9007,Bogotá
+2020-08-01,td,24.4291,Bogotá
+2020-08-01,tgp,65.5539,Bogotá
+2020-08-01,to,49.5397,Bogotá
+2020-09-01,desocupados,2344.7263,13 ciudades
+2020-09-01,fuerza_trabajo,10900.0497,13 ciudades
+2020-09-01,ocupados,8555.324,13 ciudades
+2020-09-01,pet,17417.61,13 ciudades
+2020-09-01,td,21.5112,13 ciudades
+2020-09-01,tgp,62.5806,13 ciudades
+2020-09-01,to,49.1188,13 ciudades
+2020-09-01,desocupados,936.063,Bogotá
+2020-09-01,fuerza_trabajo,4202.484,Bogotá
+2020-09-01,ocupados,3266.4213,Bogotá
+2020-09-01,pet,6269.807,Bogotá
+2020-09-01,td,22.274,Bogotá
+2020-09-01,tgp,67.0273,Bogotá
+2020-09-01,to,52.0976,Bogotá
+2020-10-01,desocupados,2086.8387,13 ciudades
+2020-10-01,fuerza_trabajo,11129.584,13 ciudades
+2020-10-01,ocupados,9042.7467,13 ciudades
+2020-10-01,pet,17441.659,13 ciudades
+2020-10-01,td,18.7504,13 ciudades
+2020-10-01,tgp,63.8104,13 ciudades
+2020-10-01,to,51.8457,13 ciudades
+2020-10-01,desocupados,821.0927,Bogotá
+2020-10-01,fuerza_trabajo,4275.4387,Bogotá
+2020-10-01,ocupados,3454.3463,Bogotá
+2020-10-01,pet,6278.322,Bogotá
+2020-10-01,td,19.2049,Bogotá
+2020-10-01,tgp,68.0984,Bogotá
+2020-10-01,to,55.0202,Bogotá
+2020-11-01,desocupados,1955.0963,13 ciudades
+2020-11-01,fuerza_trabajo,11282.6557,13 ciudades
+2020-11-01,ocupados,9327.5613,13 ciudades
+2020-11-01,pet,17465.6137,13 ciudades
+2020-11-01,td,17.3283,13 ciudades
+2020-11-01,tgp,64.5993,13 ciudades
+2020-11-01,to,53.4053,13 ciudades
+2020-11-01,desocupados,750.408,Bogotá
+2020-11-01,fuerza_trabajo,4340.3877,Bogotá
+2020-11-01,ocupados,3589.98,Bogotá
+2020-11-01,pet,6286.79,Bogotá
+2020-11-01,td,17.289,Bogotá
+2020-11-01,tgp,69.0398,Bogotá
+2020-11-01,to,57.1035,Bogotá
+2020-12-01,desocupados,1851.541,13 ciudades
+2020-12-01,fuerza_trabajo,11309.319,13 ciudades
+2020-12-01,ocupados,9457.7807,13 ciudades
+2020-12-01,pet,17489.1947,13 ciudades
+2020-12-01,td,16.3718,13 ciudades
+2020-12-01,tgp,64.6646,13 ciudades
+2020-12-01,to,54.0779,13 ciudades
+2020-12-01,desocupados,707.9317,Bogotá
+2020-12-01,fuerza_trabajo,4348.3323,Bogotá
+2020-12-01,ocupados,3640.401,Bogotá
+2020-12-01,pet,6295.1023,Bogotá
+2020-12-01,td,16.2805,Bogotá
+2020-12-01,tgp,69.0748,Bogotá
+2020-12-01,to,57.8291,Bogotá
+2021-01-01,desocupados,1912.7357,13 ciudades
+2021-01-01,fuerza_trabajo,11210.7473,13 ciudades
+2021-01-01,ocupados,9298.012,13 ciudades
+2021-01-01,pet,17512.8603,13 ciudades
+2021-01-01,td,17.0616,13 ciudades
+2021-01-01,tgp,64.0144,13 ciudades
+2021-01-01,to,53.0925,13 ciudades
+2021-01-01,desocupados,760.2477,Bogotá
+2021-01-01,fuerza_trabajo,4326.192,Bogotá
+2021-01-01,ocupados,3565.9447,Bogotá
+2021-01-01,pet,6303.4227,Bogotá
+2021-01-01,td,17.5731,Bogotá
+2021-01-01,tgp,68.6324,Bogotá
+2021-01-01,to,56.5716,Bogotá
+2021-02-01,desocupados,1998.4877,13 ciudades
+2021-02-01,fuerza_trabajo,11227.4397,13 ciudades
+2021-02-01,ocupados,9228.9513,13 ciudades
+2021-02-01,pet,17536.3227,13 ciudades
+2021-02-01,td,17.8,13 ciudades
+2021-02-01,tgp,64.0239,13 ciudades
+2021-02-01,to,52.6276,13 ciudades
+2021-02-01,desocupados,843.991,Bogotá
+2021-02-01,fuerza_trabajo,4352.9917,Bogotá
+2021-02-01,ocupados,3509.0007,Bogotá
+2021-02-01,pet,6311.639,Bogotá
+2021-02-01,td,19.3888,Bogotá
+2021-02-01,tgp,68.9677,Bogotá
+2021-02-01,to,55.5957,Bogotá
+2021-03-01,desocupados,2030.0173,13 ciudades
+2021-03-01,fuerza_trabajo,11256.4303,13 ciudades
+2021-03-01,ocupados,9226.4113,13 ciudades
+2021-03-01,pet,17559.0483,13 ciudades
+2021-03-01,td,18.0343,13 ciudades
+2021-03-01,tgp,64.1062,13 ciudades
+2021-03-01,to,52.5451,13 ciudades
+2021-03-01,desocupados,872.0483,Bogotá
+2021-03-01,fuerza_trabajo,4372.2033,Bogotá
+2021-03-01,ocupados,3500.155,Bogotá
+2021-03-01,pet,6319.5667,Bogotá
+2021-03-01,td,19.9453,Bogotá
+2021-03-01,tgp,69.1852,Bogotá
+2021-03-01,to,55.386,Bogotá
+2021-04-01,desocupados,1959.6533,13 ciudades
+2021-04-01,fuerza_trabajo,11280.0997,13 ciudades
+2021-04-01,ocupados,9320.446,13 ciudades
+2021-04-01,pet,17581.51,13 ciudades
+2021-04-01,td,17.3727,13 ciudades
+2021-04-01,tgp,64.1589,13 ciudades
+2021-04-01,to,53.0128,13 ciudades
+2021-04-01,desocupados,826.654,Bogotá
+2021-04-01,fuerza_trabajo,4397.0403,Bogotá
+2021-04-01,ocupados,3570.3863,Bogotá
+2021-04-01,pet,6327.3563,Bogotá
+2021-04-01,td,18.8002,Bogotá
+2021-04-01,tgp,69.4925,Bogotá
+2021-04-01,to,56.4278,Bogotá
+2021-05-01,desocupados,1894.598,13 ciudades
+2021-05-01,fuerza_trabajo,11236.2447,13 ciudades
+2021-05-01,ocupados,9341.647,13 ciudades
+2021-05-01,pet,17603.4237,13 ciudades
+2021-05-01,td,16.8615,13 ciudades
+2021-05-01,tgp,63.8299,13 ciudades
+2021-05-01,to,53.0672,13 ciudades
+2021-05-01,desocupados,765.0043,Bogotá
+2021-05-01,fuerza_trabajo,4337.1883,Bogotá
+2021-05-01,ocupados,3572.184,Bogotá
+2021-05-01,pet,6334.9087,Bogotá
+2021-05-01,td,17.6383,Bogotá
+2021-05-01,tgp,68.4649,Bogotá
+2021-05-01,to,56.3889,Bogotá
+2021-06-01,desocupados,1879.7377,13 ciudades
+2021-06-01,fuerza_trabajo,11243.034,13 ciudades
+2021-06-01,ocupados,9363.2973,13 ciudades
+2021-06-01,pet,17625.744,13 ciudades
+2021-06-01,td,16.7191,13 ciudades
+2021-06-01,tgp,63.7876,13 ciudades
+2021-06-01,to,53.1228,13 ciudades
+2021-06-01,desocupados,761.5487,Bogotá
+2021-06-01,fuerza_trabajo,4312.654,Bogotá
+2021-06-01,ocupados,3551.1053,Bogotá
+2021-06-01,pet,6342.5447,Bogotá
+2021-06-01,td,17.6585,Bogotá
+2021-06-01,tgp,67.9956,Bogotá
+2021-06-01,to,55.9887,Bogotá
+2021-07-01,desocupados,1776.892,13 ciudades
+2021-07-01,fuerza_trabajo,11235.245,13 ciudades
+2021-07-01,ocupados,9458.3533,13 ciudades
+2021-07-01,pet,17647.4447,13 ciudades
+2021-07-01,td,15.8153,13 ciudades
+2021-07-01,tgp,63.665,13 ciudades
+2021-07-01,to,53.5962,13 ciudades
+2021-07-01,desocupados,715.469,Bogotá
+2021-07-01,fuerza_trabajo,4268.4603,Bogotá
+2021-07-01,ocupados,3552.9913,Bogotá
+2021-07-01,pet,6349.9077,Bogotá
+2021-07-01,td,16.7618,Bogotá
+2021-07-01,tgp,67.2208,Bogotá
+2021-07-01,to,55.9534,Bogotá
+2021-08-01,desocupados,1656.6167,13 ciudades
+2021-08-01,fuerza_trabajo,11227.6577,13 ciudades
+2021-08-01,ocupados,9571.0403,13 ciudades
+2021-08-01,pet,17668.981,13 ciudades
+2021-08-01,td,14.7548,13 ciudades
+2021-08-01,tgp,63.5445,13 ciudades
+2021-08-01,to,54.1686,13 ciudades
+2021-08-01,desocupados,678.2173,Bogotá
+2021-08-01,fuerza_trabajo,4293.4253,Bogotá
+2021-08-01,ocupados,3615.208,Bogotá
+2021-08-01,pet,6357.148,Bogotá
+2021-08-01,td,15.7966,Bogotá
+2021-08-01,tgp,67.537,Bogotá
+2021-08-01,to,56.8684,Bogotá
+2021-09-01,desocupados,1538.6343,13 ciudades
+2021-09-01,fuerza_trabajo,11174.2343,13 ciudades
+2021-09-01,ocupados,9635.5987,13 ciudades
+2021-09-01,pet,17690.1147,13 ciudades
+2021-09-01,td,13.7695,13 ciudades
+2021-09-01,tgp,63.1665,13 ciudades
+2021-09-01,to,54.4688,13 ciudades
+2021-09-01,desocupados,599.1373,Bogotá
+2021-09-01,fuerza_trabajo,4288.1667,Bogotá
+2021-09-01,ocupados,3689.0293,Bogotá
+2021-09-01,pet,6364.1817,Bogotá
+2021-09-01,td,13.9719,Bogotá
+2021-09-01,tgp,67.3797,Bogotá
+2021-09-01,to,57.9655,Bogotá
+2021-10-01,desocupados,1471.2683,13 ciudades
+2021-10-01,fuerza_trabajo,11153.7457,13 ciudades
+2021-10-01,ocupados,9682.477,13 ciudades
+2021-10-01,pet,17710.8737,13 ciudades
+2021-10-01,td,13.1908,13 ciudades
+2021-10-01,tgp,62.9768,13 ciudades
+2021-10-01,to,54.6697,13 ciudades
+2021-10-01,desocupados,574.6167,Bogotá
+2021-10-01,fuerza_trabajo,4269.999,Bogotá
+2021-10-01,ocupados,3695.3823,Bogotá
+2021-10-01,pet,6371.031,Bogotá
+2021-10-01,td,13.4571,Bogotá
+2021-10-01,tgp,67.0221,Bogotá
+2021-10-01,to,58.0029,Bogotá
+2021-11-01,desocupados,1429.2833,13 ciudades
+2021-11-01,fuerza_trabajo,11168.5307,13 ciudades
+2021-11-01,ocupados,9739.2473,13 ciudades
+2021-11-01,pet,17731.2783,13 ciudades
+2021-11-01,td,12.7974,13 ciudades
+2021-11-01,tgp,62.9877,13 ciudades
+2021-11-01,to,54.9269,13 ciudades
+2021-11-01,desocupados,552.2273,Bogotá
+2021-11-01,fuerza_trabajo,4236.861,Bogotá
+2021-11-01,ocupados,3684.6337,Bogotá
+2021-11-01,pet,6377.7073,Bogotá
+2021-11-01,td,13.0339,Bogotá
+2021-11-01,tgp,66.4324,Bogotá
+2021-11-01,to,57.7736,Bogotá
+2021-12-01,desocupados,1357.562,13 ciudades
+2021-12-01,fuerza_trabajo,11149.3477,13 ciudades
+2021-12-01,ocupados,9791.7853,13 ciudades
+2021-12-01,pet,17751.153,13 ciudades
+2021-12-01,td,12.1762,13 ciudades
+2021-12-01,tgp,62.8091,13 ciudades
+2021-12-01,to,55.1614,13 ciudades
+2021-12-01,desocupados,539.9883,Bogotá
+2021-12-01,fuerza_trabajo,4183.3613,Bogotá
+2021-12-01,ocupados,3643.3727,Bogotá
+2021-12-01,pet,6384.1647,Bogotá
+2021-12-01,td,12.908,Bogotá
+2021-12-01,tgp,65.5272,Bogotá
+2021-12-01,to,57.0689,Bogotá
+2022-01-01,desocupados,1446.5773,13 ciudades
+2022-01-01,fuerza_trabajo,11277.192,13 ciudades
+2022-01-01,ocupados,9830.6143,13 ciudades
+2022-01-01,pet,17770.984,13 ciudades
+2022-01-01,td,12.8275,13 ciudades
+2022-01-01,tgp,63.4585,13 ciudades
+2022-01-01,to,55.3183,13 ciudades
+2022-01-01,desocupados,587.301,Bogotá
+2022-01-01,fuerza_trabajo,4230.061,Bogotá
+2022-01-01,ocupados,3642.7593,Bogotá
+2022-01-01,pet,6390.5637,Bogotá
+2022-01-01,td,13.884,Bogotá
+2022-01-01,tgp,66.1923,Bogotá
+2022-01-01,to,57.0022,Bogotá
+2022-02-01,desocupados,1484.4527,13 ciudades
+2022-02-01,fuerza_trabajo,11417.1553,13 ciudades
+2022-02-01,ocupados,9932.7017,13 ciudades
+2022-02-01,pet,17790.5863,13 ciudades
+2022-02-01,td,13.0019,13 ciudades
+2022-02-01,tgp,64.1753,13 ciudades
+2022-02-01,to,55.8312,13 ciudades
+2022-02-01,desocupados,605.3187,Bogotá
+2022-02-01,fuerza_trabajo,4264.6617,Bogotá
+2022-02-01,ocupados,3659.3423,Bogotá
+2022-02-01,pet,6396.8547,Bogotá
+2022-02-01,td,14.1938,Bogotá
+2022-02-01,tgp,66.6681,Bogotá
+2022-02-01,to,57.2053,Bogotá
+2022-03-01,desocupados,1557.3067,13 ciudades
+2022-03-01,fuerza_trabajo,11634.054,13 ciudades
+2022-03-01,ocupados,10076.747,13 ciudades
+2022-03-01,pet,17809.5803,13 ciudades
+2022-03-01,td,13.3858,13 ciudades
+2022-03-01,tgp,65.3247,13 ciudades
+2022-03-01,to,56.5805,13 ciudades
+2022-03-01,desocupados,633.0397,Bogotá
+2022-03-01,fuerza_trabajo,4334.4497,Bogotá
+2022-03-01,ocupados,3701.4097,Bogotá
+2022-03-01,pet,6402.9287,Bogotá
+2022-03-01,td,14.6048,Bogotá
+2022-03-01,tgp,67.6948,Bogotá
+2022-03-01,to,57.8081,Bogotá
+2022-04-01,desocupados,1420.805,13 ciudades
+2022-04-01,fuerza_trabajo,11705.2347,13 ciudades
+2022-04-01,ocupados,10284.4297,13 ciudades
+2022-04-01,pet,17828.406,13 ciudades
+2022-04-01,td,12.1382,13 ciudades
+2022-04-01,tgp,65.655,13 ciudades
+2022-04-01,to,57.6856,13 ciudades
+2022-04-01,desocupados,545.167,Bogotá
+2022-04-01,fuerza_trabajo,4328.899,Bogotá
+2022-04-01,ocupados,3783.7317,Bogotá
+2022-04-01,pet,6408.9357,Bogotá
+2022-04-01,td,12.5937,Bogotá
+2022-04-01,tgp,67.5447,Bogotá
+2022-04-01,to,59.0384,Bogotá
+2022-05-01,desocupados,1353.7327,13 ciudades
+2022-05-01,fuerza_trabajo,11694.5177,13 ciudades
+2022-05-01,ocupados,10340.7857,13 ciudades
+2022-05-01,pet,17846.8983,13 ciudades
+2022-05-01,td,11.5758,13 ciudades
+2022-05-01,tgp,65.5269,13 ciudades
+2022-05-01,to,57.9416,13 ciudades
+2022-05-01,desocupados,496.4787,Bogotá
+2022-05-01,fuerza_trabajo,4315.602,Bogotá
+2022-05-01,ocupados,3819.1233,Bogotá
+2022-05-01,pet,6414.8317,Bogotá
+2022-05-01,td,11.5043,Bogotá
+2022-05-01,tgp,67.2754,Bogotá
+2022-05-01,to,59.5358,Bogotá
+2022-06-01,desocupados,1314.8907,13 ciudades
+2022-06-01,fuerza_trabajo,11668.1063,13 ciudades
+2022-06-01,ocupados,10353.2167,13 ciudades
+2022-06-01,pet,17865.933,13 ciudades
+2022-06-01,td,11.2691,13 ciudades
+2022-06-01,tgp,65.3092,13 ciudades
+2022-06-01,to,57.9495,13 ciudades
+2022-06-01,desocupados,478.2073,Bogotá
+2022-06-01,fuerza_trabajo,4296.4983,Bogotá
+2022-06-01,ocupados,3818.291,Bogotá
+2022-06-01,pet,6420.9023,Bogotá
+2022-06-01,td,11.1302,Bogotá
+2022-06-01,tgp,66.9142,Bogotá
+2022-06-01,to,59.4666,Bogotá
+2022-07-01,desocupados,1322.006,13 ciudades
+2022-07-01,fuerza_trabajo,11656.1477,13 ciudades
+2022-07-01,ocupados,10334.142,13 ciudades
+2022-07-01,pet,17884.7103,13 ciudades
+2022-07-01,td,11.3417,13 ciudades
+2022-07-01,tgp,65.1738,13 ciudades
+2022-07-01,to,57.782,13 ciudades
+2022-07-01,desocupados,476.4683,Bogotá
+2022-07-01,fuerza_trabajo,4259.608,Bogotá
+2022-07-01,ocupados,3783.14,Bogotá
+2022-07-01,pet,6426.9013,Bogotá
+2022-07-01,td,11.1857,Bogotá
+2022-07-01,tgp,66.2778,Bogotá
+2022-07-01,to,58.8641,Bogotá
+2022-08-01,desocupados,1315.333,13 ciudades
+2022-08-01,fuerza_trabajo,11666.766,13 ciudades
+2022-08-01,ocupados,10351.433,13 ciudades
+2022-08-01,pet,17903.672,13 ciudades
+2022-08-01,td,11.2742,13 ciudades
+2022-08-01,tgp,65.1641,13 ciudades
+2022-08-01,to,57.8174,13 ciudades
+2022-08-01,desocupados,475.1043,Bogotá
+2022-08-01,fuerza_trabajo,4242.449,Bogotá
+2022-08-01,ocupados,3767.3447,Bogotá
+2022-08-01,pet,6432.9777,Bogotá
+2022-08-01,td,11.1988,Bogotá
+2022-08-01,tgp,65.9484,Bogotá
+2022-08-01,to,58.563,Bogotá
+2022-09-01,desocupados,1274.9523,13 ciudades
+2022-09-01,fuerza_trabajo,11757.6347,13 ciudades
+2022-09-01,ocupados,10482.683,13 ciudades
+2022-09-01,pet,17922.6387,13 ciudades
+2022-09-01,td,10.8436,13 ciudades
+2022-09-01,tgp,65.6021,13 ciudades
+2022-09-01,to,58.4885,13 ciudades
+2022-09-01,desocupados,431.141,Bogotá
+2022-09-01,fuerza_trabajo,4280.2437,Bogotá
+2022-09-01,ocupados,3849.1027,Bogotá
+2022-09-01,pet,6439.0757,Bogotá
+2022-09-01,td,10.0728,Bogotá
+2022-09-01,tgp,66.473,Bogotá
+2022-09-01,to,59.7773,Bogotá
+2022-10-01,desocupados,1226.743,13 ciudades
+2022-10-01,fuerza_trabajo,11809.8453,13 ciudades
+2022-10-01,ocupados,10583.1027,13 ciudades
+2022-10-01,pet,17941.6417,13 ciudades
+2022-10-01,td,10.3875,13 ciudades
+2022-10-01,tgp,65.8237,13 ciudades
+2022-10-01,to,58.9863,13 ciudades
+2022-10-01,desocupados,410.9737,Bogotá
+2022-10-01,fuerza_trabajo,4292.8633,Bogotá
+2022-10-01,ocupados,3881.8897,Bogotá
+2022-10-01,pet,6445.201,Bogotá
+2022-10-01,td,9.5734,Bogotá
+2022-10-01,tgp,66.6056,Bogotá
+2022-10-01,to,60.2291,Bogotá
+2022-11-01,desocupados,1163.4103,13 ciudades
+2022-11-01,fuerza_trabajo,11846.324,13 ciudades
+2022-11-01,ocupados,10682.9137,13 ciudades
+2022-11-01,pet,17960.704,13 ciudades
+2022-11-01,td,9.8209,13 ciudades
+2022-11-01,tgp,65.9569,13 ciudades
+2022-11-01,to,59.4794,13 ciudades
+2022-11-01,desocupados,394.9617,Bogotá
+2022-11-01,fuerza_trabajo,4328.229,Bogotá
+2022-11-01,ocupados,3933.2673,Bogotá
+2022-11-01,pet,6451.3537,Bogotá
+2022-11-01,td,9.1252,Bogotá
+2022-11-01,tgp,67.0902,Bogotá
+2022-11-01,to,60.9681,Bogotá
+2022-12-01,desocupados,1175.1027,13 ciudades
+2022-12-01,fuerza_trabajo,11816.7177,13 ciudades
+2022-12-01,ocupados,10641.6147,13 ciudades
+2022-12-01,pet,17979.6297,13 ciudades
+2022-12-01,td,9.9444,13 ciudades
+2022-12-01,tgp,65.7228,13 ciudades
+2022-12-01,to,59.1871,13 ciudades
+2022-12-01,desocupados,423.231,Bogotá
+2022-12-01,fuerza_trabajo,4304.4137,Bogotá
+2022-12-01,ocupados,3881.1827,Bogotá
+2022-12-01,pet,6457.4667,Bogotá
+2022-12-01,td,9.8325,Bogotá
+2022-12-01,tgp,66.6579,Bogotá
+2022-12-01,to,60.1038,Bogotá
+2023-01-01,desocupados,1355.7333,13 ciudades
+2023-01-01,fuerza_trabajo,11814.064,13 ciudades
+2023-01-01,ocupados,10458.3307,13 ciudades
+2023-01-01,pet,17998.8653,13 ciudades
+2023-01-01,td,11.4756,13 ciudades
+2023-01-01,tgp,65.6378,13 ciudades
+2023-01-01,to,58.1055,13 ciudades
+2023-01-01,desocupados,523.172,Bogotá
+2023-01-01,fuerza_trabajo,4352.2373,Bogotá
+2023-01-01,ocupados,3829.0653,Bogotá
+2023-01-01,pet,6463.6753,Bogotá
+2023-01-01,td,12.0208,Bogotá
+2023-01-01,tgp,67.3338,Bogotá
+2023-01-01,to,59.2398,Bogotá
+2023-02-01,desocupados,1449.093,13 ciudades
+2023-02-01,fuerza_trabajo,11807.393,13 ciudades
+2023-02-01,ocupados,10358.3003,13 ciudades
+2023-02-01,pet,18018.2223,13 ciudades
+2023-02-01,td,12.2728,13 ciudades
+2023-02-01,tgp,65.5303,13 ciudades
+2023-02-01,to,57.4879,13 ciudades
+2023-02-01,desocupados,563.019,Bogotá
+2023-02-01,fuerza_trabajo,4361.2467,Bogotá
+2023-02-01,ocupados,3798.2277,Bogotá
+2023-02-01,pet,6469.9137,Bogotá
+2023-02-01,td,12.9096,Bogotá
+2023-02-01,tgp,67.4081,Bogotá
+2023-02-01,to,58.706,Bogotá
+2023-03-01,desocupados,1441.563,13 ciudades
+2023-03-01,fuerza_trabajo,11868.753,13 ciudades
+2023-03-01,ocupados,10427.1903,13 ciudades
+2023-03-01,pet,18037.3003,13 ciudades
+2023-03-01,td,12.1459,13 ciudades
+2023-03-01,tgp,65.8012,13 ciudades
+2023-03-01,to,57.809,13 ciudades
+2023-03-01,desocupados,555.394,Bogotá
+2023-03-01,fuerza_trabajo,4423.2883,Bogotá
+2023-03-01,ocupados,3867.894,Bogotá
+2023-03-01,pet,6476.046,Bogotá
+2023-03-01,td,12.5561,Bogotá
+2023-03-01,tgp,68.3023,Bogotá
+2023-03-01,to,59.7262,Bogotá
+2023-04-01,desocupados,1312.3077,13 ciudades
+2023-04-01,fuerza_trabajo,11910.8237,13 ciudades
+2023-04-01,ocupados,10598.516,13 ciudades
+2023-04-01,pet,18056.5413,13 ciudades
+2023-04-01,td,11.0178,13 ciudades
+2023-04-01,tgp,65.964,13 ciudades
+2023-04-01,to,58.6963,13 ciudades
+2023-04-01,desocupados,474.671,Bogotá
+2023-04-01,fuerza_trabajo,4423.9987,Bogotá
+2023-04-01,ocupados,3949.3273,Bogotá
+2023-04-01,pet,6482.2077,Bogotá
+2023-04-01,td,10.7295,Bogotá
+2023-04-01,tgp,68.2483,Bogotá
+2023-04-01,to,60.9257,Bogotá
+2023-05-01,desocupados,1305.762,13 ciudades
+2023-05-01,fuerza_trabajo,11953.1843,13 ciudades
+2023-05-01,ocupados,10647.4223,13 ciudades
+2023-05-01,pet,18075.7503,13 ciudades
+2023-05-01,td,10.924,13 ciudades
+2023-05-01,tgp,66.1283,13 ciudades
+2023-05-01,to,58.9045,13 ciudades
+2023-05-01,desocupados,479.4367,Bogotá
+2023-05-01,fuerza_trabajo,4451.7643,Bogotá
+2023-05-01,ocupados,3972.3273,Bogotá
+2023-05-01,pet,6488.332,Bogotá
+2023-05-01,td,10.7696,Bogotá
+2023-05-01,tgp,68.6118,Bogotá
+2023-05-01,to,61.2226,Bogotá
+2023-06-01,desocupados,1240.235,13 ciudades
+2023-06-01,fuerza_trabajo,11954.4187,13 ciudades
+2023-06-01,ocupados,10714.1837,13 ciudades
+2023-06-01,pet,18095.8063,13 ciudades
+2023-06-01,td,10.3747,13 ciudades
+2023-06-01,tgp,66.0618,13 ciudades
+2023-06-01,to,59.2081,13 ciudades
+2023-06-01,desocupados,446.9533,Bogotá
+2023-06-01,fuerza_trabajo,4441.0123,Bogotá
+2023-06-01,ocupados,3994.059,Bogotá
+2023-06-01,pet,6494.6943,Bogotá
+2023-06-01,td,10.0642,Bogotá
+2023-06-01,tgp,68.3791,Bogotá
+2023-06-01,to,61.4973,Bogotá
+2023-07-01,desocupados,1196.343,13 ciudades
+2023-07-01,fuerza_trabajo,12035.1444,13 ciudades
+2023-07-01,ocupados,10838.8014,13 ciudades
+2023-07-01,pet,18115.868,13 ciudades
+2023-07-01,td,9.9404,13 ciudades
+2023-07-01,tgp,66.4343,13 ciudades
+2023-07-01,to,59.8304,13 ciudades
+2023-07-01,desocupados,449.9746,Bogotá
+2023-07-01,fuerza_trabajo,4524.7613,Bogotá
+2023-07-01,ocupados,4074.7868,Bogotá
+2023-07-01,pet,6501.0213,Bogotá
+2023-07-01,td,9.9447,Bogotá
+2023-07-01,tgp,69.6008,Bogotá
+2023-07-01,to,62.6792,Bogotá
+2023-08-01,desocupados,1137.0409,13 ciudades
+2023-08-01,fuerza_trabajo,12092.4769,13 ciudades
+2023-08-01,ocupados,10955.4361,13 ciudades
+2023-08-01,pet,18136.3947,13 ciudades
+2023-08-01,td,9.4029,13 ciudades
+2023-08-01,tgp,66.6752,13 ciudades
+2023-08-01,to,60.4058,13 ciudades
+2023-08-01,desocupados,419.2287,Bogotá
+2023-08-01,fuerza_trabajo,4548.5992,Bogotá
+2023-08-01,ocupados,4129.3704,Bogotá
+2023-08-01,pet,6507.4497,Bogotá
+2023-08-01,td,9.2167,Bogotá
+2023-08-01,tgp,69.8983,Bogotá
+2023-08-01,to,63.456,Bogotá
+2023-09-01,desocupados,1170.9833,13 ciudades
+2023-09-01,fuerza_trabajo,12111.1291,13 ciudades
+2023-09-01,ocupados,10940.1457,13 ciudades
+2023-09-01,pet,18157.158,13 ciudades
+2023-09-01,td,9.6687,13 ciudades
+2023-09-01,tgp,66.7017,13 ciudades
+2023-09-01,to,60.2525,13 ciudades
+2023-09-01,desocupados,444.2087,Bogotá
+2023-09-01,fuerza_trabajo,4587.4696,Bogotá
+2023-09-01,ocupados,4143.2609,Bogotá
+2023-09-01,pet,6513.9077,Bogotá
+2023-09-01,td,9.6831,Bogotá
+2023-09-01,tgp,70.4258,Bogotá
+2023-09-01,to,63.6064,Bogotá
+2023-10-01,desocupados,1136.6277,13 ciudades
+2023-10-01,fuerza_trabajo,12104.5058,13 ciudades
+2023-10-01,ocupados,10967.8781,13 ciudades
+2023-10-01,pet,18178.1177,13 ciudades
+2023-10-01,td,9.3901,13 ciudades
+2023-10-01,tgp,66.5883,13 ciudades
+2023-10-01,to,60.3356,13 ciudades
+2023-10-01,desocupados,427.068,Bogotá
+2023-10-01,fuerza_trabajo,4577.1059,Bogotá
+2023-10-01,ocupados,4150.0379,Bogotá
+2023-10-01,pet,6520.3883,Bogotá
+2023-10-01,td,9.3305,Bogotá
+2023-10-01,tgp,70.1968,Bogotá
+2023-10-01,to,63.6471,Bogotá
+2023-11-01,desocupados,1105.1358,13 ciudades
+2023-11-01,fuerza_trabajo,12170.8406,13 ciudades
+2023-11-01,ocupados,11065.7047,13 ciudades
+2023-11-01,pet,18199.2503,13 ciudades
+2023-11-01,td,9.0802,13 ciudades
+2023-11-01,tgp,66.8755,13 ciudades
+2023-11-01,to,60.8031,13 ciudades
+2023-11-01,desocupados,404.6493,Bogotá
+2023-11-01,fuerza_trabajo,4626.0981,Bogotá
+2023-11-01,ocupados,4221.4488,Bogotá
+2023-11-01,pet,6526.8877,Bogotá
+2023-11-01,td,8.7471,Bogotá
+2023-11-01,tgp,70.8776,Bogotá
+2023-11-01,to,64.6778,Bogotá
+2023-12-01,desocupados,1128.5353,13 ciudades
+2023-12-01,fuerza_trabajo,12161.3889,13 ciudades
+2023-12-01,ocupados,11032.8536,13 ciudades
+2023-12-01,pet,18220.2757,13 ciudades
+2023-12-01,td,9.2797,13 ciudades
+2023-12-01,tgp,66.7465,13 ciudades
+2023-12-01,to,60.5526,13 ciudades
+2023-12-01,desocupados,433.1553,Bogotá
+2023-12-01,fuerza_trabajo,4627.2443,Bogotá
+2023-12-01,ocupados,4194.0889,Bogotá
+2023-12-01,pet,6533.3223,Bogotá
+2023-12-01,td,9.361,Bogotá
+2023-12-01,tgp,70.8253,Bogotá
+2023-12-01,to,64.1953,Bogotá
+2024-01-01,desocupados,1262.631,13 ciudades
+2024-01-01,fuerza_trabajo,12125.1928,13 ciudades
+2024-01-01,ocupados,10862.5618,13 ciudades
+2024-01-01,pet,18241.6297,13 ciudades
+2024-01-01,td,10.4133,13 ciudades
+2024-01-01,tgp,66.4699,13 ciudades
+2024-01-01,to,59.5482,13 ciudades
+2024-01-01,desocupados,477.2131,Bogotá
+2024-01-01,fuerza_trabajo,4622.4781,Bogotá
+2024-01-01,ocupados,4145.265,Bogotá
+2024-01-01,pet,6539.8327,Bogotá
+2024-01-01,td,10.3237,Bogotá
+2024-01-01,tgp,70.6819,Bogotá
+2024-01-01,to,63.3849,Bogotá
+2024-02-01,desocupados,1379.9982,13 ciudades
+2024-02-01,fuerza_trabajo,12092.4475,13 ciudades
+2024-02-01,ocupados,10712.4493,13 ciudades
+2024-02-01,pet,18263.0337,13 ciudades
+2024-02-01,td,11.4121,13 ciudades
+2024-02-01,tgp,66.2127,13 ciudades
+2024-02-01,to,58.6565,13 ciudades
+2024-02-01,desocupados,524.0581,Bogotá
+2024-02-01,fuerza_trabajo,4599.0696,Bogotá
+2024-02-01,ocupados,4075.0114,Bogotá
+2024-02-01,pet,6546.3353,Bogotá
+2024-02-01,td,11.3949,Bogotá
+2024-02-01,tgp,70.2541,Bogotá
+2024-02-01,to,62.2487,Bogotá
+2024-03-01,desocupados,1407.7916,13 ciudades
+2024-03-01,fuerza_trabajo,12156.8662,13 ciudades
+2024-03-01,ocupados,10749.0746,13 ciudades
+2024-03-01,pet,18284.2273,13 ciudades
+2024-03-01,td,11.5802,13 ciudades
+2024-03-01,tgp,66.4883,13 ciudades
+2024-03-01,to,58.7888,13 ciudades
+2024-03-01,desocupados,494.7676,Bogotá
+2024-03-01,fuerza_trabajo,4647.3929,Bogotá
+2024-03-01,ocupados,4152.6252,Bogotá
+2024-03-01,pet,6552.7587,Bogotá
+2024-03-01,td,10.6461,Bogotá
+2024-03-01,tgp,70.9227,Bogotá
+2024-03-01,to,63.3722,Bogotá
+2024-04-01,desocupados,1332.0306,13 ciudades
+2024-04-01,fuerza_trabajo,12212.3494,13 ciudades
+2024-04-01,ocupados,10880.3188,13 ciudades
+2024-04-01,pet,18305.402,13 ciudades
+2024-04-01,td,10.9072,13 ciudades
+2024-04-01,tgp,66.7145,13 ciudades
+2024-04-01,to,59.4377,13 ciudades
+2024-04-01,desocupados,472.2214,Bogotá
+2024-04-01,fuerza_trabajo,4682.4024,Bogotá
+2024-04-01,ocupados,4210.181,Bogotá
+2024-04-01,pet,6559.159,Bogotá
+2024-04-01,td,10.085,Bogotá
+2024-04-01,tgp,71.3872,Bogotá
+2024-04-01,to,64.1878,Bogotá
+2024-05-01,desocupados,1283.8767,13 ciudades
+2024-05-01,fuerza_trabajo,12262.0875,13 ciudades
+2024-05-01,ocupados,10978.2107,13 ciudades
+2024-05-01,pet,18326.2827,13 ciudades
+2024-05-01,td,10.4703,13 ciudades
+2024-05-01,tgp,66.9098,13 ciudades
+2024-05-01,to,59.9042,13 ciudades
+2024-05-01,desocupados,466.4975,Bogotá
+2024-05-01,fuerza_trabajo,4731.2726,Bogotá
+2024-05-01,ocupados,4264.7751,Bogotá
+2024-05-01,pet,6565.4643,Bogotá
+2024-05-01,td,9.8599,Bogotá
+2024-05-01,tgp,72.063,Bogotá
+2024-05-01,to,64.9577,Bogotá
+2024-06-01,desocupados,1261.5894,13 ciudades
+2024-06-01,fuerza_trabajo,12267.9705,13 ciudades
+2024-06-01,ocupados,11006.3811,13 ciudades
+2024-06-01,pet,18347.5343,13 ciudades
+2024-06-01,td,10.2836,13 ciudades
+2024-06-01,tgp,66.8644,13 ciudades
+2024-06-01,to,59.9883,13 ciudades
+2024-06-01,desocupados,474.7263,Bogotá
+2024-06-01,fuerza_trabajo,4714.7866,Bogotá
+2024-06-01,ocupados,4240.0603,Bogotá
+2024-06-01,pet,6571.8757,Bogotá
+2024-06-01,td,10.0689,Bogotá
+2024-06-01,tgp,71.7419,Bogotá
+2024-06-01,to,64.5183,Bogotá
+2024-07-01,desocupados,1259.8134,13 ciudades
+2024-07-01,fuerza_trabajo,12305.2806,13 ciudades
+2024-07-01,ocupados,11045.4671,13 ciudades
+2024-07-01,pet,18368.419,13 ciudades
+2024-07-01,td,10.238,13 ciudades
+2024-07-01,tgp,66.9915,13 ciudades
+2024-07-01,to,60.1329,13 ciudades
+2024-07-01,desocupados,470.3513,Bogotá
+2024-07-01,fuerza_trabajo,4722.855,Bogotá
+2024-07-01,ocupados,4252.5037,Bogotá
+2024-07-01,pet,6578.1763,Bogotá
+2024-07-01,td,9.959,Bogotá
+2024-07-01,tgp,71.7958,Bogotá
+2024-07-01,to,64.6456,Bogotá
+2024-08-01,desocupados,1249.6273,13 ciudades
+2024-08-01,fuerza_trabajo,12329.3209,13 ciudades
+2024-08-01,ocupados,11079.6936,13 ciudades
+2024-08-01,pet,18389.375,13 ciudades
+2024-08-01,td,10.1354,13 ciudades
+2024-08-01,tgp,67.0459,13 ciudades
+2024-08-01,to,60.2505,13 ciudades
+2024-08-01,desocupados,464.591,Bogotá
+2024-08-01,fuerza_trabajo,4720.0118,Bogotá
+2024-08-01,ocupados,4255.4208,Bogotá
+2024-08-01,pet,6584.4987,Bogotá
+2024-08-01,td,9.843,Bogotá
+2024-08-01,tgp,71.6837,Bogotá
+2024-08-01,to,64.6279,Bogotá
+2024-09-01,desocupados,1204.0406,13 ciudades
+2024-09-01,fuerza_trabajo,12296.9772,13 ciudades
+2024-09-01,ocupados,11092.9366,13 ciudades
+2024-09-01,pet,18410.1503,13 ciudades
+2024-09-01,td,9.7914,13 ciudades
+2024-09-01,tgp,66.7946,13 ciudades
+2024-09-01,to,60.2545,13 ciudades
+2024-09-01,desocupados,437.8028,Bogotá
+2024-09-01,fuerza_trabajo,4682.9652,Bogotá
+2024-09-01,ocupados,4245.1623,Bogotá
+2024-09-01,pet,6590.772,Bogotá
+2024-09-01,td,9.3488,Bogotá
+2024-09-01,tgp,71.0534,Bogotá
+2024-09-01,to,64.4107,Bogotá
+2024-10-01,desocupados,1173.6703,13 ciudades
+2024-10-01,fuerza_trabajo,12295.2989,13 ciudades
+2024-10-01,ocupados,11121.6286,13 ciudades
+2024-10-01,pet,18430.77,13 ciudades
+2024-10-01,td,9.5457,13 ciudades
+2024-10-01,tgp,66.7107,13 ciudades
+2024-10-01,to,60.3427,13 ciudades
+2024-10-01,desocupados,431.718,Bogotá
+2024-10-01,fuerza_trabajo,4656.0455,Bogotá
+2024-10-01,ocupados,4224.3275,Bogotá
+2024-10-01,pet,6597.004,Bogotá
+2024-10-01,td,9.2722,Bogotá
+2024-10-01,tgp,70.5782,Bogotá
+2024-10-01,to,64.034,Bogotá
+2024-11-01,desocupados,1090.8295,13 ciudades
+2024-11-01,fuerza_trabajo,12278.3374,13 ciudades
+2024-11-01,ocupados,11187.5078,13 ciudades
+2024-11-01,pet,18451.2363,13 ciudades
+2024-11-01,td,8.8842,13 ciudades
+2024-11-01,tgp,66.5448,13 ciudades
+2024-11-01,to,60.6328,13 ciudades
+2024-11-01,desocupados,395.8023,Bogotá
+2024-11-01,fuerza_trabajo,4632.8452,Bogotá
+2024-11-01,ocupados,4237.0428,Bogotá
+2024-11-01,pet,6603.198,Bogotá
+2024-11-01,td,8.5434,Bogotá
+2024-11-01,tgp,70.1606,Bogotá
+2024-11-01,to,64.1665,Bogotá
+2024-12-01,desocupados,1085.063,13 ciudades
+2024-12-01,fuerza_trabajo,12280.5005,13 ciudades
+2024-12-01,ocupados,11195.4375,13 ciudades
+2024-12-01,pet,18471.358,13 ciudades
+2024-12-01,td,8.8357,13 ciudades
+2024-12-01,tgp,66.484,13 ciudades
+2024-12-01,to,60.6097,13 ciudades
+2024-12-01,desocupados,407.2211,Bogotá
+2024-12-01,fuerza_trabajo,4641.2395,Bogotá
+2024-12-01,ocupados,4234.0184,Bogotá
+2024-12-01,pet,6609.2907,Bogotá
+2024-12-01,td,8.774,Bogotá
+2024-12-01,tgp,70.223,Bogotá
+2024-12-01,to,64.0616,Bogotá
+2025-01-01,desocupados,1146.4627,13 ciudades
+2025-01-01,fuerza_trabajo,12229.1919,13 ciudades
+2025-01-01,ocupados,11082.7293,13 ciudades
+2025-01-01,pet,18491.5797,13 ciudades
+2025-01-01,td,9.3748,13 ciudades
+2025-01-01,tgp,66.1338,13 ciudades
+2025-01-01,to,59.9339,13 ciudades
+2025-01-01,desocupados,433.3943,Bogotá
+2025-01-01,fuerza_trabajo,4669.2091,Bogotá
+2025-01-01,ocupados,4235.8148,Bogotá
+2025-01-01,pet,6615.4217,Bogotá
+2025-01-01,td,9.282,Bogotá
+2025-01-01,tgp,70.5807,Bogotá
+2025-01-01,to,64.0294,Bogotá
+2025-02-01,desocupados,1220.6121,13 ciudades
+2025-02-01,fuerza_trabajo,12248.2606,13 ciudades
+2025-02-01,ocupados,11027.6484,13 ciudades
+2025-02-01,pet,18511.7053,13 ciudades
+2025-02-01,td,9.9656,13 ciudades
+2025-02-01,tgp,66.1649,13 ciudades
+2025-02-01,to,59.5712,13 ciudades
+2025-02-01,desocupados,467.8622,Bogotá
+2025-02-01,fuerza_trabajo,4695.361,Bogotá
+2025-02-01,ocupados,4227.4989,Bogotá
+2025-02-01,pet,6621.529,Bogotá
+2025-02-01,td,9.9643,Bogotá
+2025-02-01,tgp,70.9105,Bogotá
+2025-02-01,to,63.8448,Bogotá
+2025-03-01,desocupados,1242.5951,13 ciudades
+2025-03-01,fuerza_trabajo,12345.4264,13 ciudades
+2025-03-01,ocupados,11102.8313,13 ciudades
+2025-03-01,pet,18531.3223,13 ciudades
+2025-03-01,td,10.0652,13 ciudades
+2025-03-01,tgp,66.6192,13 ciudades
+2025-03-01,to,59.9139,13 ciudades
+2025-03-01,desocupados,476.5542,Bogotá
+2025-03-01,fuerza_trabajo,4730.0025,Bogotá
+2025-03-01,ocupados,4253.4483,Bogotá
+2025-03-01,pet,6627.4897,Bogotá
+2025-03-01,td,10.0751,Bogotá
+2025-03-01,tgp,71.3694,Bogotá
+2025-03-01,to,64.1789,Bogotá
+2025-04-01,desocupados,1149.0303,13 ciudades
+2025-04-01,fuerza_trabajo,12371.5341,13 ciudades
+2025-04-01,ocupados,11222.5039,13 ciudades
+2025-04-01,pet,18550.8807,13 ciudades
+2025-04-01,td,9.2877,13 ciudades
+2025-04-01,tgp,66.6897,13 ciudades
+2025-04-01,to,60.4958,13 ciudades
+2025-04-01,desocupados,417.7704,Bogotá
+2025-04-01,fuerza_trabajo,4686.2394,Bogotá
+2025-04-01,ocupados,4268.469,Bogotá
+2025-04-01,pet,6633.4373,Bogotá
+2025-04-01,td,8.9148,Bogotá
+2025-04-01,tgp,70.6457,Bogotá
+2025-04-01,to,64.3478,Bogotá
+2025-05-01,desocupados,1115.4978,13 ciudades
+2025-05-01,fuerza_trabajo,12369.4471,13 ciudades
+2025-05-01,ocupados,11253.9493,13 ciudades
+2025-05-01,pet,18570.184,13 ciudades
+2025-05-01,td,9.0182,13 ciudades
+2025-05-01,tgp,66.6092,13 ciudades
+2025-05-01,to,60.6022,13 ciudades
+2025-05-01,desocupados,404.5618,Bogotá
+2025-05-01,fuerza_trabajo,4649.0563,Bogotá
+2025-05-01,ocupados,4244.4945,Bogotá
+2025-05-01,pet,6639.3113,Bogotá
+2025-05-01,td,8.702,Bogotá
+2025-05-01,tgp,70.0232,Bogotá
+2025-05-01,to,63.9297,Bogotá
+2025-06-01,desocupados,1070.9276,13 ciudades
+2025-06-01,fuerza_trabajo,12325.1091,13 ciudades
+2025-06-01,ocupados,11254.1815,13 ciudades
+2025-06-01,pet,18590.111,13 ciudades
+2025-06-01,td,8.689,13 ciudades
+2025-06-01,tgp,66.2993,13 ciudades
+2025-06-01,to,60.5385,13 ciudades
+2025-06-01,desocupados,387.5174,Bogotá
+2025-06-01,fuerza_trabajo,4644.4078,Bogotá
+2025-06-01,ocupados,4256.8904,Bogotá
+2025-06-01,pet,6645.3807,Bogotá
+2025-06-01,td,8.3437,Bogotá
+2025-06-01,tgp,69.8893,Bogotá
+2025-06-01,to,64.0579,Bogotá
+2025-07-01,desocupados,1065.629,13 ciudades
+2025-07-01,fuerza_trabajo,12408.6826,13 ciudades
+2025-07-01,ocupados,11343.0535,13 ciudades
+2025-07-01,pet,18609.8153,13 ciudades
+2025-07-01,td,8.5878,13 ciudades
+2025-07-01,tgp,66.6782,13 ciudades
+2025-07-01,to,60.952,13 ciudades
+2025-07-01,desocupados,399.5532,Bogotá
+2025-07-01,fuerza_trabajo,4696.2906,Bogotá
+2025-07-01,ocupados,4296.7374,Bogotá
+2025-07-01,pet,6651.3877,Bogotá
+2025-07-01,td,8.5078,Bogotá
+2025-07-01,tgp,70.6062,Bogotá
+2025-07-01,to,64.5991,Bogotá
+2025-08-01,desocupados,1018.6479,13 ciudades
+2025-08-01,fuerza_trabajo,12431.7988,13 ciudades
+2025-08-01,ocupados,11413.1509,13 ciudades
+2025-08-01,pet,18629.736,13 ciudades
+2025-08-01,td,8.1939,13 ciudades
+2025-08-01,tgp,66.7309,13 ciudades
+2025-08-01,to,61.2631,13 ciudades
+2025-08-01,desocupados,386.2716,Bogotá
+2025-08-01,fuerza_trabajo,4720.5111,Bogotá
+2025-08-01,ocupados,4334.2395,Bogotá
+2025-08-01,pet,6657.4687,Bogotá
+2025-08-01,td,8.1828,Bogotá
+2025-08-01,tgp,70.9055,Bogotá
+2025-08-01,to,65.1034,Bogotá
+2025-09-01,desocupados,1010.7932,13 ciudades
+2025-09-01,fuerza_trabajo,12441.0326,13 ciudades
+2025-09-01,ocupados,11430.2394,13 ciudades
+2025-09-01,pet,18649.6623,13 ciudades
+2025-09-01,td,8.1247,13 ciudades
+2025-09-01,tgp,66.7092,13 ciudades
+2025-09-01,to,61.2893,13 ciudades
+2025-09-01,desocupados,378.807,Bogotá
+2025-09-01,fuerza_trabajo,4699.7352,Bogotá
+2025-09-01,ocupados,4320.9282,Bogotá
+2025-09-01,pet,6663.5597,Bogotá
+2025-09-01,td,8.0602,Bogotá
+2025-09-01,tgp,70.5289,Bogotá
+2025-09-01,to,64.8441,Bogotá
+2025-10-01,desocupados,997.9222,13 ciudades
+2025-10-01,fuerza_trabajo,12495.2207,13 ciudades
+2025-10-01,ocupados,11497.2984,13 ciudades
+2025-10-01,pet,18669.5963,13 ciudades
+2025-10-01,td,7.9864,13 ciudades
+2025-10-01,tgp,66.9282,13 ciudades
+2025-10-01,to,61.583,13 ciudades
+2025-10-01,desocupados,359.9445,Bogotá
+2025-10-01,fuerza_trabajo,4691.4849,Bogotá
+2025-10-01,ocupados,4331.5404,Bogotá
+2025-10-01,pet,6669.661,Bogotá
+2025-10-01,td,7.6723,Bogotá
+2025-10-01,tgp,70.3407,Bogotá
+2025-10-01,to,64.9439,Bogotá
+2025-11-01,desocupados,979.8108,13 ciudades
+2025-11-01,fuerza_trabajo,12546.5686,13 ciudades
+2025-11-01,ocupados,11566.7579,13 ciudades
+2025-11-01,pet,18689.5467,13 ciudades
+2025-11-01,td,7.8094,13 ciudades
+2025-11-01,tgp,67.1315,13 ciudades
+2025-11-01,to,61.8889,13 ciudades
+2025-11-01,desocupados,328.1573,Bogotá
+2025-11-01,fuerza_trabajo,4705.3126,Bogotá
+2025-11-01,ocupados,4377.1553,Bogotá
+2025-11-01,pet,6675.771,Bogotá
+2025-11-01,td,6.9742,Bogotá
+2025-11-01,tgp,70.4834,Bogotá
+2025-11-01,to,65.5678,Bogotá
+2025-12-01,desocupados,968.3515,13 ciudades
+2025-12-01,fuerza_trabajo,12581.8382,13 ciudades
+2025-12-01,ocupados,11613.4867,13 ciudades
+2025-12-01,pet,18709.277,13 ciudades
+2025-12-01,td,7.6964,13 ciudades
+2025-12-01,tgp,67.2492,13 ciudades
+2025-12-01,to,62.0734,13 ciudades
+2025-12-01,desocupados,305.7189,Bogotá
+2025-12-01,fuerza_trabajo,4716.9194,Bogotá
+2025-12-01,ocupados,4411.2006,Bogotá
+2025-12-01,pet,6681.8193,Bogotá
+2025-12-01,td,6.4813,Bogotá
+2025-12-01,tgp,70.5933,Bogotá
+2025-12-01,to,66.018,Bogotá
+2026-01-01,desocupados,1063.4031,13 ciudades
+2026-01-01,fuerza_trabajo,12448.366,13 ciudades
+2026-01-01,ocupados,11384.963,13 ciudades
+2026-01-01,pet,18729.2197,13 ciudades
+2026-01-01,td,8.5425,13 ciudades
+2026-01-01,tgp,66.4649,13 ciudades
+2026-01-01,to,60.7872,13 ciudades
+2026-01-01,desocupados,352.8794,Bogotá
+2026-01-01,fuerza_trabajo,4697.8556,Bogotá
+2026-01-01,ocupados,4344.9762,Bogotá
+2026-01-01,pet,6687.9397,Bogotá
+2026-01-01,td,7.5115,Bogotá
+2026-01-01,tgp,70.2437,Bogotá
+2026-01-01,to,64.9673,Bogotá
+2026-02-01,desocupados,1140.8224,13 ciudades
+2026-02-01,fuerza_trabajo,12401.8211,13 ciudades
+2026-02-01,ocupados,11260.9987,13 ciudades
+2026-02-01,pet,18749.152,13 ciudades
+2026-02-01,td,9.1988,13 ciudades
+2026-02-01,tgp,66.146,13 ciudades
+2026-02-01,to,60.0614,13 ciudades
+2026-02-01,desocupados,384.0972,Bogotá
+2026-02-01,fuerza_trabajo,4692.3896,Bogotá
+2026-02-01,ocupados,4308.2924,Bogotá
+2026-02-01,pet,6694.064,Bogotá
+2026-02-01,td,8.1855,Bogotá
+2026-02-01,tgp,70.0978,Bogotá
+2026-02-01,to,64.3599,Bogotá
+2026-03-01,desocupados,1209.3239,13 ciudades
+2026-03-01,fuerza_trabajo,12437.0499,13 ciudades
+2026-03-01,ocupados,11227.726,13 ciudades
+2026-03-01,pet,18768.6437,13 ciudades
+2026-03-01,td,9.7236,13 ciudades
+2026-03-01,tgp,66.265,13 ciudades
+2026-03-01,to,59.8217,13 ciudades
+2026-03-01,desocupados,413.0521,Bogotá
+2026-03-01,fuerza_trabajo,4695.2932,Bogotá
+2026-03-01,ocupados,4282.2411,Bogotá
+2026-03-01,pet,6700.059,Bogotá
+2026-03-01,td,8.7972,Bogotá
+2026-03-01,tgp,70.0784,Bogotá
+2026-03-01,to,63.9135,Bogotá
+2026-04-01,desocupados,1143.2284,13 ciudades
+2026-04-01,fuerza_trabajo,12529.5574,13 ciudades
+2026-04-01,ocupados,11386.3289,13 ciudades
+2026-04-01,pet,18788.1067,13 ciudades
+2026-04-01,td,9.1243,13 ciudades
+2026-04-01,tgp,66.6888,13 ciudades
+2026-04-01,to,60.6039,13 ciudades
+2026-04-01,desocupados,385.4903,Bogotá
+2026-04-01,fuerza_trabajo,4713.922,Bogotá
+2026-04-01,ocupados,4328.4317,Bogotá
+2026-04-01,pet,6706.0547,Bogotá
+2026-04-01,td,8.1777,Bogotá
+2026-04-01,tgp,70.2935,Bogotá
+2026-04-01,to,64.5451,Bogotá
+2026-05-01,desocupados,1114.5948,13 ciudades
+2026-05-01,fuerza_trabajo,12534.8012,13 ciudades
+2026-05-01,ocupados,11420.2065,13 ciudades
+2026-05-01,pet,18807.3247,13 ciudades
+2026-05-01,td,8.892,13 ciudades
+2026-05-01,tgp,66.6485,13 ciudades
+2026-05-01,to,60.7221,13 ciudades
+2026-05-01,desocupados,394.598,Bogotá
+2026-05-01,fuerza_trabajo,4683.1438,Bogotá
+2026-05-01,ocupados,4288.5458,Bogotá
+2026-05-01,pet,6711.985,Bogotá
+2026-05-01,td,8.4259,Bogotá
+2026-05-01,tgp,69.7729,Bogotá
+2026-05-01,to,63.8939,Bogotá
+2026-06-01,desocupados,1052.3575,13 ciudades
+2026-06-01,fuerza_trabajo,12472.0637,13 ciudades
+2026-06-01,ocupados,11419.7062,13 ciudades
+2026-06-01,pet,18827.1623,13 ciudades
+2026-06-01,td,8.4377,13 ciudades
+2026-06-01,tgp,66.2451,13 ciudades
+2026-06-01,to,60.6555,13 ciudades
+2026-06-01,desocupados,378.9173,Bogotá
+2026-06-01,fuerza_trabajo,4662.0949,Bogotá
+2026-06-01,ocupados,4283.1776,Bogotá
+2026-06-01,pet,6718.114,Bogotá
+2026-06-01,td,8.1276,Bogotá
+2026-06-01,tgp,69.3959,Bogotá
+2026-06-01,to,63.7557,Bogotá
+2026-07-01,desocupados,1043.7025,13 ciudades
+2026-07-01,fuerza_trabajo,12492.456,13 ciudades
+2026-07-01,ocupados,11448.7535,13 ciudades
+2026-07-01,pet,18846.7563,13 ciudades
+2026-07-01,td,8.3547,13 ciudades
+2026-07-01,tgp,66.2844,13 ciudades
+2026-07-01,to,60.7465,13 ciudades
+2026-07-01,desocupados,377.8922,Bogotá
+2026-07-01,fuerza_trabajo,4695.8031,Bogotá
+2026-07-01,ocupados,4317.9108,Bogotá
+2026-07-01,pet,6724.174,Bogotá
+2026-07-01,td,8.0474,Bogotá
+2026-07-01,tgp,69.8346,Bogotá
+2026-07-01,to,64.2147,Bogotá
+2026-08-01,desocupados,1068.274,13 ciudades
+2026-08-01,fuerza_trabajo,12474.825,13 ciudades
+2026-08-01,ocupados,11406.551,13 ciudades
+2026-08-01,pet,18866.5363,13 ciudades
+2026-08-01,td,8.5634,13 ciudades
+2026-08-01,tgp,66.1214,13 ciudades
+2026-08-01,to,60.4592,13 ciudades
+2026-08-01,desocupados,373.0184,Bogotá
+2026-08-01,fuerza_trabajo,4712.9358,Bogotá
+2026-08-01,ocupados,4339.9173,Bogotá
+2026-08-01,pet,6730.2967,Bogotá
+2026-08-01,td,7.9148,Bogotá
+2026-08-01,tgp,70.0257,Bogotá
+2026-08-01,to,64.4833,Bogotá
+2026-09-01,desocupados,1082.9647,13 ciudades
+2026-09-01,fuerza_trabajo,12502.5409,13 ciudades
+2026-09-01,ocupados,11419.5762,13 ciudades
+2026-09-01,pet,18886.271,13 ciudades
+2026-09-01,td,8.662,13 ciudades
+2026-09-01,tgp,66.1991,13 ciudades
+2026-09-01,to,60.465,13 ciudades
+2026-09-01,desocupados,362.882,Bogotá
+2026-09-01,fuerza_trabajo,4753.6256,Bogotá
+2026-09-01,ocupados,4390.7436,Bogotá
+2026-09-01,pet,6736.4157,Bogotá
+2026-09-01,td,7.6338,Bogotá
+2026-09-01,tgp,70.5661,Bogotá
+2026-09-01,to,65.1792,Bogotá
+2026-10-01,desocupados,1069.7926,13 ciudades
+2026-10-01,fuerza_trabajo,12464.6268,13 ciudades
+2026-10-01,ocupados,11394.8342,13 ciudades
+2026-10-01,pet,18905.963,13 ciudades
+2026-10-01,td,8.5826,13 ciudades
+2026-10-01,tgp,65.9296,13 ciudades
+2026-10-01,to,60.2711,13 ciudades
+2026-10-01,desocupados,348.0348,Bogotá
+2026-10-01,fuerza_trabajo,4720.0894,Bogotá
+2026-10-01,ocupados,4372.0545,Bogotá
+2026-10-01,pet,6742.5323,Bogotá
+2026-10-01,td,7.3735,Bogotá
+2026-10-01,tgp,70.0047,Bogotá
+2026-10-01,to,64.8429,Bogotá

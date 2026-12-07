@@ -1,0 +1,4285 @@
+anio,hasta_mes,localidad,delito,valor
+2018,10,Antonio Nariño,delitos_sexuales,56
+2018,10,Antonio Nariño,extorsion,21
+2018,10,Antonio Nariño,homicidio,13
+2018,10,Antonio Nariño,hurto_automotores,182
+2018,10,Antonio Nariño,hurto_comercio,1212
+2018,10,Antonio Nariño,hurto_financieras,2
+2018,10,Antonio Nariño,hurto_motos,88
+2018,10,Antonio Nariño,hurto_personas,3664
+2018,10,Antonio Nariño,hurto_residencias,324
+2018,10,Antonio Nariño,lesiones,445
+2018,10,Antonio Nariño,secuestro,3
+2018,10,Antonio Nariño,violencia_intrafamiliar,378
+2018,10,Barrios Unidos,delitos_sexuales,80
+2018,10,Barrios Unidos,extorsion,32
+2018,10,Barrios Unidos,homicidio,10
+2018,10,Barrios Unidos,hurto_automotores,178
+2018,10,Barrios Unidos,hurto_comercio,1354
+2018,10,Barrios Unidos,hurto_financieras,4
+2018,10,Barrios Unidos,hurto_motos,106
+2018,10,Barrios Unidos,hurto_personas,9422
+2018,10,Barrios Unidos,hurto_residencias,747
+2018,10,Barrios Unidos,lesiones,659
+2018,10,Barrios Unidos,secuestro,0
+2018,10,Barrios Unidos,violencia_intrafamiliar,496
+2018,10,Bosa,delitos_sexuales,485
+2018,10,Bosa,extorsion,51
+2018,10,Bosa,homicidio,79
+2018,10,Bosa,hurto_automotores,334
+2018,10,Bosa,hurto_comercio,1372
+2018,10,Bosa,hurto_financieras,2
+2018,10,Bosa,hurto_motos,894
+2018,10,Bosa,hurto_personas,8492
+2018,10,Bosa,hurto_residencias,1773
+2018,10,Bosa,lesiones,1910
+2018,10,Bosa,secuestro,0
+2018,10,Bosa,violencia_intrafamiliar,4056
+2018,10,Candelaria,delitos_sexuales,44
+2018,10,Candelaria,extorsion,11
+2018,10,Candelaria,homicidio,3
+2018,10,Candelaria,hurto_automotores,12
+2018,10,Candelaria,hurto_comercio,295
+2018,10,Candelaria,hurto_financieras,0
+2018,10,Candelaria,hurto_motos,10
+2018,10,Candelaria,hurto_personas,3211
+2018,10,Candelaria,hurto_residencias,105
+2018,10,Candelaria,lesiones,198
+2018,10,Candelaria,secuestro,0
+2018,10,Candelaria,violencia_intrafamiliar,102
+2018,10,Chapinero,delitos_sexuales,172
+2018,10,Chapinero,extorsion,41
+2018,10,Chapinero,homicidio,8
+2018,10,Chapinero,hurto_automotores,96
+2018,10,Chapinero,hurto_comercio,2940
+2018,10,Chapinero,hurto_financieras,10
+2018,10,Chapinero,hurto_motos,50
+2018,10,Chapinero,hurto_personas,21576
+2018,10,Chapinero,hurto_residencias,941
+2018,10,Chapinero,lesiones,690
+2018,10,Chapinero,secuestro,0
+2018,10,Chapinero,violencia_intrafamiliar,505
+2018,10,Ciudad Bolívar,delitos_sexuales,453
+2018,10,Ciudad Bolívar,extorsion,26
+2018,10,Ciudad Bolívar,homicidio,202
+2018,10,Ciudad Bolívar,hurto_automotores,340
+2018,10,Ciudad Bolívar,hurto_comercio,926
+2018,10,Ciudad Bolívar,hurto_financieras,0
+2018,10,Ciudad Bolívar,hurto_motos,766
+2018,10,Ciudad Bolívar,hurto_personas,6665
+2018,10,Ciudad Bolívar,hurto_residencias,1276
+2018,10,Ciudad Bolívar,lesiones,1918
+2018,10,Ciudad Bolívar,secuestro,0
+2018,10,Ciudad Bolívar,violencia_intrafamiliar,3606
+2018,10,Engativá,delitos_sexuales,358
+2018,10,Engativá,extorsion,54
+2018,10,Engativá,homicidio,32
+2018,10,Engativá,hurto_automotores,786
+2018,10,Engativá,hurto_comercio,3595
+2018,10,Engativá,hurto_financieras,8
+2018,10,Engativá,hurto_motos,744
+2018,10,Engativá,hurto_personas,20812
+2018,10,Engativá,hurto_residencias,3116
+2018,10,Engativá,lesiones,1829
+2018,10,Engativá,secuestro,0
+2018,10,Engativá,violencia_intrafamiliar,2678
+2018,10,Fontibón,delitos_sexuales,182
+2018,10,Fontibón,extorsion,47
+2018,10,Fontibón,homicidio,14
+2018,10,Fontibón,hurto_automotores,234
+2018,10,Fontibón,hurto_comercio,2470
+2018,10,Fontibón,hurto_financieras,0
+2018,10,Fontibón,hurto_motos,304
+2018,10,Fontibón,hurto_personas,13209
+2018,10,Fontibón,hurto_residencias,1064
+2018,10,Fontibón,lesiones,920
+2018,10,Fontibón,secuestro,0
+2018,10,Fontibón,violencia_intrafamiliar,1132
+2018,10,Kennedy,delitos_sexuales,559
+2018,10,Kennedy,extorsion,77
+2018,10,Kennedy,homicidio,124
+2018,10,Kennedy,hurto_automotores,1352
+2018,10,Kennedy,hurto_comercio,3678
+2018,10,Kennedy,hurto_financieras,12
+2018,10,Kennedy,hurto_motos,1396
+2018,10,Kennedy,hurto_personas,22781
+2018,10,Kennedy,hurto_residencias,2899
+2018,10,Kennedy,lesiones,2963
+2018,10,Kennedy,secuestro,2
+2018,10,Kennedy,violencia_intrafamiliar,3821
+2018,10,Los Mártires,delitos_sexuales,93
+2018,10,Los Mártires,extorsion,23
+2018,10,Los Mártires,homicidio,47
+2018,10,Los Mártires,hurto_automotores,144
+2018,10,Los Mártires,hurto_comercio,1256
+2018,10,Los Mártires,hurto_financieras,8
+2018,10,Los Mártires,hurto_motos,112
+2018,10,Los Mártires,hurto_personas,8544
+2018,10,Los Mártires,hurto_residencias,359
+2018,10,Los Mártires,lesiones,926
+2018,10,Los Mártires,secuestro,1
+2018,10,Los Mártires,violencia_intrafamiliar,410
+2018,10,Puente Aranda,delitos_sexuales,179
+2018,10,Puente Aranda,extorsion,38
+2018,10,Puente Aranda,homicidio,18
+2018,10,Puente Aranda,hurto_automotores,682
+2018,10,Puente Aranda,hurto_comercio,2396
+2018,10,Puente Aranda,hurto_financieras,8
+2018,10,Puente Aranda,hurto_motos,294
+2018,10,Puente Aranda,hurto_personas,9443
+2018,10,Puente Aranda,hurto_residencias,1083
+2018,10,Puente Aranda,lesiones,1100
+2018,10,Puente Aranda,secuestro,2
+2018,10,Puente Aranda,violencia_intrafamiliar,868
+2018,10,Rafael Uribe Uribe,delitos_sexuales,235
+2018,10,Rafael Uribe Uribe,extorsion,24
+2018,10,Rafael Uribe Uribe,homicidio,57
+2018,10,Rafael Uribe Uribe,hurto_automotores,294
+2018,10,Rafael Uribe Uribe,hurto_comercio,903
+2018,10,Rafael Uribe Uribe,hurto_financieras,2
+2018,10,Rafael Uribe Uribe,hurto_motos,370
+2018,10,Rafael Uribe Uribe,hurto_personas,6791
+2018,10,Rafael Uribe Uribe,hurto_residencias,1120
+2018,10,Rafael Uribe Uribe,lesiones,1331
+2018,10,Rafael Uribe Uribe,secuestro,2
+2018,10,Rafael Uribe Uribe,violencia_intrafamiliar,1159
+2018,10,San Cristóbal,delitos_sexuales,289
+2018,10,San Cristóbal,extorsion,21
+2018,10,San Cristóbal,homicidio,44
+2018,10,San Cristóbal,hurto_automotores,208
+2018,10,San Cristóbal,hurto_comercio,773
+2018,10,San Cristóbal,hurto_financieras,0
+2018,10,San Cristóbal,hurto_motos,340
+2018,10,San Cristóbal,hurto_personas,4782
+2018,10,San Cristóbal,hurto_residencias,924
+2018,10,San Cristóbal,lesiones,1458
+2018,10,San Cristóbal,secuestro,0
+2018,10,San Cristóbal,violencia_intrafamiliar,2022
+2018,10,Santa Fe,delitos_sexuales,142
+2018,10,Santa Fe,extorsion,17
+2018,10,Santa Fe,homicidio,23
+2018,10,Santa Fe,hurto_automotores,62
+2018,10,Santa Fe,hurto_comercio,1689
+2018,10,Santa Fe,hurto_financieras,8
+2018,10,Santa Fe,hurto_motos,82
+2018,10,Santa Fe,hurto_personas,14637
+2018,10,Santa Fe,hurto_residencias,431
+2018,10,Santa Fe,lesiones,1041
+2018,10,Santa Fe,secuestro,0
+2018,10,Santa Fe,violencia_intrafamiliar,565
+2018,10,Sin localización,delitos_sexuales,0
+2018,10,Sin localización,extorsion,0
+2018,10,Sin localización,homicidio,0
+2018,10,Sin localización,hurto_automotores,0
+2018,10,Sin localización,hurto_comercio,0
+2018,10,Sin localización,hurto_financieras,0
+2018,10,Sin localización,hurto_motos,0
+2018,10,Sin localización,hurto_personas,0
+2018,10,Sin localización,hurto_residencias,0
+2018,10,Sin localización,lesiones,0
+2018,10,Sin localización,secuestro,0
+2018,10,Sin localización,violencia_intrafamiliar,0
+2018,10,Suba,delitos_sexuales,479
+2018,10,Suba,extorsion,70
+2018,10,Suba,homicidio,71
+2018,10,Suba,hurto_automotores,524
+2018,10,Suba,hurto_comercio,3474
+2018,10,Suba,hurto_financieras,2
+2018,10,Suba,hurto_motos,532
+2018,10,Suba,hurto_personas,22916
+2018,10,Suba,hurto_residencias,3396
+2018,10,Suba,lesiones,2153
+2018,10,Suba,secuestro,0
+2018,10,Suba,violencia_intrafamiliar,3427
+2018,10,Sumapaz,delitos_sexuales,10
+2018,10,Sumapaz,extorsion,0
+2018,10,Sumapaz,homicidio,0
+2018,10,Sumapaz,hurto_automotores,0
+2018,10,Sumapaz,hurto_comercio,0
+2018,10,Sumapaz,hurto_financieras,0
+2018,10,Sumapaz,hurto_motos,0
+2018,10,Sumapaz,hurto_personas,4
+2018,10,Sumapaz,hurto_residencias,0
+2018,10,Sumapaz,lesiones,17
+2018,10,Sumapaz,secuestro,0
+2018,10,Sumapaz,violencia_intrafamiliar,24
+2018,10,Teusaquillo,delitos_sexuales,107
+2018,10,Teusaquillo,extorsion,42
+2018,10,Teusaquillo,homicidio,4
+2018,10,Teusaquillo,hurto_automotores,152
+2018,10,Teusaquillo,hurto_comercio,2116
+2018,10,Teusaquillo,hurto_financieras,6
+2018,10,Teusaquillo,hurto_motos,88
+2018,10,Teusaquillo,hurto_personas,14705
+2018,10,Teusaquillo,hurto_residencias,928
+2018,10,Teusaquillo,lesiones,657
+2018,10,Teusaquillo,secuestro,0
+2018,10,Teusaquillo,violencia_intrafamiliar,459
+2018,10,Tunjuelito,delitos_sexuales,129
+2018,10,Tunjuelito,extorsion,12
+2018,10,Tunjuelito,homicidio,19
+2018,10,Tunjuelito,hurto_automotores,182
+2018,10,Tunjuelito,hurto_comercio,681
+2018,10,Tunjuelito,hurto_financieras,6
+2018,10,Tunjuelito,hurto_motos,200
+2018,10,Tunjuelito,hurto_personas,4497
+2018,10,Tunjuelito,hurto_residencias,480
+2018,10,Tunjuelito,lesiones,769
+2018,10,Tunjuelito,secuestro,0
+2018,10,Tunjuelito,violencia_intrafamiliar,808
+2018,10,Usaquén,delitos_sexuales,235
+2018,10,Usaquén,extorsion,49
+2018,10,Usaquén,homicidio,25
+2018,10,Usaquén,hurto_automotores,264
+2018,10,Usaquén,hurto_comercio,2394
+2018,10,Usaquén,hurto_financieras,14
+2018,10,Usaquén,hurto_motos,136
+2018,10,Usaquén,hurto_personas,19753
+2018,10,Usaquén,hurto_residencias,2055
+2018,10,Usaquén,lesiones,1084
+2018,10,Usaquén,secuestro,0
+2018,10,Usaquén,violencia_intrafamiliar,1244
+2018,10,Usme,delitos_sexuales,293
+2018,10,Usme,extorsion,16
+2018,10,Usme,homicidio,70
+2018,10,Usme,hurto_automotores,124
+2018,10,Usme,hurto_comercio,783
+2018,10,Usme,hurto_financieras,0
+2018,10,Usme,hurto_motos,308
+2018,10,Usme,hurto_personas,3746
+2018,10,Usme,hurto_residencias,971
+2018,10,Usme,lesiones,1313
+2018,10,Usme,secuestro,0
+2018,10,Usme,violencia_intrafamiliar,1561
+2018,12,Antonio Nariño,delitos_sexuales,63
+2018,12,Antonio Nariño,extorsion,24
+2018,12,Antonio Nariño,homicidio,13
+2018,12,Antonio Nariño,hurto_automotores,228
+2018,12,Antonio Nariño,hurto_comercio,1482
+2018,12,Antonio Nariño,hurto_financieras,2
+2018,12,Antonio Nariño,hurto_motos,118
+2018,12,Antonio Nariño,hurto_personas,4502
+2018,12,Antonio Nariño,hurto_residencias,367
+2018,12,Antonio Nariño,lesiones,515
+2018,12,Antonio Nariño,secuestro,3
+2018,12,Antonio Nariño,violencia_intrafamiliar,442
+2018,12,Barrios Unidos,delitos_sexuales,103
+2018,12,Barrios Unidos,extorsion,36
+2018,12,Barrios Unidos,homicidio,12
+2018,12,Barrios Unidos,hurto_automotores,206
+2018,12,Barrios Unidos,hurto_comercio,1583
+2018,12,Barrios Unidos,hurto_financieras,4
+2018,12,Barrios Unidos,hurto_motos,126
+2018,12,Barrios Unidos,hurto_personas,11437
+2018,12,Barrios Unidos,hurto_residencias,904
+2018,12,Barrios Unidos,lesiones,751
+2018,12,Barrios Unidos,secuestro,0
+2018,12,Barrios Unidos,violencia_intrafamiliar,581
+2018,12,Bosa,delitos_sexuales,547
+2018,12,Bosa,extorsion,55
+2018,12,Bosa,homicidio,102
+2018,12,Bosa,hurto_automotores,394
+2018,12,Bosa,hurto_comercio,1571
+2018,12,Bosa,hurto_financieras,2
+2018,12,Bosa,hurto_motos,1092
+2018,12,Bosa,hurto_personas,10369
+2018,12,Bosa,hurto_residencias,2076
+2018,12,Bosa,lesiones,2230
+2018,12,Bosa,secuestro,0
+2018,12,Bosa,violencia_intrafamiliar,4760
+2018,12,Candelaria,delitos_sexuales,52
+2018,12,Candelaria,extorsion,12
+2018,12,Candelaria,homicidio,3
+2018,12,Candelaria,hurto_automotores,12
+2018,12,Candelaria,hurto_comercio,395
+2018,12,Candelaria,hurto_financieras,2
+2018,12,Candelaria,hurto_motos,10
+2018,12,Candelaria,hurto_personas,3828
+2018,12,Candelaria,hurto_residencias,117
+2018,12,Candelaria,lesiones,242
+2018,12,Candelaria,secuestro,0
+2018,12,Candelaria,violencia_intrafamiliar,125
+2018,12,Chapinero,delitos_sexuales,203
+2018,12,Chapinero,extorsion,49
+2018,12,Chapinero,homicidio,10
+2018,12,Chapinero,hurto_automotores,108
+2018,12,Chapinero,hurto_comercio,3573
+2018,12,Chapinero,hurto_financieras,12
+2018,12,Chapinero,hurto_motos,60
+2018,12,Chapinero,hurto_personas,26650
+2018,12,Chapinero,hurto_residencias,1091
+2018,12,Chapinero,lesiones,799
+2018,12,Chapinero,secuestro,0
+2018,12,Chapinero,violencia_intrafamiliar,568
+2018,12,Ciudad Bolívar,delitos_sexuales,527
+2018,12,Ciudad Bolívar,extorsion,29
+2018,12,Ciudad Bolívar,homicidio,257
+2018,12,Ciudad Bolívar,hurto_automotores,390
+2018,12,Ciudad Bolívar,hurto_comercio,1056
+2018,12,Ciudad Bolívar,hurto_financieras,0
+2018,12,Ciudad Bolívar,hurto_motos,848
+2018,12,Ciudad Bolívar,hurto_personas,8227
+2018,12,Ciudad Bolívar,hurto_residencias,1478
+2018,12,Ciudad Bolívar,lesiones,2311
+2018,12,Ciudad Bolívar,secuestro,0
+2018,12,Ciudad Bolívar,violencia_intrafamiliar,3948
+2018,12,Engativá,delitos_sexuales,406
+2018,12,Engativá,extorsion,66
+2018,12,Engativá,homicidio,35
+2018,12,Engativá,hurto_automotores,920
+2018,12,Engativá,hurto_comercio,4201
+2018,12,Engativá,hurto_financieras,8
+2018,12,Engativá,hurto_motos,844
+2018,12,Engativá,hurto_personas,25053
+2018,12,Engativá,hurto_residencias,3715
+2018,12,Engativá,lesiones,2116
+2018,12,Engativá,secuestro,0
+2018,12,Engativá,violencia_intrafamiliar,3072
+2018,12,Fontibón,delitos_sexuales,216
+2018,12,Fontibón,extorsion,56
+2018,12,Fontibón,homicidio,19
+2018,12,Fontibón,hurto_automotores,276
+2018,12,Fontibón,hurto_comercio,2829
+2018,12,Fontibón,hurto_financieras,0
+2018,12,Fontibón,hurto_motos,356
+2018,12,Fontibón,hurto_personas,16231
+2018,12,Fontibón,hurto_residencias,1217
+2018,12,Fontibón,lesiones,1083
+2018,12,Fontibón,secuestro,0
+2018,12,Fontibón,violencia_intrafamiliar,1375
+2018,12,Kennedy,delitos_sexuales,629
+2018,12,Kennedy,extorsion,91
+2018,12,Kennedy,homicidio,139
+2018,12,Kennedy,hurto_automotores,1566
+2018,12,Kennedy,hurto_comercio,4232
+2018,12,Kennedy,hurto_financieras,12
+2018,12,Kennedy,hurto_motos,1678
+2018,12,Kennedy,hurto_personas,27743
+2018,12,Kennedy,hurto_residencias,3441
+2018,12,Kennedy,lesiones,3496
+2018,12,Kennedy,secuestro,2
+2018,12,Kennedy,violencia_intrafamiliar,4449
+2018,12,Los Mártires,delitos_sexuales,103
+2018,12,Los Mártires,extorsion,24
+2018,12,Los Mártires,homicidio,55
+2018,12,Los Mártires,hurto_automotores,168
+2018,12,Los Mártires,hurto_comercio,1451
+2018,12,Los Mártires,hurto_financieras,8
+2018,12,Los Mártires,hurto_motos,124
+2018,12,Los Mártires,hurto_personas,10685
+2018,12,Los Mártires,hurto_residencias,418
+2018,12,Los Mártires,lesiones,1057
+2018,12,Los Mártires,secuestro,1
+2018,12,Los Mártires,violencia_intrafamiliar,462
+2018,12,Puente Aranda,delitos_sexuales,209
+2018,12,Puente Aranda,extorsion,44
+2018,12,Puente Aranda,homicidio,26
+2018,12,Puente Aranda,hurto_automotores,810
+2018,12,Puente Aranda,hurto_comercio,2793
+2018,12,Puente Aranda,hurto_financieras,8
+2018,12,Puente Aranda,hurto_motos,334
+2018,12,Puente Aranda,hurto_personas,11847
+2018,12,Puente Aranda,hurto_residencias,1254
+2018,12,Puente Aranda,lesiones,1249
+2018,12,Puente Aranda,secuestro,2
+2018,12,Puente Aranda,violencia_intrafamiliar,1018
+2018,12,Rafael Uribe Uribe,delitos_sexuales,270
+2018,12,Rafael Uribe Uribe,extorsion,27
+2018,12,Rafael Uribe Uribe,homicidio,70
+2018,12,Rafael Uribe Uribe,hurto_automotores,344
+2018,12,Rafael Uribe Uribe,hurto_comercio,1050
+2018,12,Rafael Uribe Uribe,hurto_financieras,2
+2018,12,Rafael Uribe Uribe,hurto_motos,450
+2018,12,Rafael Uribe Uribe,hurto_personas,8261
+2018,12,Rafael Uribe Uribe,hurto_residencias,1295
+2018,12,Rafael Uribe Uribe,lesiones,1601
+2018,12,Rafael Uribe Uribe,secuestro,2
+2018,12,Rafael Uribe Uribe,violencia_intrafamiliar,1324
+2018,12,San Cristóbal,delitos_sexuales,327
+2018,12,San Cristóbal,extorsion,23
+2018,12,San Cristóbal,homicidio,54
+2018,12,San Cristóbal,hurto_automotores,240
+2018,12,San Cristóbal,hurto_comercio,869
+2018,12,San Cristóbal,hurto_financieras,0
+2018,12,San Cristóbal,hurto_motos,390
+2018,12,San Cristóbal,hurto_personas,5678
+2018,12,San Cristóbal,hurto_residencias,1054
+2018,12,San Cristóbal,lesiones,1718
+2018,12,San Cristóbal,secuestro,0
+2018,12,San Cristóbal,violencia_intrafamiliar,2345
+2018,12,Santa Fe,delitos_sexuales,170
+2018,12,Santa Fe,extorsion,19
+2018,12,Santa Fe,homicidio,31
+2018,12,Santa Fe,hurto_automotores,78
+2018,12,Santa Fe,hurto_comercio,1901
+2018,12,Santa Fe,hurto_financieras,14
+2018,12,Santa Fe,hurto_motos,86
+2018,12,Santa Fe,hurto_personas,17786
+2018,12,Santa Fe,hurto_residencias,488
+2018,12,Santa Fe,lesiones,1223
+2018,12,Santa Fe,secuestro,0
+2018,12,Santa Fe,violencia_intrafamiliar,621
+2018,12,Sin localización,delitos_sexuales,0
+2018,12,Sin localización,extorsion,0
+2018,12,Sin localización,homicidio,0
+2018,12,Sin localización,hurto_automotores,0
+2018,12,Sin localización,hurto_comercio,0
+2018,12,Sin localización,hurto_financieras,0
+2018,12,Sin localización,hurto_motos,0
+2018,12,Sin localización,hurto_personas,0
+2018,12,Sin localización,hurto_residencias,0
+2018,12,Sin localización,lesiones,0
+2018,12,Sin localización,secuestro,0
+2018,12,Sin localización,violencia_intrafamiliar,0
+2018,12,Suba,delitos_sexuales,549
+2018,12,Suba,extorsion,79
+2018,12,Suba,homicidio,88
+2018,12,Suba,hurto_automotores,652
+2018,12,Suba,hurto_comercio,3978
+2018,12,Suba,hurto_financieras,6
+2018,12,Suba,hurto_motos,644
+2018,12,Suba,hurto_personas,27799
+2018,12,Suba,hurto_residencias,4034
+2018,12,Suba,lesiones,2458
+2018,12,Suba,secuestro,0
+2018,12,Suba,violencia_intrafamiliar,3972
+2018,12,Sumapaz,delitos_sexuales,11
+2018,12,Sumapaz,extorsion,0
+2018,12,Sumapaz,homicidio,0
+2018,12,Sumapaz,hurto_automotores,0
+2018,12,Sumapaz,hurto_comercio,0
+2018,12,Sumapaz,hurto_financieras,0
+2018,12,Sumapaz,hurto_motos,0
+2018,12,Sumapaz,hurto_personas,6
+2018,12,Sumapaz,hurto_residencias,0
+2018,12,Sumapaz,lesiones,22
+2018,12,Sumapaz,secuestro,0
+2018,12,Sumapaz,violencia_intrafamiliar,28
+2018,12,Teusaquillo,delitos_sexuales,126
+2018,12,Teusaquillo,extorsion,44
+2018,12,Teusaquillo,homicidio,6
+2018,12,Teusaquillo,hurto_automotores,192
+2018,12,Teusaquillo,hurto_comercio,2443
+2018,12,Teusaquillo,hurto_financieras,8
+2018,12,Teusaquillo,hurto_motos,100
+2018,12,Teusaquillo,hurto_personas,17952
+2018,12,Teusaquillo,hurto_residencias,1083
+2018,12,Teusaquillo,lesiones,743
+2018,12,Teusaquillo,secuestro,0
+2018,12,Teusaquillo,violencia_intrafamiliar,524
+2018,12,Tunjuelito,delitos_sexuales,148
+2018,12,Tunjuelito,extorsion,12
+2018,12,Tunjuelito,homicidio,23
+2018,12,Tunjuelito,hurto_automotores,240
+2018,12,Tunjuelito,hurto_comercio,762
+2018,12,Tunjuelito,hurto_financieras,6
+2018,12,Tunjuelito,hurto_motos,226
+2018,12,Tunjuelito,hurto_personas,5443
+2018,12,Tunjuelito,hurto_residencias,593
+2018,12,Tunjuelito,lesiones,892
+2018,12,Tunjuelito,secuestro,0
+2018,12,Tunjuelito,violencia_intrafamiliar,940
+2018,12,Usaquén,delitos_sexuales,263
+2018,12,Usaquén,extorsion,52
+2018,12,Usaquén,homicidio,36
+2018,12,Usaquén,hurto_automotores,316
+2018,12,Usaquén,hurto_comercio,2797
+2018,12,Usaquén,hurto_financieras,16
+2018,12,Usaquén,hurto_motos,158
+2018,12,Usaquén,hurto_personas,24040
+2018,12,Usaquén,hurto_residencias,2436
+2018,12,Usaquén,lesiones,1249
+2018,12,Usaquén,secuestro,0
+2018,12,Usaquén,violencia_intrafamiliar,1403
+2018,12,Usme,delitos_sexuales,355
+2018,12,Usme,extorsion,18
+2018,12,Usme,homicidio,85
+2018,12,Usme,hurto_automotores,156
+2018,12,Usme,hurto_comercio,946
+2018,12,Usme,hurto_financieras,0
+2018,12,Usme,hurto_motos,350
+2018,12,Usme,hurto_personas,4528
+2018,12,Usme,hurto_residencias,1112
+2018,12,Usme,lesiones,1551
+2018,12,Usme,secuestro,1
+2018,12,Usme,violencia_intrafamiliar,1870
+2019,10,Antonio Nariño,delitos_sexuales,60
+2019,10,Antonio Nariño,extorsion,19
+2019,10,Antonio Nariño,homicidio,9
+2019,10,Antonio Nariño,hurto_automotores,184
+2019,10,Antonio Nariño,hurto_comercio,1218
+2019,10,Antonio Nariño,hurto_financieras,0
+2019,10,Antonio Nariño,hurto_motos,140
+2019,10,Antonio Nariño,hurto_personas,4841
+2019,10,Antonio Nariño,hurto_residencias,349
+2019,10,Antonio Nariño,lesiones,371
+2019,10,Antonio Nariño,secuestro,0
+2019,10,Antonio Nariño,violencia_intrafamiliar,368
+2019,10,Barrios Unidos,delitos_sexuales,90
+2019,10,Barrios Unidos,extorsion,31
+2019,10,Barrios Unidos,homicidio,8
+2019,10,Barrios Unidos,hurto_automotores,186
+2019,10,Barrios Unidos,hurto_comercio,1465
+2019,10,Barrios Unidos,hurto_financieras,0
+2019,10,Barrios Unidos,hurto_motos,124
+2019,10,Barrios Unidos,hurto_personas,11465
+2019,10,Barrios Unidos,hurto_residencias,737
+2019,10,Barrios Unidos,lesiones,490
+2019,10,Barrios Unidos,secuestro,0
+2019,10,Barrios Unidos,violencia_intrafamiliar,485
+2019,10,Bosa,delitos_sexuales,530
+2019,10,Bosa,extorsion,34
+2019,10,Bosa,homicidio,84
+2019,10,Bosa,hurto_automotores,342
+2019,10,Bosa,hurto_comercio,1110
+2019,10,Bosa,hurto_financieras,4
+2019,10,Bosa,hurto_motos,826
+2019,10,Bosa,hurto_personas,10364
+2019,10,Bosa,hurto_residencias,1800
+2019,10,Bosa,lesiones,1723
+2019,10,Bosa,secuestro,0
+2019,10,Bosa,violencia_intrafamiliar,3918
+2019,10,Candelaria,delitos_sexuales,226
+2019,10,Candelaria,extorsion,24
+2019,10,Candelaria,homicidio,1
+2019,10,Candelaria,hurto_automotores,62
+2019,10,Candelaria,hurto_comercio,572
+2019,10,Candelaria,hurto_financieras,2
+2019,10,Candelaria,hurto_motos,12
+2019,10,Candelaria,hurto_personas,3378
+2019,10,Candelaria,hurto_residencias,87
+2019,10,Candelaria,lesiones,225
+2019,10,Candelaria,secuestro,0
+2019,10,Candelaria,violencia_intrafamiliar,157
+2019,10,Chapinero,delitos_sexuales,117
+2019,10,Chapinero,extorsion,42
+2019,10,Chapinero,homicidio,11
+2019,10,Chapinero,hurto_automotores,76
+2019,10,Chapinero,hurto_comercio,3391
+2019,10,Chapinero,hurto_financieras,10
+2019,10,Chapinero,hurto_motos,60
+2019,10,Chapinero,hurto_personas,29229
+2019,10,Chapinero,hurto_residencias,936
+2019,10,Chapinero,lesiones,515
+2019,10,Chapinero,secuestro,1
+2019,10,Chapinero,violencia_intrafamiliar,407
+2019,10,Ciudad Bolívar,delitos_sexuales,547
+2019,10,Ciudad Bolívar,extorsion,40
+2019,10,Ciudad Bolívar,homicidio,152
+2019,10,Ciudad Bolívar,hurto_automotores,270
+2019,10,Ciudad Bolívar,hurto_comercio,969
+2019,10,Ciudad Bolívar,hurto_financieras,0
+2019,10,Ciudad Bolívar,hurto_motos,648
+2019,10,Ciudad Bolívar,hurto_personas,8256
+2019,10,Ciudad Bolívar,hurto_residencias,1247
+2019,10,Ciudad Bolívar,lesiones,2024
+2019,10,Ciudad Bolívar,secuestro,0
+2019,10,Ciudad Bolívar,violencia_intrafamiliar,3158
+2019,10,Engativá,delitos_sexuales,401
+2019,10,Engativá,extorsion,69
+2019,10,Engativá,homicidio,45
+2019,10,Engativá,hurto_automotores,834
+2019,10,Engativá,hurto_comercio,3357
+2019,10,Engativá,hurto_financieras,14
+2019,10,Engativá,hurto_motos,750
+2019,10,Engativá,hurto_personas,24529
+2019,10,Engativá,hurto_residencias,3110
+2019,10,Engativá,lesiones,1335
+2019,10,Engativá,secuestro,1
+2019,10,Engativá,violencia_intrafamiliar,2641
+2019,10,Fontibón,delitos_sexuales,180
+2019,10,Fontibón,extorsion,48
+2019,10,Fontibón,homicidio,21
+2019,10,Fontibón,hurto_automotores,240
+2019,10,Fontibón,hurto_comercio,2174
+2019,10,Fontibón,hurto_financieras,2
+2019,10,Fontibón,hurto_motos,210
+2019,10,Fontibón,hurto_personas,16647
+2019,10,Fontibón,hurto_residencias,1106
+2019,10,Fontibón,lesiones,696
+2019,10,Fontibón,secuestro,0
+2019,10,Fontibón,violencia_intrafamiliar,1245
+2019,10,Kennedy,delitos_sexuales,625
+2019,10,Kennedy,extorsion,97
+2019,10,Kennedy,homicidio,106
+2019,10,Kennedy,hurto_automotores,1324
+2019,10,Kennedy,hurto_comercio,3192
+2019,10,Kennedy,hurto_financieras,2
+2019,10,Kennedy,hurto_motos,1396
+2019,10,Kennedy,hurto_personas,27026
+2019,10,Kennedy,hurto_residencias,2795
+2019,10,Kennedy,lesiones,2634
+2019,10,Kennedy,secuestro,2
+2019,10,Kennedy,violencia_intrafamiliar,4221
+2019,10,Los Mártires,delitos_sexuales,118
+2019,10,Los Mártires,extorsion,21
+2019,10,Los Mártires,homicidio,49
+2019,10,Los Mártires,hurto_automotores,146
+2019,10,Los Mártires,hurto_comercio,1109
+2019,10,Los Mártires,hurto_financieras,2
+2019,10,Los Mártires,hurto_motos,134
+2019,10,Los Mártires,hurto_personas,10910
+2019,10,Los Mártires,hurto_residencias,373
+2019,10,Los Mártires,lesiones,499
+2019,10,Los Mártires,secuestro,0
+2019,10,Los Mártires,violencia_intrafamiliar,392
+2019,10,Puente Aranda,delitos_sexuales,244
+2019,10,Puente Aranda,extorsion,47
+2019,10,Puente Aranda,homicidio,26
+2019,10,Puente Aranda,hurto_automotores,622
+2019,10,Puente Aranda,hurto_comercio,2115
+2019,10,Puente Aranda,hurto_financieras,0
+2019,10,Puente Aranda,hurto_motos,366
+2019,10,Puente Aranda,hurto_personas,11882
+2019,10,Puente Aranda,hurto_residencias,875
+2019,10,Puente Aranda,lesiones,816
+2019,10,Puente Aranda,secuestro,0
+2019,10,Puente Aranda,violencia_intrafamiliar,996
+2019,10,Rafael Uribe Uribe,delitos_sexuales,300
+2019,10,Rafael Uribe Uribe,extorsion,48
+2019,10,Rafael Uribe Uribe,homicidio,47
+2019,10,Rafael Uribe Uribe,hurto_automotores,310
+2019,10,Rafael Uribe Uribe,hurto_comercio,907
+2019,10,Rafael Uribe Uribe,hurto_financieras,0
+2019,10,Rafael Uribe Uribe,hurto_motos,506
+2019,10,Rafael Uribe Uribe,hurto_personas,8198
+2019,10,Rafael Uribe Uribe,hurto_residencias,947
+2019,10,Rafael Uribe Uribe,lesiones,1245
+2019,10,Rafael Uribe Uribe,secuestro,0
+2019,10,Rafael Uribe Uribe,violencia_intrafamiliar,1515
+2019,10,San Cristóbal,delitos_sexuales,348
+2019,10,San Cristóbal,extorsion,18
+2019,10,San Cristóbal,homicidio,30
+2019,10,San Cristóbal,hurto_automotores,232
+2019,10,San Cristóbal,hurto_comercio,1080
+2019,10,San Cristóbal,hurto_financieras,2
+2019,10,San Cristóbal,hurto_motos,384
+2019,10,San Cristóbal,hurto_personas,5866
+2019,10,San Cristóbal,hurto_residencias,818
+2019,10,San Cristóbal,lesiones,1238
+2019,10,San Cristóbal,secuestro,0
+2019,10,San Cristóbal,violencia_intrafamiliar,2185
+2019,10,Santa Fe,delitos_sexuales,141
+2019,10,Santa Fe,extorsion,23
+2019,10,Santa Fe,homicidio,25
+2019,10,Santa Fe,hurto_automotores,58
+2019,10,Santa Fe,hurto_comercio,1421
+2019,10,Santa Fe,hurto_financieras,6
+2019,10,Santa Fe,hurto_motos,50
+2019,10,Santa Fe,hurto_personas,16256
+2019,10,Santa Fe,hurto_residencias,322
+2019,10,Santa Fe,lesiones,699
+2019,10,Santa Fe,secuestro,0
+2019,10,Santa Fe,violencia_intrafamiliar,484
+2019,10,Sin localización,delitos_sexuales,3
+2019,10,Sin localización,extorsion,0
+2019,10,Sin localización,homicidio,0
+2019,10,Sin localización,hurto_automotores,0
+2019,10,Sin localización,hurto_comercio,78
+2019,10,Sin localización,hurto_financieras,0
+2019,10,Sin localización,hurto_motos,0
+2019,10,Sin localización,hurto_personas,70
+2019,10,Sin localización,hurto_residencias,9
+2019,10,Sin localización,lesiones,17
+2019,10,Sin localización,secuestro,0
+2019,10,Sin localización,violencia_intrafamiliar,1
+2019,10,Suba,delitos_sexuales,537
+2019,10,Suba,extorsion,93
+2019,10,Suba,homicidio,71
+2019,10,Suba,hurto_automotores,562
+2019,10,Suba,hurto_comercio,3539
+2019,10,Suba,hurto_financieras,6
+2019,10,Suba,hurto_motos,634
+2019,10,Suba,hurto_personas,26849
+2019,10,Suba,hurto_residencias,3162
+2019,10,Suba,lesiones,1542
+2019,10,Suba,secuestro,0
+2019,10,Suba,violencia_intrafamiliar,3703
+2019,10,Sumapaz,delitos_sexuales,2
+2019,10,Sumapaz,extorsion,0
+2019,10,Sumapaz,homicidio,0
+2019,10,Sumapaz,hurto_automotores,0
+2019,10,Sumapaz,hurto_comercio,2
+2019,10,Sumapaz,hurto_financieras,0
+2019,10,Sumapaz,hurto_motos,2
+2019,10,Sumapaz,hurto_personas,0
+2019,10,Sumapaz,hurto_residencias,0
+2019,10,Sumapaz,lesiones,0
+2019,10,Sumapaz,secuestro,0
+2019,10,Sumapaz,violencia_intrafamiliar,1
+2019,10,Teusaquillo,delitos_sexuales,112
+2019,10,Teusaquillo,extorsion,40
+2019,10,Teusaquillo,homicidio,4
+2019,10,Teusaquillo,hurto_automotores,156
+2019,10,Teusaquillo,hurto_comercio,1790
+2019,10,Teusaquillo,hurto_financieras,6
+2019,10,Teusaquillo,hurto_motos,88
+2019,10,Teusaquillo,hurto_personas,17335
+2019,10,Teusaquillo,hurto_residencias,1140
+2019,10,Teusaquillo,lesiones,370
+2019,10,Teusaquillo,secuestro,0
+2019,10,Teusaquillo,violencia_intrafamiliar,278
+2019,10,Tunjuelito,delitos_sexuales,138
+2019,10,Tunjuelito,extorsion,8
+2019,10,Tunjuelito,homicidio,34
+2019,10,Tunjuelito,hurto_automotores,116
+2019,10,Tunjuelito,hurto_comercio,589
+2019,10,Tunjuelito,hurto_financieras,4
+2019,10,Tunjuelito,hurto_motos,160
+2019,10,Tunjuelito,hurto_personas,5155
+2019,10,Tunjuelito,hurto_residencias,378
+2019,10,Tunjuelito,lesiones,760
+2019,10,Tunjuelito,secuestro,0
+2019,10,Tunjuelito,violencia_intrafamiliar,913
+2019,10,Usaquén,delitos_sexuales,274
+2019,10,Usaquén,extorsion,68
+2019,10,Usaquén,homicidio,26
+2019,10,Usaquén,hurto_automotores,168
+2019,10,Usaquén,hurto_comercio,2744
+2019,10,Usaquén,hurto_financieras,15
+2019,10,Usaquén,hurto_motos,192
+2019,10,Usaquén,hurto_personas,23809
+2019,10,Usaquén,hurto_residencias,1743
+2019,10,Usaquén,lesiones,773
+2019,10,Usaquén,secuestro,0
+2019,10,Usaquén,violencia_intrafamiliar,1367
+2019,10,Usme,delitos_sexuales,389
+2019,10,Usme,extorsion,26
+2019,10,Usme,homicidio,74
+2019,10,Usme,hurto_automotores,174
+2019,10,Usme,hurto_comercio,959
+2019,10,Usme,hurto_financieras,0
+2019,10,Usme,hurto_motos,264
+2019,10,Usme,hurto_personas,4538
+2019,10,Usme,hurto_residencias,1006
+2019,10,Usme,lesiones,1274
+2019,10,Usme,secuestro,0
+2019,10,Usme,violencia_intrafamiliar,1810
+2019,12,Antonio Nariño,delitos_sexuales,75
+2019,12,Antonio Nariño,extorsion,22
+2019,12,Antonio Nariño,homicidio,11
+2019,12,Antonio Nariño,hurto_automotores,212
+2019,12,Antonio Nariño,hurto_comercio,1446
+2019,12,Antonio Nariño,hurto_financieras,0
+2019,12,Antonio Nariño,hurto_motos,176
+2019,12,Antonio Nariño,hurto_personas,6135
+2019,12,Antonio Nariño,hurto_residencias,432
+2019,12,Antonio Nariño,lesiones,429
+2019,12,Antonio Nariño,secuestro,0
+2019,12,Antonio Nariño,violencia_intrafamiliar,442
+2019,12,Barrios Unidos,delitos_sexuales,108
+2019,12,Barrios Unidos,extorsion,33
+2019,12,Barrios Unidos,homicidio,9
+2019,12,Barrios Unidos,hurto_automotores,220
+2019,12,Barrios Unidos,hurto_comercio,1760
+2019,12,Barrios Unidos,hurto_financieras,4
+2019,12,Barrios Unidos,hurto_motos,140
+2019,12,Barrios Unidos,hurto_personas,13810
+2019,12,Barrios Unidos,hurto_residencias,885
+2019,12,Barrios Unidos,lesiones,565
+2019,12,Barrios Unidos,secuestro,0
+2019,12,Barrios Unidos,violencia_intrafamiliar,573
+2019,12,Bosa,delitos_sexuales,632
+2019,12,Bosa,extorsion,43
+2019,12,Bosa,homicidio,107
+2019,12,Bosa,hurto_automotores,418
+2019,12,Bosa,hurto_comercio,1271
+2019,12,Bosa,hurto_financieras,4
+2019,12,Bosa,hurto_motos,980
+2019,12,Bosa,hurto_personas,12741
+2019,12,Bosa,hurto_residencias,2040
+2019,12,Bosa,lesiones,2042
+2019,12,Bosa,secuestro,0
+2019,12,Bosa,violencia_intrafamiliar,4676
+2019,12,Candelaria,delitos_sexuales,315
+2019,12,Candelaria,extorsion,29
+2019,12,Candelaria,homicidio,2
+2019,12,Candelaria,hurto_automotores,70
+2019,12,Candelaria,hurto_comercio,729
+2019,12,Candelaria,hurto_financieras,2
+2019,12,Candelaria,hurto_motos,14
+2019,12,Candelaria,hurto_personas,4495
+2019,12,Candelaria,hurto_residencias,101
+2019,12,Candelaria,lesiones,266
+2019,12,Candelaria,secuestro,0
+2019,12,Candelaria,violencia_intrafamiliar,182
+2019,12,Chapinero,delitos_sexuales,138
+2019,12,Chapinero,extorsion,49
+2019,12,Chapinero,homicidio,15
+2019,12,Chapinero,hurto_automotores,92
+2019,12,Chapinero,hurto_comercio,3947
+2019,12,Chapinero,hurto_financieras,20
+2019,12,Chapinero,hurto_motos,70
+2019,12,Chapinero,hurto_personas,35791
+2019,12,Chapinero,hurto_residencias,1131
+2019,12,Chapinero,lesiones,627
+2019,12,Chapinero,secuestro,1
+2019,12,Chapinero,violencia_intrafamiliar,457
+2019,12,Ciudad Bolívar,delitos_sexuales,636
+2019,12,Ciudad Bolívar,extorsion,48
+2019,12,Ciudad Bolívar,homicidio,195
+2019,12,Ciudad Bolívar,hurto_automotores,352
+2019,12,Ciudad Bolívar,hurto_comercio,1155
+2019,12,Ciudad Bolívar,hurto_financieras,2
+2019,12,Ciudad Bolívar,hurto_motos,778
+2019,12,Ciudad Bolívar,hurto_personas,10323
+2019,12,Ciudad Bolívar,hurto_residencias,1594
+2019,12,Ciudad Bolívar,lesiones,2392
+2019,12,Ciudad Bolívar,secuestro,0
+2019,12,Ciudad Bolívar,violencia_intrafamiliar,3792
+2019,12,Engativá,delitos_sexuales,446
+2019,12,Engativá,extorsion,78
+2019,12,Engativá,homicidio,53
+2019,12,Engativá,hurto_automotores,1016
+2019,12,Engativá,hurto_comercio,3911
+2019,12,Engativá,hurto_financieras,18
+2019,12,Engativá,hurto_motos,840
+2019,12,Engativá,hurto_personas,30294
+2019,12,Engativá,hurto_residencias,3651
+2019,12,Engativá,lesiones,1589
+2019,12,Engativá,secuestro,1
+2019,12,Engativá,violencia_intrafamiliar,3225
+2019,12,Fontibón,delitos_sexuales,205
+2019,12,Fontibón,extorsion,54
+2019,12,Fontibón,homicidio,27
+2019,12,Fontibón,hurto_automotores,290
+2019,12,Fontibón,hurto_comercio,2491
+2019,12,Fontibón,hurto_financieras,2
+2019,12,Fontibón,hurto_motos,270
+2019,12,Fontibón,hurto_personas,20421
+2019,12,Fontibón,hurto_residencias,1366
+2019,12,Fontibón,lesiones,808
+2019,12,Fontibón,secuestro,0
+2019,12,Fontibón,violencia_intrafamiliar,1449
+2019,12,Kennedy,delitos_sexuales,730
+2019,12,Kennedy,extorsion,110
+2019,12,Kennedy,homicidio,137
+2019,12,Kennedy,hurto_automotores,1576
+2019,12,Kennedy,hurto_comercio,3769
+2019,12,Kennedy,hurto_financieras,6
+2019,12,Kennedy,hurto_motos,1640
+2019,12,Kennedy,hurto_personas,33070
+2019,12,Kennedy,hurto_residencias,3494
+2019,12,Kennedy,lesiones,3087
+2019,12,Kennedy,secuestro,2
+2019,12,Kennedy,violencia_intrafamiliar,5107
+2019,12,Los Mártires,delitos_sexuales,138
+2019,12,Los Mártires,extorsion,27
+2019,12,Los Mártires,homicidio,66
+2019,12,Los Mártires,hurto_automotores,158
+2019,12,Los Mártires,hurto_comercio,1287
+2019,12,Los Mártires,hurto_financieras,6
+2019,12,Los Mártires,hurto_motos,164
+2019,12,Los Mártires,hurto_personas,13623
+2019,12,Los Mártires,hurto_residencias,481
+2019,12,Los Mártires,lesiones,597
+2019,12,Los Mártires,secuestro,0
+2019,12,Los Mártires,violencia_intrafamiliar,459
+2019,12,Puente Aranda,delitos_sexuales,279
+2019,12,Puente Aranda,extorsion,58
+2019,12,Puente Aranda,homicidio,35
+2019,12,Puente Aranda,hurto_automotores,722
+2019,12,Puente Aranda,hurto_comercio,2526
+2019,12,Puente Aranda,hurto_financieras,4
+2019,12,Puente Aranda,hurto_motos,432
+2019,12,Puente Aranda,hurto_personas,14788
+2019,12,Puente Aranda,hurto_residencias,1083
+2019,12,Puente Aranda,lesiones,986
+2019,12,Puente Aranda,secuestro,0
+2019,12,Puente Aranda,violencia_intrafamiliar,1185
+2019,12,Rafael Uribe Uribe,delitos_sexuales,339
+2019,12,Rafael Uribe Uribe,extorsion,49
+2019,12,Rafael Uribe Uribe,homicidio,61
+2019,12,Rafael Uribe Uribe,hurto_automotores,374
+2019,12,Rafael Uribe Uribe,hurto_comercio,1059
+2019,12,Rafael Uribe Uribe,hurto_financieras,2
+2019,12,Rafael Uribe Uribe,hurto_motos,608
+2019,12,Rafael Uribe Uribe,hurto_personas,9961
+2019,12,Rafael Uribe Uribe,hurto_residencias,1104
+2019,12,Rafael Uribe Uribe,lesiones,1483
+2019,12,Rafael Uribe Uribe,secuestro,0
+2019,12,Rafael Uribe Uribe,violencia_intrafamiliar,1781
+2019,12,San Cristóbal,delitos_sexuales,417
+2019,12,San Cristóbal,extorsion,21
+2019,12,San Cristóbal,homicidio,46
+2019,12,San Cristóbal,hurto_automotores,300
+2019,12,San Cristóbal,hurto_comercio,1224
+2019,12,San Cristóbal,hurto_financieras,2
+2019,12,San Cristóbal,hurto_motos,480
+2019,12,San Cristóbal,hurto_personas,7108
+2019,12,San Cristóbal,hurto_residencias,976
+2019,12,San Cristóbal,lesiones,1444
+2019,12,San Cristóbal,secuestro,0
+2019,12,San Cristóbal,violencia_intrafamiliar,2649
+2019,12,Santa Fe,delitos_sexuales,172
+2019,12,Santa Fe,extorsion,26
+2019,12,Santa Fe,homicidio,42
+2019,12,Santa Fe,hurto_automotores,70
+2019,12,Santa Fe,hurto_comercio,1656
+2019,12,Santa Fe,hurto_financieras,6
+2019,12,Santa Fe,hurto_motos,70
+2019,12,Santa Fe,hurto_personas,20353
+2019,12,Santa Fe,hurto_residencias,440
+2019,12,Santa Fe,lesiones,868
+2019,12,Santa Fe,secuestro,0
+2019,12,Santa Fe,violencia_intrafamiliar,583
+2019,12,Sin localización,delitos_sexuales,3
+2019,12,Sin localización,extorsion,0
+2019,12,Sin localización,homicidio,0
+2019,12,Sin localización,hurto_automotores,0
+2019,12,Sin localización,hurto_comercio,94
+2019,12,Sin localización,hurto_financieras,0
+2019,12,Sin localización,hurto_motos,0
+2019,12,Sin localización,hurto_personas,87
+2019,12,Sin localización,hurto_residencias,9
+2019,12,Sin localización,lesiones,18
+2019,12,Sin localización,secuestro,0
+2019,12,Sin localización,violencia_intrafamiliar,5
+2019,12,Suba,delitos_sexuales,611
+2019,12,Suba,extorsion,107
+2019,12,Suba,homicidio,81
+2019,12,Suba,hurto_automotores,662
+2019,12,Suba,hurto_comercio,4130
+2019,12,Suba,hurto_financieras,6
+2019,12,Suba,hurto_motos,784
+2019,12,Suba,hurto_personas,33045
+2019,12,Suba,hurto_residencias,3911
+2019,12,Suba,lesiones,1893
+2019,12,Suba,secuestro,0
+2019,12,Suba,violencia_intrafamiliar,4394
+2019,12,Sumapaz,delitos_sexuales,2
+2019,12,Sumapaz,extorsion,0
+2019,12,Sumapaz,homicidio,0
+2019,12,Sumapaz,hurto_automotores,0
+2019,12,Sumapaz,hurto_comercio,2
+2019,12,Sumapaz,hurto_financieras,0
+2019,12,Sumapaz,hurto_motos,2
+2019,12,Sumapaz,hurto_personas,0
+2019,12,Sumapaz,hurto_residencias,0
+2019,12,Sumapaz,lesiones,0
+2019,12,Sumapaz,secuestro,0
+2019,12,Sumapaz,violencia_intrafamiliar,2
+2019,12,Teusaquillo,delitos_sexuales,136
+2019,12,Teusaquillo,extorsion,42
+2019,12,Teusaquillo,homicidio,4
+2019,12,Teusaquillo,hurto_automotores,182
+2019,12,Teusaquillo,hurto_comercio,2062
+2019,12,Teusaquillo,hurto_financieras,6
+2019,12,Teusaquillo,hurto_motos,106
+2019,12,Teusaquillo,hurto_personas,20978
+2019,12,Teusaquillo,hurto_residencias,1357
+2019,12,Teusaquillo,lesiones,421
+2019,12,Teusaquillo,secuestro,0
+2019,12,Teusaquillo,violencia_intrafamiliar,337
+2019,12,Tunjuelito,delitos_sexuales,165
+2019,12,Tunjuelito,extorsion,10
+2019,12,Tunjuelito,homicidio,38
+2019,12,Tunjuelito,hurto_automotores,146
+2019,12,Tunjuelito,hurto_comercio,709
+2019,12,Tunjuelito,hurto_financieras,4
+2019,12,Tunjuelito,hurto_motos,202
+2019,12,Tunjuelito,hurto_personas,6315
+2019,12,Tunjuelito,hurto_residencias,463
+2019,12,Tunjuelito,lesiones,883
+2019,12,Tunjuelito,secuestro,0
+2019,12,Tunjuelito,violencia_intrafamiliar,1045
+2019,12,Usaquén,delitos_sexuales,312
+2019,12,Usaquén,extorsion,75
+2019,12,Usaquén,homicidio,33
+2019,12,Usaquén,hurto_automotores,206
+2019,12,Usaquén,hurto_comercio,3137
+2019,12,Usaquén,hurto_financieras,17
+2019,12,Usaquén,hurto_motos,234
+2019,12,Usaquén,hurto_personas,29104
+2019,12,Usaquén,hurto_residencias,2189
+2019,12,Usaquén,lesiones,917
+2019,12,Usaquén,secuestro,0
+2019,12,Usaquén,violencia_intrafamiliar,1657
+2019,12,Usme,delitos_sexuales,450
+2019,12,Usme,extorsion,27
+2019,12,Usme,homicidio,90
+2019,12,Usme,hurto_automotores,208
+2019,12,Usme,hurto_comercio,1076
+2019,12,Usme,hurto_financieras,0
+2019,12,Usme,hurto_motos,328
+2019,12,Usme,hurto_personas,5580
+2019,12,Usme,hurto_residencias,1196
+2019,12,Usme,lesiones,1489
+2019,12,Usme,secuestro,0
+2019,12,Usme,violencia_intrafamiliar,2173
+2020,10,Antonio Nariño,delitos_sexuales,47
+2020,10,Antonio Nariño,extorsion,7
+2020,10,Antonio Nariño,homicidio,9
+2020,10,Antonio Nariño,hurto_automotores,198
+2020,10,Antonio Nariño,hurto_comercio,731
+2020,10,Antonio Nariño,hurto_financieras,2
+2020,10,Antonio Nariño,hurto_motos,146
+2020,10,Antonio Nariño,hurto_personas,3447
+2020,10,Antonio Nariño,hurto_residencias,425
+2020,10,Antonio Nariño,lesiones,210
+2020,10,Antonio Nariño,secuestro,0
+2020,10,Antonio Nariño,violencia_intrafamiliar,393
+2020,10,Barrios Unidos,delitos_sexuales,74
+2020,10,Barrios Unidos,extorsion,27
+2020,10,Barrios Unidos,homicidio,9
+2020,10,Barrios Unidos,hurto_automotores,160
+2020,10,Barrios Unidos,hurto_comercio,1097
+2020,10,Barrios Unidos,hurto_financieras,2
+2020,10,Barrios Unidos,hurto_motos,98
+2020,10,Barrios Unidos,hurto_personas,6462
+2020,10,Barrios Unidos,hurto_residencias,727
+2020,10,Barrios Unidos,lesiones,370
+2020,10,Barrios Unidos,secuestro,0
+2020,10,Barrios Unidos,violencia_intrafamiliar,537
+2020,10,Bosa,delitos_sexuales,433
+2020,10,Bosa,extorsion,55
+2020,10,Bosa,homicidio,67
+2020,10,Bosa,hurto_automotores,372
+2020,10,Bosa,hurto_comercio,768
+2020,10,Bosa,hurto_financieras,0
+2020,10,Bosa,hurto_motos,772
+2020,10,Bosa,hurto_personas,8393
+2020,10,Bosa,hurto_residencias,1449
+2020,10,Bosa,lesiones,1201
+2020,10,Bosa,secuestro,0
+2020,10,Bosa,violencia_intrafamiliar,3978
+2020,10,Candelaria,delitos_sexuales,128
+2020,10,Candelaria,extorsion,19
+2020,10,Candelaria,homicidio,2
+2020,10,Candelaria,hurto_automotores,30
+2020,10,Candelaria,hurto_comercio,273
+2020,10,Candelaria,hurto_financieras,2
+2020,10,Candelaria,hurto_motos,24
+2020,10,Candelaria,hurto_personas,1487
+2020,10,Candelaria,hurto_residencias,98
+2020,10,Candelaria,lesiones,174
+2020,10,Candelaria,secuestro,0
+2020,10,Candelaria,violencia_intrafamiliar,229
+2020,10,Chapinero,delitos_sexuales,87
+2020,10,Chapinero,extorsion,37
+2020,10,Chapinero,homicidio,6
+2020,10,Chapinero,hurto_automotores,70
+2020,10,Chapinero,hurto_comercio,1888
+2020,10,Chapinero,hurto_financieras,12
+2020,10,Chapinero,hurto_motos,40
+2020,10,Chapinero,hurto_personas,10846
+2020,10,Chapinero,hurto_residencias,961
+2020,10,Chapinero,lesiones,311
+2020,10,Chapinero,secuestro,1
+2020,10,Chapinero,violencia_intrafamiliar,448
+2020,10,Ciudad Bolívar,delitos_sexuales,421
+2020,10,Ciudad Bolívar,extorsion,41
+2020,10,Ciudad Bolívar,homicidio,169
+2020,10,Ciudad Bolívar,hurto_automotores,376
+2020,10,Ciudad Bolívar,hurto_comercio,655
+2020,10,Ciudad Bolívar,hurto_financieras,0
+2020,10,Ciudad Bolívar,hurto_motos,610
+2020,10,Ciudad Bolívar,hurto_personas,7060
+2020,10,Ciudad Bolívar,hurto_residencias,1145
+2020,10,Ciudad Bolívar,lesiones,1370
+2020,10,Ciudad Bolívar,secuestro,0
+2020,10,Ciudad Bolívar,violencia_intrafamiliar,3392
+2020,10,Engativá,delitos_sexuales,290
+2020,10,Engativá,extorsion,115
+2020,10,Engativá,homicidio,44
+2020,10,Engativá,hurto_automotores,660
+2020,10,Engativá,hurto_comercio,2282
+2020,10,Engativá,hurto_financieras,0
+2020,10,Engativá,hurto_motos,546
+2020,10,Engativá,hurto_personas,17752
+2020,10,Engativá,hurto_residencias,2317
+2020,10,Engativá,lesiones,1033
+2020,10,Engativá,secuestro,1
+2020,10,Engativá,violencia_intrafamiliar,3173
+2020,10,Fontibón,delitos_sexuales,149
+2020,10,Fontibón,extorsion,68
+2020,10,Fontibón,homicidio,20
+2020,10,Fontibón,hurto_automotores,260
+2020,10,Fontibón,hurto_comercio,1537
+2020,10,Fontibón,hurto_financieras,2
+2020,10,Fontibón,hurto_motos,246
+2020,10,Fontibón,hurto_personas,10207
+2020,10,Fontibón,hurto_residencias,1067
+2020,10,Fontibón,lesiones,482
+2020,10,Fontibón,secuestro,1
+2020,10,Fontibón,violencia_intrafamiliar,1113
+2020,10,Kennedy,delitos_sexuales,481
+2020,10,Kennedy,extorsion,92
+2020,10,Kennedy,homicidio,111
+2020,10,Kennedy,hurto_automotores,1096
+2020,10,Kennedy,hurto_comercio,1984
+2020,10,Kennedy,hurto_financieras,4
+2020,10,Kennedy,hurto_motos,1068
+2020,10,Kennedy,hurto_personas,18314
+2020,10,Kennedy,hurto_residencias,2475
+2020,10,Kennedy,lesiones,1691
+2020,10,Kennedy,secuestro,2
+2020,10,Kennedy,violencia_intrafamiliar,4065
+2020,10,Los Mártires,delitos_sexuales,142
+2020,10,Los Mártires,extorsion,52
+2020,10,Los Mártires,homicidio,42
+2020,10,Los Mártires,hurto_automotores,138
+2020,10,Los Mártires,hurto_comercio,779
+2020,10,Los Mártires,hurto_financieras,2
+2020,10,Los Mártires,hurto_motos,120
+2020,10,Los Mártires,hurto_personas,6321
+2020,10,Los Mártires,hurto_residencias,438
+2020,10,Los Mártires,lesiones,450
+2020,10,Los Mártires,secuestro,3
+2020,10,Los Mártires,violencia_intrafamiliar,466
+2020,10,Puente Aranda,delitos_sexuales,138
+2020,10,Puente Aranda,extorsion,75
+2020,10,Puente Aranda,homicidio,41
+2020,10,Puente Aranda,hurto_automotores,530
+2020,10,Puente Aranda,hurto_comercio,1135
+2020,10,Puente Aranda,hurto_financieras,6
+2020,10,Puente Aranda,hurto_motos,226
+2020,10,Puente Aranda,hurto_personas,8461
+2020,10,Puente Aranda,hurto_residencias,1146
+2020,10,Puente Aranda,lesiones,548
+2020,10,Puente Aranda,secuestro,1
+2020,10,Puente Aranda,violencia_intrafamiliar,933
+2020,10,Rafael Uribe Uribe,delitos_sexuales,203
+2020,10,Rafael Uribe Uribe,extorsion,39
+2020,10,Rafael Uribe Uribe,homicidio,74
+2020,10,Rafael Uribe Uribe,hurto_automotores,296
+2020,10,Rafael Uribe Uribe,hurto_comercio,709
+2020,10,Rafael Uribe Uribe,hurto_financieras,2
+2020,10,Rafael Uribe Uribe,hurto_motos,264
+2020,10,Rafael Uribe Uribe,hurto_personas,5665
+2020,10,Rafael Uribe Uribe,hurto_residencias,807
+2020,10,Rafael Uribe Uribe,lesiones,905
+2020,10,Rafael Uribe Uribe,secuestro,1
+2020,10,Rafael Uribe Uribe,violencia_intrafamiliar,1440
+2020,10,San Cristóbal,delitos_sexuales,253
+2020,10,San Cristóbal,extorsion,32
+2020,10,San Cristóbal,homicidio,42
+2020,10,San Cristóbal,hurto_automotores,224
+2020,10,San Cristóbal,hurto_comercio,790
+2020,10,San Cristóbal,hurto_financieras,0
+2020,10,San Cristóbal,hurto_motos,370
+2020,10,San Cristóbal,hurto_personas,5177
+2020,10,San Cristóbal,hurto_residencias,797
+2020,10,San Cristóbal,lesiones,908
+2020,10,San Cristóbal,secuestro,0
+2020,10,San Cristóbal,violencia_intrafamiliar,2167
+2020,10,Santa Fe,delitos_sexuales,108
+2020,10,Santa Fe,extorsion,37
+2020,10,Santa Fe,homicidio,31
+2020,10,Santa Fe,hurto_automotores,68
+2020,10,Santa Fe,hurto_comercio,779
+2020,10,Santa Fe,hurto_financieras,2
+2020,10,Santa Fe,hurto_motos,42
+2020,10,Santa Fe,hurto_personas,7586
+2020,10,Santa Fe,hurto_residencias,279
+2020,10,Santa Fe,lesiones,541
+2020,10,Santa Fe,secuestro,2
+2020,10,Santa Fe,violencia_intrafamiliar,613
+2020,10,Sin localización,delitos_sexuales,3
+2020,10,Sin localización,extorsion,1
+2020,10,Sin localización,homicidio,0
+2020,10,Sin localización,hurto_automotores,2
+2020,10,Sin localización,hurto_comercio,6
+2020,10,Sin localización,hurto_financieras,0
+2020,10,Sin localización,hurto_motos,0
+2020,10,Sin localización,hurto_personas,10
+2020,10,Sin localización,hurto_residencias,2
+2020,10,Sin localización,lesiones,5
+2020,10,Sin localización,secuestro,0
+2020,10,Sin localización,violencia_intrafamiliar,5
+2020,10,Suba,delitos_sexuales,513
+2020,10,Suba,extorsion,124
+2020,10,Suba,homicidio,62
+2020,10,Suba,hurto_automotores,528
+2020,10,Suba,hurto_comercio,2543
+2020,10,Suba,hurto_financieras,2
+2020,10,Suba,hurto_motos,592
+2020,10,Suba,hurto_personas,17432
+2020,10,Suba,hurto_residencias,2994
+2020,10,Suba,lesiones,1306
+2020,10,Suba,secuestro,0
+2020,10,Suba,violencia_intrafamiliar,3731
+2020,10,Sumapaz,delitos_sexuales,17
+2020,10,Sumapaz,extorsion,0
+2020,10,Sumapaz,homicidio,1
+2020,10,Sumapaz,hurto_automotores,0
+2020,10,Sumapaz,hurto_comercio,2
+2020,10,Sumapaz,hurto_financieras,0
+2020,10,Sumapaz,hurto_motos,0
+2020,10,Sumapaz,hurto_personas,0
+2020,10,Sumapaz,hurto_residencias,0
+2020,10,Sumapaz,lesiones,7
+2020,10,Sumapaz,secuestro,0
+2020,10,Sumapaz,violencia_intrafamiliar,18
+2020,10,Teusaquillo,delitos_sexuales,79
+2020,10,Teusaquillo,extorsion,50
+2020,10,Teusaquillo,homicidio,5
+2020,10,Teusaquillo,hurto_automotores,106
+2020,10,Teusaquillo,hurto_comercio,1126
+2020,10,Teusaquillo,hurto_financieras,2
+2020,10,Teusaquillo,hurto_motos,58
+2020,10,Teusaquillo,hurto_personas,7777
+2020,10,Teusaquillo,hurto_residencias,917
+2020,10,Teusaquillo,lesiones,231
+2020,10,Teusaquillo,secuestro,0
+2020,10,Teusaquillo,violencia_intrafamiliar,366
+2020,10,Tunjuelito,delitos_sexuales,100
+2020,10,Tunjuelito,extorsion,15
+2020,10,Tunjuelito,homicidio,14
+2020,10,Tunjuelito,hurto_automotores,136
+2020,10,Tunjuelito,hurto_comercio,533
+2020,10,Tunjuelito,hurto_financieras,4
+2020,10,Tunjuelito,hurto_motos,164
+2020,10,Tunjuelito,hurto_personas,3739
+2020,10,Tunjuelito,hurto_residencias,432
+2020,10,Tunjuelito,lesiones,432
+2020,10,Tunjuelito,secuestro,0
+2020,10,Tunjuelito,violencia_intrafamiliar,829
+2020,10,Usaquén,delitos_sexuales,177
+2020,10,Usaquén,extorsion,83
+2020,10,Usaquén,homicidio,42
+2020,10,Usaquén,hurto_automotores,180
+2020,10,Usaquén,hurto_comercio,1937
+2020,10,Usaquén,hurto_financieras,20
+2020,10,Usaquén,hurto_motos,190
+2020,10,Usaquén,hurto_personas,12561
+2020,10,Usaquén,hurto_residencias,1836
+2020,10,Usaquén,lesiones,558
+2020,10,Usaquén,secuestro,0
+2020,10,Usaquén,violencia_intrafamiliar,1430
+2020,10,Usme,delitos_sexuales,290
+2020,10,Usme,extorsion,36
+2020,10,Usme,homicidio,52
+2020,10,Usme,hurto_automotores,150
+2020,10,Usme,hurto_comercio,539
+2020,10,Usme,hurto_financieras,0
+2020,10,Usme,hurto_motos,226
+2020,10,Usme,hurto_personas,3720
+2020,10,Usme,hurto_residencias,749
+2020,10,Usme,lesiones,983
+2020,10,Usme,secuestro,1
+2020,10,Usme,violencia_intrafamiliar,1963
+2020,12,Antonio Nariño,delitos_sexuales,63
+2020,12,Antonio Nariño,extorsion,11
+2020,12,Antonio Nariño,homicidio,11
+2020,12,Antonio Nariño,hurto_automotores,240
+2020,12,Antonio Nariño,hurto_comercio,842
+2020,12,Antonio Nariño,hurto_financieras,2
+2020,12,Antonio Nariño,hurto_motos,190
+2020,12,Antonio Nariño,hurto_personas,4401
+2020,12,Antonio Nariño,hurto_residencias,505
+2020,12,Antonio Nariño,lesiones,295
+2020,12,Antonio Nariño,secuestro,0
+2020,12,Antonio Nariño,violencia_intrafamiliar,455
+2020,12,Barrios Unidos,delitos_sexuales,87
+2020,12,Barrios Unidos,extorsion,48
+2020,12,Barrios Unidos,homicidio,9
+2020,12,Barrios Unidos,hurto_automotores,182
+2020,12,Barrios Unidos,hurto_comercio,1318
+2020,12,Barrios Unidos,hurto_financieras,4
+2020,12,Barrios Unidos,hurto_motos,130
+2020,12,Barrios Unidos,hurto_personas,7904
+2020,12,Barrios Unidos,hurto_residencias,860
+2020,12,Barrios Unidos,lesiones,452
+2020,12,Barrios Unidos,secuestro,0
+2020,12,Barrios Unidos,violencia_intrafamiliar,657
+2020,12,Bosa,delitos_sexuales,537
+2020,12,Bosa,extorsion,85
+2020,12,Bosa,homicidio,84
+2020,12,Bosa,hurto_automotores,458
+2020,12,Bosa,hurto_comercio,886
+2020,12,Bosa,hurto_financieras,0
+2020,12,Bosa,hurto_motos,980
+2020,12,Bosa,hurto_personas,10509
+2020,12,Bosa,hurto_residencias,1769
+2020,12,Bosa,lesiones,1582
+2020,12,Bosa,secuestro,0
+2020,12,Bosa,violencia_intrafamiliar,4728
+2020,12,Candelaria,delitos_sexuales,192
+2020,12,Candelaria,extorsion,26
+2020,12,Candelaria,homicidio,3
+2020,12,Candelaria,hurto_automotores,32
+2020,12,Candelaria,hurto_comercio,324
+2020,12,Candelaria,hurto_financieras,2
+2020,12,Candelaria,hurto_motos,32
+2020,12,Candelaria,hurto_personas,1821
+2020,12,Candelaria,hurto_residencias,126
+2020,12,Candelaria,lesiones,224
+2020,12,Candelaria,secuestro,0
+2020,12,Candelaria,violencia_intrafamiliar,268
+2020,12,Chapinero,delitos_sexuales,110
+2020,12,Chapinero,extorsion,63
+2020,12,Chapinero,homicidio,9
+2020,12,Chapinero,hurto_automotores,74
+2020,12,Chapinero,hurto_comercio,2171
+2020,12,Chapinero,hurto_financieras,12
+2020,12,Chapinero,hurto_motos,68
+2020,12,Chapinero,hurto_personas,13278
+2020,12,Chapinero,hurto_residencias,1225
+2020,12,Chapinero,lesiones,383
+2020,12,Chapinero,secuestro,2
+2020,12,Chapinero,violencia_intrafamiliar,551
+2020,12,Ciudad Bolívar,delitos_sexuales,490
+2020,12,Ciudad Bolívar,extorsion,58
+2020,12,Ciudad Bolívar,homicidio,210
+2020,12,Ciudad Bolívar,hurto_automotores,480
+2020,12,Ciudad Bolívar,hurto_comercio,772
+2020,12,Ciudad Bolívar,hurto_financieras,0
+2020,12,Ciudad Bolívar,hurto_motos,758
+2020,12,Ciudad Bolívar,hurto_personas,8691
+2020,12,Ciudad Bolívar,hurto_residencias,1424
+2020,12,Ciudad Bolívar,lesiones,1743
+2020,12,Ciudad Bolívar,secuestro,1
+2020,12,Ciudad Bolívar,violencia_intrafamiliar,3949
+2020,12,Engativá,delitos_sexuales,387
+2020,12,Engativá,extorsion,185
+2020,12,Engativá,homicidio,51
+2020,12,Engativá,hurto_automotores,814
+2020,12,Engativá,hurto_comercio,2647
+2020,12,Engativá,hurto_financieras,2
+2020,12,Engativá,hurto_motos,684
+2020,12,Engativá,hurto_personas,21888
+2020,12,Engativá,hurto_residencias,2913
+2020,12,Engativá,lesiones,1347
+2020,12,Engativá,secuestro,1
+2020,12,Engativá,violencia_intrafamiliar,3742
+2020,12,Fontibón,delitos_sexuales,180
+2020,12,Fontibón,extorsion,95
+2020,12,Fontibón,homicidio,22
+2020,12,Fontibón,hurto_automotores,326
+2020,12,Fontibón,hurto_comercio,1781
+2020,12,Fontibón,hurto_financieras,2
+2020,12,Fontibón,hurto_motos,278
+2020,12,Fontibón,hurto_personas,12779
+2020,12,Fontibón,hurto_residencias,1248
+2020,12,Fontibón,lesiones,640
+2020,12,Fontibón,secuestro,2
+2020,12,Fontibón,violencia_intrafamiliar,1302
+2020,12,Kennedy,delitos_sexuales,577
+2020,12,Kennedy,extorsion,154
+2020,12,Kennedy,homicidio,143
+2020,12,Kennedy,hurto_automotores,1404
+2020,12,Kennedy,hurto_comercio,2354
+2020,12,Kennedy,hurto_financieras,4
+2020,12,Kennedy,hurto_motos,1318
+2020,12,Kennedy,hurto_personas,22794
+2020,12,Kennedy,hurto_residencias,3138
+2020,12,Kennedy,lesiones,2196
+2020,12,Kennedy,secuestro,2
+2020,12,Kennedy,violencia_intrafamiliar,4882
+2020,12,Los Mártires,delitos_sexuales,167
+2020,12,Los Mártires,extorsion,67
+2020,12,Los Mártires,homicidio,52
+2020,12,Los Mártires,hurto_automotores,164
+2020,12,Los Mártires,hurto_comercio,951
+2020,12,Los Mártires,hurto_financieras,2
+2020,12,Los Mártires,hurto_motos,162
+2020,12,Los Mártires,hurto_personas,7890
+2020,12,Los Mártires,hurto_residencias,539
+2020,12,Los Mártires,lesiones,572
+2020,12,Los Mártires,secuestro,3
+2020,12,Los Mártires,violencia_intrafamiliar,573
+2020,12,Puente Aranda,delitos_sexuales,163
+2020,12,Puente Aranda,extorsion,102
+2020,12,Puente Aranda,homicidio,45
+2020,12,Puente Aranda,hurto_automotores,654
+2020,12,Puente Aranda,hurto_comercio,1404
+2020,12,Puente Aranda,hurto_financieras,10
+2020,12,Puente Aranda,hurto_motos,290
+2020,12,Puente Aranda,hurto_personas,10395
+2020,12,Puente Aranda,hurto_residencias,1419
+2020,12,Puente Aranda,lesiones,757
+2020,12,Puente Aranda,secuestro,1
+2020,12,Puente Aranda,violencia_intrafamiliar,1101
+2020,12,Rafael Uribe Uribe,delitos_sexuales,247
+2020,12,Rafael Uribe Uribe,extorsion,55
+2020,12,Rafael Uribe Uribe,homicidio,86
+2020,12,Rafael Uribe Uribe,hurto_automotores,348
+2020,12,Rafael Uribe Uribe,hurto_comercio,811
+2020,12,Rafael Uribe Uribe,hurto_financieras,2
+2020,12,Rafael Uribe Uribe,hurto_motos,336
+2020,12,Rafael Uribe Uribe,hurto_personas,7082
+2020,12,Rafael Uribe Uribe,hurto_residencias,1012
+2020,12,Rafael Uribe Uribe,lesiones,1150
+2020,12,Rafael Uribe Uribe,secuestro,1
+2020,12,Rafael Uribe Uribe,violencia_intrafamiliar,1752
+2020,12,San Cristóbal,delitos_sexuales,311
+2020,12,San Cristóbal,extorsion,41
+2020,12,San Cristóbal,homicidio,54
+2020,12,San Cristóbal,hurto_automotores,262
+2020,12,San Cristóbal,hurto_comercio,914
+2020,12,San Cristóbal,hurto_financieras,0
+2020,12,San Cristóbal,hurto_motos,458
+2020,12,San Cristóbal,hurto_personas,6251
+2020,12,San Cristóbal,hurto_residencias,985
+2020,12,San Cristóbal,lesiones,1148
+2020,12,San Cristóbal,secuestro,1
+2020,12,San Cristóbal,violencia_intrafamiliar,2538
+2020,12,Santa Fe,delitos_sexuales,142
+2020,12,Santa Fe,extorsion,48
+2020,12,Santa Fe,homicidio,34
+2020,12,Santa Fe,hurto_automotores,80
+2020,12,Santa Fe,hurto_comercio,907
+2020,12,Santa Fe,hurto_financieras,2
+2020,12,Santa Fe,hurto_motos,68
+2020,12,Santa Fe,hurto_personas,9482
+2020,12,Santa Fe,hurto_residencias,348
+2020,12,Santa Fe,lesiones,659
+2020,12,Santa Fe,secuestro,2
+2020,12,Santa Fe,violencia_intrafamiliar,725
+2020,12,Sin localización,delitos_sexuales,4
+2020,12,Sin localización,extorsion,1
+2020,12,Sin localización,homicidio,1
+2020,12,Sin localización,hurto_automotores,2
+2020,12,Sin localización,hurto_comercio,6
+2020,12,Sin localización,hurto_financieras,0
+2020,12,Sin localización,hurto_motos,0
+2020,12,Sin localización,hurto_personas,14
+2020,12,Sin localización,hurto_residencias,2
+2020,12,Sin localización,lesiones,9
+2020,12,Sin localización,secuestro,0
+2020,12,Sin localización,violencia_intrafamiliar,5
+2020,12,Suba,delitos_sexuales,642
+2020,12,Suba,extorsion,202
+2020,12,Suba,homicidio,81
+2020,12,Suba,hurto_automotores,654
+2020,12,Suba,hurto_comercio,2970
+2020,12,Suba,hurto_financieras,4
+2020,12,Suba,hurto_motos,726
+2020,12,Suba,hurto_personas,21130
+2020,12,Suba,hurto_residencias,3788
+2020,12,Suba,lesiones,1633
+2020,12,Suba,secuestro,1
+2020,12,Suba,violencia_intrafamiliar,4416
+2020,12,Sumapaz,delitos_sexuales,17
+2020,12,Sumapaz,extorsion,1
+2020,12,Sumapaz,homicidio,1
+2020,12,Sumapaz,hurto_automotores,0
+2020,12,Sumapaz,hurto_comercio,2
+2020,12,Sumapaz,hurto_financieras,0
+2020,12,Sumapaz,hurto_motos,0
+2020,12,Sumapaz,hurto_personas,4
+2020,12,Sumapaz,hurto_residencias,0
+2020,12,Sumapaz,lesiones,11
+2020,12,Sumapaz,secuestro,0
+2020,12,Sumapaz,violencia_intrafamiliar,24
+2020,12,Teusaquillo,delitos_sexuales,91
+2020,12,Teusaquillo,extorsion,85
+2020,12,Teusaquillo,homicidio,5
+2020,12,Teusaquillo,hurto_automotores,132
+2020,12,Teusaquillo,hurto_comercio,1264
+2020,12,Teusaquillo,hurto_financieras,6
+2020,12,Teusaquillo,hurto_motos,88
+2020,12,Teusaquillo,hurto_personas,9575
+2020,12,Teusaquillo,hurto_residencias,1155
+2020,12,Teusaquillo,lesiones,282
+2020,12,Teusaquillo,secuestro,0
+2020,12,Teusaquillo,violencia_intrafamiliar,438
+2020,12,Tunjuelito,delitos_sexuales,114
+2020,12,Tunjuelito,extorsion,20
+2020,12,Tunjuelito,homicidio,20
+2020,12,Tunjuelito,hurto_automotores,152
+2020,12,Tunjuelito,hurto_comercio,611
+2020,12,Tunjuelito,hurto_financieras,4
+2020,12,Tunjuelito,hurto_motos,222
+2020,12,Tunjuelito,hurto_personas,4476
+2020,12,Tunjuelito,hurto_residencias,518
+2020,12,Tunjuelito,lesiones,541
+2020,12,Tunjuelito,secuestro,1
+2020,12,Tunjuelito,violencia_intrafamiliar,947
+2020,12,Usaquén,delitos_sexuales,239
+2020,12,Usaquén,extorsion,129
+2020,12,Usaquén,homicidio,50
+2020,12,Usaquén,hurto_automotores,228
+2020,12,Usaquén,hurto_comercio,2260
+2020,12,Usaquén,hurto_financieras,28
+2020,12,Usaquén,hurto_motos,226
+2020,12,Usaquén,hurto_personas,15258
+2020,12,Usaquén,hurto_residencias,2245
+2020,12,Usaquén,lesiones,710
+2020,12,Usaquén,secuestro,0
+2020,12,Usaquén,violencia_intrafamiliar,1844
+2020,12,Usme,delitos_sexuales,341
+2020,12,Usme,extorsion,48
+2020,12,Usme,homicidio,67
+2020,12,Usme,hurto_automotores,172
+2020,12,Usme,hurto_comercio,601
+2020,12,Usme,hurto_financieras,2
+2020,12,Usme,hurto_motos,290
+2020,12,Usme,hurto_personas,4564
+2020,12,Usme,hurto_residencias,890
+2020,12,Usme,lesiones,1233
+2020,12,Usme,secuestro,2
+2020,12,Usme,violencia_intrafamiliar,2411
+2021,10,Antonio Nariño,delitos_sexuales,83
+2021,10,Antonio Nariño,extorsion,26
+2021,10,Antonio Nariño,homicidio,14
+2021,10,Antonio Nariño,hurto_automotores,188
+2021,10,Antonio Nariño,hurto_comercio,782
+2021,10,Antonio Nariño,hurto_financieras,4
+2021,10,Antonio Nariño,hurto_motos,148
+2021,10,Antonio Nariño,hurto_personas,4684
+2021,10,Antonio Nariño,hurto_residencias,357
+2021,10,Antonio Nariño,lesiones,359
+2021,10,Antonio Nariño,secuestro,1
+2021,10,Antonio Nariño,violencia_intrafamiliar,366
+2021,10,Barrios Unidos,delitos_sexuales,109
+2021,10,Barrios Unidos,extorsion,64
+2021,10,Barrios Unidos,homicidio,10
+2021,10,Barrios Unidos,hurto_automotores,176
+2021,10,Barrios Unidos,hurto_comercio,1031
+2021,10,Barrios Unidos,hurto_financieras,0
+2021,10,Barrios Unidos,hurto_motos,164
+2021,10,Barrios Unidos,hurto_personas,7938
+2021,10,Barrios Unidos,hurto_residencias,598
+2021,10,Barrios Unidos,lesiones,491
+2021,10,Barrios Unidos,secuestro,0
+2021,10,Barrios Unidos,violencia_intrafamiliar,597
+2021,10,Bosa,delitos_sexuales,497
+2021,10,Bosa,extorsion,71
+2021,10,Bosa,homicidio,98
+2021,10,Bosa,hurto_automotores,452
+2021,10,Bosa,hurto_comercio,876
+2021,10,Bosa,hurto_financieras,2
+2021,10,Bosa,hurto_motos,988
+2021,10,Bosa,hurto_personas,11484
+2021,10,Bosa,hurto_residencias,1176
+2021,10,Bosa,lesiones,1798
+2021,10,Bosa,secuestro,1
+2021,10,Bosa,violencia_intrafamiliar,3319
+2021,10,Candelaria,delitos_sexuales,214
+2021,10,Candelaria,extorsion,16
+2021,10,Candelaria,homicidio,6
+2021,10,Candelaria,hurto_automotores,18
+2021,10,Candelaria,hurto_comercio,368
+2021,10,Candelaria,hurto_financieras,0
+2021,10,Candelaria,hurto_motos,18
+2021,10,Candelaria,hurto_personas,1778
+2021,10,Candelaria,hurto_residencias,70
+2021,10,Candelaria,lesiones,271
+2021,10,Candelaria,secuestro,0
+2021,10,Candelaria,violencia_intrafamiliar,247
+2021,10,Chapinero,delitos_sexuales,120
+2021,10,Chapinero,extorsion,52
+2021,10,Chapinero,homicidio,6
+2021,10,Chapinero,hurto_automotores,88
+2021,10,Chapinero,hurto_comercio,1534
+2021,10,Chapinero,hurto_financieras,6
+2021,10,Chapinero,hurto_motos,70
+2021,10,Chapinero,hurto_personas,16505
+2021,10,Chapinero,hurto_residencias,838
+2021,10,Chapinero,lesiones,438
+2021,10,Chapinero,secuestro,0
+2021,10,Chapinero,violencia_intrafamiliar,447
+2021,10,Ciudad Bolívar,delitos_sexuales,559
+2021,10,Ciudad Bolívar,extorsion,58
+2021,10,Ciudad Bolívar,homicidio,178
+2021,10,Ciudad Bolívar,hurto_automotores,426
+2021,10,Ciudad Bolívar,hurto_comercio,835
+2021,10,Ciudad Bolívar,hurto_financieras,0
+2021,10,Ciudad Bolívar,hurto_motos,1062
+2021,10,Ciudad Bolívar,hurto_personas,9750
+2021,10,Ciudad Bolívar,hurto_residencias,959
+2021,10,Ciudad Bolívar,lesiones,1785
+2021,10,Ciudad Bolívar,secuestro,1
+2021,10,Ciudad Bolívar,violencia_intrafamiliar,2728
+2021,10,Engativá,delitos_sexuales,386
+2021,10,Engativá,extorsion,139
+2021,10,Engativá,homicidio,38
+2021,10,Engativá,hurto_automotores,934
+2021,10,Engativá,hurto_comercio,1811
+2021,10,Engativá,hurto_financieras,6
+2021,10,Engativá,hurto_motos,852
+2021,10,Engativá,hurto_personas,22633
+2021,10,Engativá,hurto_residencias,2173
+2021,10,Engativá,lesiones,1461
+2021,10,Engativá,secuestro,2
+2021,10,Engativá,violencia_intrafamiliar,2725
+2021,10,Fontibón,delitos_sexuales,156
+2021,10,Fontibón,extorsion,72
+2021,10,Fontibón,homicidio,24
+2021,10,Fontibón,hurto_automotores,246
+2021,10,Fontibón,hurto_comercio,1341
+2021,10,Fontibón,hurto_financieras,8
+2021,10,Fontibón,hurto_motos,232
+2021,10,Fontibón,hurto_personas,13003
+2021,10,Fontibón,hurto_residencias,855
+2021,10,Fontibón,lesiones,715
+2021,10,Fontibón,secuestro,0
+2021,10,Fontibón,violencia_intrafamiliar,918
+2021,10,Kennedy,delitos_sexuales,525
+2021,10,Kennedy,extorsion,141
+2021,10,Kennedy,homicidio,156
+2021,10,Kennedy,hurto_automotores,1316
+2021,10,Kennedy,hurto_comercio,2154
+2021,10,Kennedy,hurto_financieras,8
+2021,10,Kennedy,hurto_motos,1386
+2021,10,Kennedy,hurto_personas,22503
+2021,10,Kennedy,hurto_residencias,2404
+2021,10,Kennedy,lesiones,2485
+2021,10,Kennedy,secuestro,0
+2021,10,Kennedy,violencia_intrafamiliar,3556
+2021,10,Los Mártires,delitos_sexuales,185
+2021,10,Los Mártires,extorsion,52
+2021,10,Los Mártires,homicidio,59
+2021,10,Los Mártires,hurto_automotores,142
+2021,10,Los Mártires,hurto_comercio,862
+2021,10,Los Mártires,hurto_financieras,6
+2021,10,Los Mártires,hurto_motos,184
+2021,10,Los Mártires,hurto_personas,7591
+2021,10,Los Mártires,hurto_residencias,435
+2021,10,Los Mártires,lesiones,633
+2021,10,Los Mártires,secuestro,1
+2021,10,Los Mártires,violencia_intrafamiliar,549
+2021,10,Puente Aranda,delitos_sexuales,180
+2021,10,Puente Aranda,extorsion,91
+2021,10,Puente Aranda,homicidio,18
+2021,10,Puente Aranda,hurto_automotores,496
+2021,10,Puente Aranda,hurto_comercio,1300
+2021,10,Puente Aranda,hurto_financieras,2
+2021,10,Puente Aranda,hurto_motos,416
+2021,10,Puente Aranda,hurto_personas,10318
+2021,10,Puente Aranda,hurto_residencias,939
+2021,10,Puente Aranda,lesiones,715
+2021,10,Puente Aranda,secuestro,1
+2021,10,Puente Aranda,violencia_intrafamiliar,1484
+2021,10,Rafael Uribe Uribe,delitos_sexuales,216
+2021,10,Rafael Uribe Uribe,extorsion,54
+2021,10,Rafael Uribe Uribe,homicidio,75
+2021,10,Rafael Uribe Uribe,hurto_automotores,284
+2021,10,Rafael Uribe Uribe,hurto_comercio,902
+2021,10,Rafael Uribe Uribe,hurto_financieras,2
+2021,10,Rafael Uribe Uribe,hurto_motos,528
+2021,10,Rafael Uribe Uribe,hurto_personas,7596
+2021,10,Rafael Uribe Uribe,hurto_residencias,751
+2021,10,Rafael Uribe Uribe,lesiones,1075
+2021,10,Rafael Uribe Uribe,secuestro,0
+2021,10,Rafael Uribe Uribe,violencia_intrafamiliar,1373
+2021,10,San Cristóbal,delitos_sexuales,313
+2021,10,San Cristóbal,extorsion,44
+2021,10,San Cristóbal,homicidio,51
+2021,10,San Cristóbal,hurto_automotores,216
+2021,10,San Cristóbal,hurto_comercio,589
+2021,10,San Cristóbal,hurto_financieras,0
+2021,10,San Cristóbal,hurto_motos,380
+2021,10,San Cristóbal,hurto_personas,6381
+2021,10,San Cristóbal,hurto_residencias,647
+2021,10,San Cristóbal,lesiones,1116
+2021,10,San Cristóbal,secuestro,0
+2021,10,San Cristóbal,violencia_intrafamiliar,1898
+2021,10,Santa Fe,delitos_sexuales,212
+2021,10,Santa Fe,extorsion,50
+2021,10,Santa Fe,homicidio,40
+2021,10,Santa Fe,hurto_automotores,54
+2021,10,Santa Fe,hurto_comercio,1030
+2021,10,Santa Fe,hurto_financieras,12
+2021,10,Santa Fe,hurto_motos,100
+2021,10,Santa Fe,hurto_personas,8964
+2021,10,Santa Fe,hurto_residencias,265
+2021,10,Santa Fe,lesiones,682
+2021,10,Santa Fe,secuestro,0
+2021,10,Santa Fe,violencia_intrafamiliar,818
+2021,10,Sin localización,delitos_sexuales,2
+2021,10,Sin localización,extorsion,0
+2021,10,Sin localización,homicidio,0
+2021,10,Sin localización,hurto_automotores,0
+2021,10,Sin localización,hurto_comercio,30
+2021,10,Sin localización,hurto_financieras,0
+2021,10,Sin localización,hurto_motos,0
+2021,10,Sin localización,hurto_personas,33
+2021,10,Sin localización,hurto_residencias,13
+2021,10,Sin localización,lesiones,12
+2021,10,Sin localización,secuestro,0
+2021,10,Sin localización,violencia_intrafamiliar,11
+2021,10,Suba,delitos_sexuales,637
+2021,10,Suba,extorsion,149
+2021,10,Suba,homicidio,48
+2021,10,Suba,hurto_automotores,522
+2021,10,Suba,hurto_comercio,2144
+2021,10,Suba,hurto_financieras,2
+2021,10,Suba,hurto_motos,750
+2021,10,Suba,hurto_personas,20664
+2021,10,Suba,hurto_residencias,2825
+2021,10,Suba,lesiones,1780
+2021,10,Suba,secuestro,0
+2021,10,Suba,violencia_intrafamiliar,4132
+2021,10,Sumapaz,delitos_sexuales,0
+2021,10,Sumapaz,extorsion,0
+2021,10,Sumapaz,homicidio,2
+2021,10,Sumapaz,hurto_automotores,0
+2021,10,Sumapaz,hurto_comercio,0
+2021,10,Sumapaz,hurto_financieras,0
+2021,10,Sumapaz,hurto_motos,0
+2021,10,Sumapaz,hurto_personas,0
+2021,10,Sumapaz,hurto_residencias,0
+2021,10,Sumapaz,lesiones,1
+2021,10,Sumapaz,secuestro,0
+2021,10,Sumapaz,violencia_intrafamiliar,0
+2021,10,Teusaquillo,delitos_sexuales,124
+2021,10,Teusaquillo,extorsion,53
+2021,10,Teusaquillo,homicidio,13
+2021,10,Teusaquillo,hurto_automotores,154
+2021,10,Teusaquillo,hurto_comercio,982
+2021,10,Teusaquillo,hurto_financieras,0
+2021,10,Teusaquillo,hurto_motos,104
+2021,10,Teusaquillo,hurto_personas,10114
+2021,10,Teusaquillo,hurto_residencias,861
+2021,10,Teusaquillo,lesiones,406
+2021,10,Teusaquillo,secuestro,0
+2021,10,Teusaquillo,violencia_intrafamiliar,939
+2021,10,Tunjuelito,delitos_sexuales,119
+2021,10,Tunjuelito,extorsion,23
+2021,10,Tunjuelito,homicidio,24
+2021,10,Tunjuelito,hurto_automotores,100
+2021,10,Tunjuelito,hurto_comercio,363
+2021,10,Tunjuelito,hurto_financieras,0
+2021,10,Tunjuelito,hurto_motos,194
+2021,10,Tunjuelito,hurto_personas,4547
+2021,10,Tunjuelito,hurto_residencias,383
+2021,10,Tunjuelito,lesiones,496
+2021,10,Tunjuelito,secuestro,0
+2021,10,Tunjuelito,violencia_intrafamiliar,718
+2021,10,Usaquén,delitos_sexuales,227
+2021,10,Usaquén,extorsion,100
+2021,10,Usaquén,homicidio,32
+2021,10,Usaquén,hurto_automotores,242
+2021,10,Usaquén,hurto_comercio,1770
+2021,10,Usaquén,hurto_financieras,2
+2021,10,Usaquén,hurto_motos,200
+2021,10,Usaquén,hurto_personas,15036
+2021,10,Usaquén,hurto_residencias,1691
+2021,10,Usaquén,lesiones,874
+2021,10,Usaquén,secuestro,0
+2021,10,Usaquén,violencia_intrafamiliar,1288
+2021,10,Usme,delitos_sexuales,331
+2021,10,Usme,extorsion,31
+2021,10,Usme,homicidio,59
+2021,10,Usme,hurto_automotores,148
+2021,10,Usme,hurto_comercio,501
+2021,10,Usme,hurto_financieras,2
+2021,10,Usme,hurto_motos,328
+2021,10,Usme,hurto_personas,4433
+2021,10,Usme,hurto_residencias,690
+2021,10,Usme,lesiones,1217
+2021,10,Usme,secuestro,1
+2021,10,Usme,violencia_intrafamiliar,1799
+2021,12,Antonio Nariño,delitos_sexuales,107
+2021,12,Antonio Nariño,extorsion,28
+2021,12,Antonio Nariño,homicidio,16
+2021,12,Antonio Nariño,hurto_automotores,232
+2021,12,Antonio Nariño,hurto_comercio,894
+2021,12,Antonio Nariño,hurto_financieras,4
+2021,12,Antonio Nariño,hurto_motos,172
+2021,12,Antonio Nariño,hurto_personas,5722
+2021,12,Antonio Nariño,hurto_residencias,403
+2021,12,Antonio Nariño,lesiones,422
+2021,12,Antonio Nariño,secuestro,1
+2021,12,Antonio Nariño,violencia_intrafamiliar,455
+2021,12,Barrios Unidos,delitos_sexuales,144
+2021,12,Barrios Unidos,extorsion,70
+2021,12,Barrios Unidos,homicidio,11
+2021,12,Barrios Unidos,hurto_automotores,230
+2021,12,Barrios Unidos,hurto_comercio,1192
+2021,12,Barrios Unidos,hurto_financieras,0
+2021,12,Barrios Unidos,hurto_motos,206
+2021,12,Barrios Unidos,hurto_personas,9913
+2021,12,Barrios Unidos,hurto_residencias,725
+2021,12,Barrios Unidos,lesiones,592
+2021,12,Barrios Unidos,secuestro,0
+2021,12,Barrios Unidos,violencia_intrafamiliar,715
+2021,12,Bosa,delitos_sexuales,592
+2021,12,Bosa,extorsion,82
+2021,12,Bosa,homicidio,114
+2021,12,Bosa,hurto_automotores,568
+2021,12,Bosa,hurto_comercio,980
+2021,12,Bosa,hurto_financieras,2
+2021,12,Bosa,hurto_motos,1154
+2021,12,Bosa,hurto_personas,14028
+2021,12,Bosa,hurto_residencias,1394
+2021,12,Bosa,lesiones,2213
+2021,12,Bosa,secuestro,1
+2021,12,Bosa,violencia_intrafamiliar,4010
+2021,12,Candelaria,delitos_sexuales,245
+2021,12,Candelaria,extorsion,19
+2021,12,Candelaria,homicidio,6
+2021,12,Candelaria,hurto_automotores,24
+2021,12,Candelaria,hurto_comercio,806
+2021,12,Candelaria,hurto_financieras,6
+2021,12,Candelaria,hurto_motos,24
+2021,12,Candelaria,hurto_personas,2225
+2021,12,Candelaria,hurto_residencias,84
+2021,12,Candelaria,lesiones,307
+2021,12,Candelaria,secuestro,0
+2021,12,Candelaria,violencia_intrafamiliar,302
+2021,12,Chapinero,delitos_sexuales,149
+2021,12,Chapinero,extorsion,63
+2021,12,Chapinero,homicidio,13
+2021,12,Chapinero,hurto_automotores,110
+2021,12,Chapinero,hurto_comercio,1852
+2021,12,Chapinero,hurto_financieras,12
+2021,12,Chapinero,hurto_motos,76
+2021,12,Chapinero,hurto_personas,20720
+2021,12,Chapinero,hurto_residencias,1009
+2021,12,Chapinero,lesiones,549
+2021,12,Chapinero,secuestro,0
+2021,12,Chapinero,violencia_intrafamiliar,505
+2021,12,Ciudad Bolívar,delitos_sexuales,662
+2021,12,Ciudad Bolívar,extorsion,70
+2021,12,Ciudad Bolívar,homicidio,207
+2021,12,Ciudad Bolívar,hurto_automotores,526
+2021,12,Ciudad Bolívar,hurto_comercio,947
+2021,12,Ciudad Bolívar,hurto_financieras,0
+2021,12,Ciudad Bolívar,hurto_motos,1194
+2021,12,Ciudad Bolívar,hurto_personas,11693
+2021,12,Ciudad Bolívar,hurto_residencias,1129
+2021,12,Ciudad Bolívar,lesiones,2202
+2021,12,Ciudad Bolívar,secuestro,1
+2021,12,Ciudad Bolívar,violencia_intrafamiliar,3406
+2021,12,Engativá,delitos_sexuales,459
+2021,12,Engativá,extorsion,163
+2021,12,Engativá,homicidio,53
+2021,12,Engativá,hurto_automotores,1106
+2021,12,Engativá,hurto_comercio,2115
+2021,12,Engativá,hurto_financieras,8
+2021,12,Engativá,hurto_motos,966
+2021,12,Engativá,hurto_personas,27930
+2021,12,Engativá,hurto_residencias,2582
+2021,12,Engativá,lesiones,1781
+2021,12,Engativá,secuestro,2
+2021,12,Engativá,violencia_intrafamiliar,3314
+2021,12,Fontibón,delitos_sexuales,195
+2021,12,Fontibón,extorsion,88
+2021,12,Fontibón,homicidio,29
+2021,12,Fontibón,hurto_automotores,306
+2021,12,Fontibón,hurto_comercio,1529
+2021,12,Fontibón,hurto_financieras,8
+2021,12,Fontibón,hurto_motos,282
+2021,12,Fontibón,hurto_personas,16459
+2021,12,Fontibón,hurto_residencias,943
+2021,12,Fontibón,lesiones,871
+2021,12,Fontibón,secuestro,0
+2021,12,Fontibón,violencia_intrafamiliar,1155
+2021,12,Kennedy,delitos_sexuales,622
+2021,12,Kennedy,extorsion,157
+2021,12,Kennedy,homicidio,187
+2021,12,Kennedy,hurto_automotores,1630
+2021,12,Kennedy,hurto_comercio,2404
+2021,12,Kennedy,hurto_financieras,8
+2021,12,Kennedy,hurto_motos,1628
+2021,12,Kennedy,hurto_personas,27526
+2021,12,Kennedy,hurto_residencias,2804
+2021,12,Kennedy,lesiones,2994
+2021,12,Kennedy,secuestro,0
+2021,12,Kennedy,violencia_intrafamiliar,4387
+2021,12,Los Mártires,delitos_sexuales,245
+2021,12,Los Mártires,extorsion,72
+2021,12,Los Mártires,homicidio,71
+2021,12,Los Mártires,hurto_automotores,188
+2021,12,Los Mártires,hurto_comercio,1030
+2021,12,Los Mártires,hurto_financieras,8
+2021,12,Los Mártires,hurto_motos,234
+2021,12,Los Mártires,hurto_personas,9888
+2021,12,Los Mártires,hurto_residencias,478
+2021,12,Los Mártires,lesiones,787
+2021,12,Los Mártires,secuestro,1
+2021,12,Los Mártires,violencia_intrafamiliar,692
+2021,12,Puente Aranda,delitos_sexuales,210
+2021,12,Puente Aranda,extorsion,98
+2021,12,Puente Aranda,homicidio,18
+2021,12,Puente Aranda,hurto_automotores,616
+2021,12,Puente Aranda,hurto_comercio,1508
+2021,12,Puente Aranda,hurto_financieras,2
+2021,12,Puente Aranda,hurto_motos,494
+2021,12,Puente Aranda,hurto_personas,12806
+2021,12,Puente Aranda,hurto_residencias,1089
+2021,12,Puente Aranda,lesiones,907
+2021,12,Puente Aranda,secuestro,1
+2021,12,Puente Aranda,violencia_intrafamiliar,1688
+2021,12,Rafael Uribe Uribe,delitos_sexuales,257
+2021,12,Rafael Uribe Uribe,extorsion,64
+2021,12,Rafael Uribe Uribe,homicidio,84
+2021,12,Rafael Uribe Uribe,hurto_automotores,362
+2021,12,Rafael Uribe Uribe,hurto_comercio,984
+2021,12,Rafael Uribe Uribe,hurto_financieras,2
+2021,12,Rafael Uribe Uribe,hurto_motos,596
+2021,12,Rafael Uribe Uribe,hurto_personas,9326
+2021,12,Rafael Uribe Uribe,hurto_residencias,836
+2021,12,Rafael Uribe Uribe,lesiones,1319
+2021,12,Rafael Uribe Uribe,secuestro,0
+2021,12,Rafael Uribe Uribe,violencia_intrafamiliar,1688
+2021,12,San Cristóbal,delitos_sexuales,362
+2021,12,San Cristóbal,extorsion,52
+2021,12,San Cristóbal,homicidio,68
+2021,12,San Cristóbal,hurto_automotores,302
+2021,12,San Cristóbal,hurto_comercio,661
+2021,12,San Cristóbal,hurto_financieras,0
+2021,12,San Cristóbal,hurto_motos,482
+2021,12,San Cristóbal,hurto_personas,7748
+2021,12,San Cristóbal,hurto_residencias,728
+2021,12,San Cristóbal,lesiones,1339
+2021,12,San Cristóbal,secuestro,0
+2021,12,San Cristóbal,violencia_intrafamiliar,2288
+2021,12,Santa Fe,delitos_sexuales,271
+2021,12,Santa Fe,extorsion,65
+2021,12,Santa Fe,homicidio,47
+2021,12,Santa Fe,hurto_automotores,76
+2021,12,Santa Fe,hurto_comercio,1150
+2021,12,Santa Fe,hurto_financieras,12
+2021,12,Santa Fe,hurto_motos,126
+2021,12,Santa Fe,hurto_personas,11199
+2021,12,Santa Fe,hurto_residencias,336
+2021,12,Santa Fe,lesiones,807
+2021,12,Santa Fe,secuestro,0
+2021,12,Santa Fe,violencia_intrafamiliar,1038
+2021,12,Sin localización,delitos_sexuales,2
+2021,12,Sin localización,extorsion,0
+2021,12,Sin localización,homicidio,0
+2021,12,Sin localización,hurto_automotores,0
+2021,12,Sin localización,hurto_comercio,68
+2021,12,Sin localización,hurto_financieras,0
+2021,12,Sin localización,hurto_motos,0
+2021,12,Sin localización,hurto_personas,94
+2021,12,Sin localización,hurto_residencias,18
+2021,12,Sin localización,lesiones,34
+2021,12,Sin localización,secuestro,0
+2021,12,Sin localización,violencia_intrafamiliar,18
+2021,12,Suba,delitos_sexuales,739
+2021,12,Suba,extorsion,180
+2021,12,Suba,homicidio,61
+2021,12,Suba,hurto_automotores,674
+2021,12,Suba,hurto_comercio,2512
+2021,12,Suba,hurto_financieras,2
+2021,12,Suba,hurto_motos,898
+2021,12,Suba,hurto_personas,25735
+2021,12,Suba,hurto_residencias,3354
+2021,12,Suba,lesiones,2143
+2021,12,Suba,secuestro,0
+2021,12,Suba,violencia_intrafamiliar,4831
+2021,12,Sumapaz,delitos_sexuales,1
+2021,12,Sumapaz,extorsion,0
+2021,12,Sumapaz,homicidio,2
+2021,12,Sumapaz,hurto_automotores,0
+2021,12,Sumapaz,hurto_comercio,0
+2021,12,Sumapaz,hurto_financieras,0
+2021,12,Sumapaz,hurto_motos,0
+2021,12,Sumapaz,hurto_personas,2
+2021,12,Sumapaz,hurto_residencias,0
+2021,12,Sumapaz,lesiones,1
+2021,12,Sumapaz,secuestro,0
+2021,12,Sumapaz,violencia_intrafamiliar,0
+2021,12,Teusaquillo,delitos_sexuales,140
+2021,12,Teusaquillo,extorsion,63
+2021,12,Teusaquillo,homicidio,16
+2021,12,Teusaquillo,hurto_automotores,192
+2021,12,Teusaquillo,hurto_comercio,1142
+2021,12,Teusaquillo,hurto_financieras,0
+2021,12,Teusaquillo,hurto_motos,132
+2021,12,Teusaquillo,hurto_personas,12856
+2021,12,Teusaquillo,hurto_residencias,1028
+2021,12,Teusaquillo,lesiones,505
+2021,12,Teusaquillo,secuestro,0
+2021,12,Teusaquillo,violencia_intrafamiliar,1029
+2021,12,Tunjuelito,delitos_sexuales,138
+2021,12,Tunjuelito,extorsion,28
+2021,12,Tunjuelito,homicidio,27
+2021,12,Tunjuelito,hurto_automotores,138
+2021,12,Tunjuelito,hurto_comercio,386
+2021,12,Tunjuelito,hurto_financieras,0
+2021,12,Tunjuelito,hurto_motos,228
+2021,12,Tunjuelito,hurto_personas,5532
+2021,12,Tunjuelito,hurto_residencias,439
+2021,12,Tunjuelito,lesiones,587
+2021,12,Tunjuelito,secuestro,0
+2021,12,Tunjuelito,violencia_intrafamiliar,880
+2021,12,Usaquén,delitos_sexuales,265
+2021,12,Usaquén,extorsion,127
+2021,12,Usaquén,homicidio,37
+2021,12,Usaquén,hurto_automotores,288
+2021,12,Usaquén,hurto_comercio,2035
+2021,12,Usaquén,hurto_financieras,2
+2021,12,Usaquén,hurto_motos,238
+2021,12,Usaquén,hurto_personas,18652
+2021,12,Usaquén,hurto_residencias,2023
+2021,12,Usaquén,lesiones,1080
+2021,12,Usaquén,secuestro,0
+2021,12,Usaquén,violencia_intrafamiliar,1598
+2021,12,Usme,delitos_sexuales,401
+2021,12,Usme,extorsion,39
+2021,12,Usme,homicidio,75
+2021,12,Usme,hurto_automotores,192
+2021,12,Usme,hurto_comercio,557
+2021,12,Usme,hurto_financieras,2
+2021,12,Usme,hurto_motos,382
+2021,12,Usme,hurto_personas,5384
+2021,12,Usme,hurto_residencias,800
+2021,12,Usme,lesiones,1414
+2021,12,Usme,secuestro,1
+2021,12,Usme,violencia_intrafamiliar,2164
+2022,10,Antonio Nariño,delitos_sexuales,84
+2022,10,Antonio Nariño,extorsion,23
+2022,10,Antonio Nariño,homicidio,18
+2022,10,Antonio Nariño,hurto_automotores,176
+2022,10,Antonio Nariño,hurto_comercio,740
+2022,10,Antonio Nariño,hurto_financieras,0
+2022,10,Antonio Nariño,hurto_motos,165
+2022,10,Antonio Nariño,hurto_personas,5171
+2022,10,Antonio Nariño,hurto_residencias,193
+2022,10,Antonio Nariño,lesiones,301
+2022,10,Antonio Nariño,secuestro,0
+2022,10,Antonio Nariño,violencia_intrafamiliar,413
+2022,10,Barrios Unidos,delitos_sexuales,183
+2022,10,Barrios Unidos,extorsion,41
+2022,10,Barrios Unidos,homicidio,11
+2022,10,Barrios Unidos,hurto_automotores,129
+2022,10,Barrios Unidos,hurto_comercio,914
+2022,10,Barrios Unidos,hurto_financieras,0
+2022,10,Barrios Unidos,hurto_motos,136
+2022,10,Barrios Unidos,hurto_personas,9847
+2022,10,Barrios Unidos,hurto_residencias,477
+2022,10,Barrios Unidos,lesiones,527
+2022,10,Barrios Unidos,secuestro,0
+2022,10,Barrios Unidos,violencia_intrafamiliar,666
+2022,10,Bosa,delitos_sexuales,562
+2022,10,Bosa,extorsion,63
+2022,10,Bosa,homicidio,75
+2022,10,Bosa,hurto_automotores,402
+2022,10,Bosa,hurto_comercio,760
+2022,10,Bosa,hurto_financieras,0
+2022,10,Bosa,hurto_motos,766
+2022,10,Bosa,hurto_personas,12056
+2022,10,Bosa,hurto_residencias,792
+2022,10,Bosa,lesiones,1414
+2022,10,Bosa,secuestro,0
+2022,10,Bosa,violencia_intrafamiliar,3122
+2022,10,Candelaria,delitos_sexuales,104
+2022,10,Candelaria,extorsion,18
+2022,10,Candelaria,homicidio,2
+2022,10,Candelaria,hurto_automotores,27
+2022,10,Candelaria,hurto_comercio,297
+2022,10,Candelaria,hurto_financieras,2
+2022,10,Candelaria,hurto_motos,20
+2022,10,Candelaria,hurto_personas,2346
+2022,10,Candelaria,hurto_residencias,47
+2022,10,Candelaria,lesiones,163
+2022,10,Candelaria,secuestro,0
+2022,10,Candelaria,violencia_intrafamiliar,640
+2022,10,Chapinero,delitos_sexuales,143
+2022,10,Chapinero,extorsion,44
+2022,10,Chapinero,homicidio,14
+2022,10,Chapinero,hurto_automotores,84
+2022,10,Chapinero,hurto_comercio,1529
+2022,10,Chapinero,hurto_financieras,5
+2022,10,Chapinero,hurto_motos,117
+2022,10,Chapinero,hurto_personas,23215
+2022,10,Chapinero,hurto_residencias,676
+2022,10,Chapinero,lesiones,515
+2022,10,Chapinero,secuestro,3
+2022,10,Chapinero,violencia_intrafamiliar,634
+2022,10,Ciudad Bolívar,delitos_sexuales,595
+2022,10,Ciudad Bolívar,extorsion,58
+2022,10,Ciudad Bolívar,homicidio,165
+2022,10,Ciudad Bolívar,hurto_automotores,461
+2022,10,Ciudad Bolívar,hurto_comercio,722
+2022,10,Ciudad Bolívar,hurto_financieras,0
+2022,10,Ciudad Bolívar,hurto_motos,1037
+2022,10,Ciudad Bolívar,hurto_personas,10152
+2022,10,Ciudad Bolívar,hurto_residencias,769
+2022,10,Ciudad Bolívar,lesiones,1547
+2022,10,Ciudad Bolívar,secuestro,0
+2022,10,Ciudad Bolívar,violencia_intrafamiliar,3153
+2022,10,Engativá,delitos_sexuales,437
+2022,10,Engativá,extorsion,102
+2022,10,Engativá,homicidio,40
+2022,10,Engativá,hurto_automotores,719
+2022,10,Engativá,hurto_comercio,1810
+2022,10,Engativá,hurto_financieras,3
+2022,10,Engativá,hurto_motos,872
+2022,10,Engativá,hurto_personas,25341
+2022,10,Engativá,hurto_residencias,1602
+2022,10,Engativá,lesiones,1388
+2022,10,Engativá,secuestro,1
+2022,10,Engativá,violencia_intrafamiliar,2805
+2022,10,Fontibón,delitos_sexuales,177
+2022,10,Fontibón,extorsion,38
+2022,10,Fontibón,homicidio,19
+2022,10,Fontibón,hurto_automotores,257
+2022,10,Fontibón,hurto_comercio,1681
+2022,10,Fontibón,hurto_financieras,1
+2022,10,Fontibón,hurto_motos,276
+2022,10,Fontibón,hurto_personas,16720
+2022,10,Fontibón,hurto_residencias,759
+2022,10,Fontibón,lesiones,724
+2022,10,Fontibón,secuestro,1
+2022,10,Fontibón,violencia_intrafamiliar,1273
+2022,10,Kennedy,delitos_sexuales,608
+2022,10,Kennedy,extorsion,113
+2022,10,Kennedy,homicidio,100
+2022,10,Kennedy,hurto_automotores,1339
+2022,10,Kennedy,hurto_comercio,1647
+2022,10,Kennedy,hurto_financieras,1
+2022,10,Kennedy,hurto_motos,1589
+2022,10,Kennedy,hurto_personas,26128
+2022,10,Kennedy,hurto_residencias,1702
+2022,10,Kennedy,lesiones,2153
+2022,10,Kennedy,secuestro,3
+2022,10,Kennedy,violencia_intrafamiliar,3542
+2022,10,Los Mártires,delitos_sexuales,288
+2022,10,Los Mártires,extorsion,55
+2022,10,Los Mártires,homicidio,45
+2022,10,Los Mártires,hurto_automotores,113
+2022,10,Los Mártires,hurto_comercio,906
+2022,10,Los Mártires,hurto_financieras,4
+2022,10,Los Mártires,hurto_motos,241
+2022,10,Los Mártires,hurto_personas,9818
+2022,10,Los Mártires,hurto_residencias,308
+2022,10,Los Mártires,lesiones,706
+2022,10,Los Mártires,secuestro,0
+2022,10,Los Mártires,violencia_intrafamiliar,743
+2022,10,Puente Aranda,delitos_sexuales,250
+2022,10,Puente Aranda,extorsion,75
+2022,10,Puente Aranda,homicidio,18
+2022,10,Puente Aranda,hurto_automotores,501
+2022,10,Puente Aranda,hurto_comercio,1274
+2022,10,Puente Aranda,hurto_financieras,0
+2022,10,Puente Aranda,hurto_motos,448
+2022,10,Puente Aranda,hurto_personas,12076
+2022,10,Puente Aranda,hurto_residencias,590
+2022,10,Puente Aranda,lesiones,778
+2022,10,Puente Aranda,secuestro,0
+2022,10,Puente Aranda,violencia_intrafamiliar,895
+2022,10,Rafael Uribe Uribe,delitos_sexuales,292
+2022,10,Rafael Uribe Uribe,extorsion,83
+2022,10,Rafael Uribe Uribe,homicidio,66
+2022,10,Rafael Uribe Uribe,hurto_automotores,264
+2022,10,Rafael Uribe Uribe,hurto_comercio,553
+2022,10,Rafael Uribe Uribe,hurto_financieras,0
+2022,10,Rafael Uribe Uribe,hurto_motos,453
+2022,10,Rafael Uribe Uribe,hurto_personas,8057
+2022,10,Rafael Uribe Uribe,hurto_residencias,541
+2022,10,Rafael Uribe Uribe,lesiones,847
+2022,10,Rafael Uribe Uribe,secuestro,0
+2022,10,Rafael Uribe Uribe,violencia_intrafamiliar,1262
+2022,10,San Cristóbal,delitos_sexuales,340
+2022,10,San Cristóbal,extorsion,30
+2022,10,San Cristóbal,homicidio,40
+2022,10,San Cristóbal,hurto_automotores,173
+2022,10,San Cristóbal,hurto_comercio,542
+2022,10,San Cristóbal,hurto_financieras,0
+2022,10,San Cristóbal,hurto_motos,414
+2022,10,San Cristóbal,hurto_personas,6415
+2022,10,San Cristóbal,hurto_residencias,491
+2022,10,San Cristóbal,lesiones,921
+2022,10,San Cristóbal,secuestro,0
+2022,10,San Cristóbal,violencia_intrafamiliar,1588
+2022,10,Santa Fe,delitos_sexuales,203
+2022,10,Santa Fe,extorsion,62
+2022,10,Santa Fe,homicidio,49
+2022,10,Santa Fe,hurto_automotores,57
+2022,10,Santa Fe,hurto_comercio,865
+2022,10,Santa Fe,hurto_financieras,7
+2022,10,Santa Fe,hurto_motos,99
+2022,10,Santa Fe,hurto_personas,14258
+2022,10,Santa Fe,hurto_residencias,231
+2022,10,Santa Fe,lesiones,679
+2022,10,Santa Fe,secuestro,0
+2022,10,Santa Fe,violencia_intrafamiliar,851
+2022,10,Sin localización,delitos_sexuales,0
+2022,10,Sin localización,extorsion,1
+2022,10,Sin localización,homicidio,0
+2022,10,Sin localización,hurto_automotores,0
+2022,10,Sin localización,hurto_comercio,0
+2022,10,Sin localización,hurto_financieras,0
+2022,10,Sin localización,hurto_motos,0
+2022,10,Sin localización,hurto_personas,6
+2022,10,Sin localización,hurto_residencias,1
+2022,10,Sin localización,lesiones,0
+2022,10,Sin localización,secuestro,0
+2022,10,Sin localización,violencia_intrafamiliar,1
+2022,10,Suba,delitos_sexuales,633
+2022,10,Suba,extorsion,121
+2022,10,Suba,homicidio,64
+2022,10,Suba,hurto_automotores,496
+2022,10,Suba,hurto_comercio,2037
+2022,10,Suba,hurto_financieras,1
+2022,10,Suba,hurto_motos,747
+2022,10,Suba,hurto_personas,26592
+2022,10,Suba,hurto_residencias,1963
+2022,10,Suba,lesiones,1686
+2022,10,Suba,secuestro,0
+2022,10,Suba,violencia_intrafamiliar,3210
+2022,10,Sumapaz,delitos_sexuales,0
+2022,10,Sumapaz,extorsion,0
+2022,10,Sumapaz,homicidio,1
+2022,10,Sumapaz,hurto_automotores,0
+2022,10,Sumapaz,hurto_comercio,1
+2022,10,Sumapaz,hurto_financieras,0
+2022,10,Sumapaz,hurto_motos,0
+2022,10,Sumapaz,hurto_personas,0
+2022,10,Sumapaz,hurto_residencias,0
+2022,10,Sumapaz,lesiones,0
+2022,10,Sumapaz,secuestro,0
+2022,10,Sumapaz,violencia_intrafamiliar,0
+2022,10,Teusaquillo,delitos_sexuales,123
+2022,10,Teusaquillo,extorsion,33
+2022,10,Teusaquillo,homicidio,14
+2022,10,Teusaquillo,hurto_automotores,110
+2022,10,Teusaquillo,hurto_comercio,1103
+2022,10,Teusaquillo,hurto_financieras,3
+2022,10,Teusaquillo,hurto_motos,109
+2022,10,Teusaquillo,hurto_personas,14626
+2022,10,Teusaquillo,hurto_residencias,711
+2022,10,Teusaquillo,lesiones,376
+2022,10,Teusaquillo,secuestro,0
+2022,10,Teusaquillo,violencia_intrafamiliar,548
+2022,10,Tunjuelito,delitos_sexuales,152
+2022,10,Tunjuelito,extorsion,17
+2022,10,Tunjuelito,homicidio,17
+2022,10,Tunjuelito,hurto_automotores,130
+2022,10,Tunjuelito,hurto_comercio,294
+2022,10,Tunjuelito,hurto_financieras,0
+2022,10,Tunjuelito,hurto_motos,160
+2022,10,Tunjuelito,hurto_personas,4966
+2022,10,Tunjuelito,hurto_residencias,203
+2022,10,Tunjuelito,lesiones,405
+2022,10,Tunjuelito,secuestro,0
+2022,10,Tunjuelito,violencia_intrafamiliar,769
+2022,10,Usaquén,delitos_sexuales,237
+2022,10,Usaquén,extorsion,64
+2022,10,Usaquén,homicidio,26
+2022,10,Usaquén,hurto_automotores,219
+2022,10,Usaquén,hurto_comercio,1667
+2022,10,Usaquén,hurto_financieras,2
+2022,10,Usaquén,hurto_motos,118
+2022,10,Usaquén,hurto_personas,16831
+2022,10,Usaquén,hurto_residencias,1252
+2022,10,Usaquén,lesiones,682
+2022,10,Usaquén,secuestro,0
+2022,10,Usaquén,violencia_intrafamiliar,1110
+2022,10,Usme,delitos_sexuales,336
+2022,10,Usme,extorsion,36
+2022,10,Usme,homicidio,60
+2022,10,Usme,hurto_automotores,152
+2022,10,Usme,hurto_comercio,396
+2022,10,Usme,hurto_financieras,0
+2022,10,Usme,hurto_motos,349
+2022,10,Usme,hurto_personas,5175
+2022,10,Usme,hurto_residencias,494
+2022,10,Usme,lesiones,963
+2022,10,Usme,secuestro,1
+2022,10,Usme,violencia_intrafamiliar,1668
+2022,12,Antonio Nariño,delitos_sexuales,89
+2022,12,Antonio Nariño,extorsion,26
+2022,12,Antonio Nariño,homicidio,21
+2022,12,Antonio Nariño,hurto_automotores,206
+2022,12,Antonio Nariño,hurto_comercio,832
+2022,12,Antonio Nariño,hurto_financieras,0
+2022,12,Antonio Nariño,hurto_motos,191
+2022,12,Antonio Nariño,hurto_personas,6122
+2022,12,Antonio Nariño,hurto_residencias,247
+2022,12,Antonio Nariño,lesiones,352
+2022,12,Antonio Nariño,secuestro,0
+2022,12,Antonio Nariño,violencia_intrafamiliar,466
+2022,12,Barrios Unidos,delitos_sexuales,204
+2022,12,Barrios Unidos,extorsion,49
+2022,12,Barrios Unidos,homicidio,12
+2022,12,Barrios Unidos,hurto_automotores,157
+2022,12,Barrios Unidos,hurto_comercio,1027
+2022,12,Barrios Unidos,hurto_financieras,0
+2022,12,Barrios Unidos,hurto_motos,164
+2022,12,Barrios Unidos,hurto_personas,12292
+2022,12,Barrios Unidos,hurto_residencias,561
+2022,12,Barrios Unidos,lesiones,617
+2022,12,Barrios Unidos,secuestro,0
+2022,12,Barrios Unidos,violencia_intrafamiliar,769
+2022,12,Bosa,delitos_sexuales,647
+2022,12,Bosa,extorsion,67
+2022,12,Bosa,homicidio,90
+2022,12,Bosa,hurto_automotores,514
+2022,12,Bosa,hurto_comercio,922
+2022,12,Bosa,hurto_financieras,0
+2022,12,Bosa,hurto_motos,862
+2022,12,Bosa,hurto_personas,14965
+2022,12,Bosa,hurto_residencias,975
+2022,12,Bosa,lesiones,1674
+2022,12,Bosa,secuestro,0
+2022,12,Bosa,violencia_intrafamiliar,3695
+2022,12,Candelaria,delitos_sexuales,114
+2022,12,Candelaria,extorsion,20
+2022,12,Candelaria,homicidio,3
+2022,12,Candelaria,hurto_automotores,28
+2022,12,Candelaria,hurto_comercio,326
+2022,12,Candelaria,hurto_financieras,2
+2022,12,Candelaria,hurto_motos,24
+2022,12,Candelaria,hurto_personas,3053
+2022,12,Candelaria,hurto_residencias,67
+2022,12,Candelaria,lesiones,196
+2022,12,Candelaria,secuestro,0
+2022,12,Candelaria,violencia_intrafamiliar,675
+2022,12,Chapinero,delitos_sexuales,164
+2022,12,Chapinero,extorsion,56
+2022,12,Chapinero,homicidio,15
+2022,12,Chapinero,hurto_automotores,106
+2022,12,Chapinero,hurto_comercio,1821
+2022,12,Chapinero,hurto_financieras,6
+2022,12,Chapinero,hurto_motos,126
+2022,12,Chapinero,hurto_personas,28750
+2022,12,Chapinero,hurto_residencias,890
+2022,12,Chapinero,lesiones,597
+2022,12,Chapinero,secuestro,4
+2022,12,Chapinero,violencia_intrafamiliar,724
+2022,12,Ciudad Bolívar,delitos_sexuales,690
+2022,12,Ciudad Bolívar,extorsion,67
+2022,12,Ciudad Bolívar,homicidio,198
+2022,12,Ciudad Bolívar,hurto_automotores,550
+2022,12,Ciudad Bolívar,hurto_comercio,881
+2022,12,Ciudad Bolívar,hurto_financieras,0
+2022,12,Ciudad Bolívar,hurto_motos,1226
+2022,12,Ciudad Bolívar,hurto_personas,12696
+2022,12,Ciudad Bolívar,hurto_residencias,966
+2022,12,Ciudad Bolívar,lesiones,1798
+2022,12,Ciudad Bolívar,secuestro,0
+2022,12,Ciudad Bolívar,violencia_intrafamiliar,3748
+2022,12,Engativá,delitos_sexuales,497
+2022,12,Engativá,extorsion,124
+2022,12,Engativá,homicidio,47
+2022,12,Engativá,hurto_automotores,869
+2022,12,Engativá,hurto_comercio,2056
+2022,12,Engativá,hurto_financieras,4
+2022,12,Engativá,hurto_motos,996
+2022,12,Engativá,hurto_personas,31868
+2022,12,Engativá,hurto_residencias,2004
+2022,12,Engativá,lesiones,1619
+2022,12,Engativá,secuestro,1
+2022,12,Engativá,violencia_intrafamiliar,3276
+2022,12,Fontibón,delitos_sexuales,199
+2022,12,Fontibón,extorsion,49
+2022,12,Fontibón,homicidio,27
+2022,12,Fontibón,hurto_automotores,299
+2022,12,Fontibón,hurto_comercio,1929
+2022,12,Fontibón,hurto_financieras,1
+2022,12,Fontibón,hurto_motos,349
+2022,12,Fontibón,hurto_personas,21246
+2022,12,Fontibón,hurto_residencias,953
+2022,12,Fontibón,lesiones,819
+2022,12,Fontibón,secuestro,4
+2022,12,Fontibón,violencia_intrafamiliar,1497
+2022,12,Kennedy,delitos_sexuales,681
+2022,12,Kennedy,extorsion,140
+2022,12,Kennedy,homicidio,117
+2022,12,Kennedy,hurto_automotores,1580
+2022,12,Kennedy,hurto_comercio,1976
+2022,12,Kennedy,hurto_financieras,1
+2022,12,Kennedy,hurto_motos,1863
+2022,12,Kennedy,hurto_personas,32477
+2022,12,Kennedy,hurto_residencias,2091
+2022,12,Kennedy,lesiones,2517
+2022,12,Kennedy,secuestro,3
+2022,12,Kennedy,violencia_intrafamiliar,4207
+2022,12,Los Mártires,delitos_sexuales,349
+2022,12,Los Mártires,extorsion,65
+2022,12,Los Mártires,homicidio,49
+2022,12,Los Mártires,hurto_automotores,140
+2022,12,Los Mártires,hurto_comercio,1073
+2022,12,Los Mártires,hurto_financieras,4
+2022,12,Los Mártires,hurto_motos,276
+2022,12,Los Mártires,hurto_personas,12715
+2022,12,Los Mártires,hurto_residencias,377
+2022,12,Los Mártires,lesiones,808
+2022,12,Los Mártires,secuestro,0
+2022,12,Los Mártires,violencia_intrafamiliar,907
+2022,12,Puente Aranda,delitos_sexuales,314
+2022,12,Puente Aranda,extorsion,95
+2022,12,Puente Aranda,homicidio,21
+2022,12,Puente Aranda,hurto_automotores,560
+2022,12,Puente Aranda,hurto_comercio,1480
+2022,12,Puente Aranda,hurto_financieras,0
+2022,12,Puente Aranda,hurto_motos,550
+2022,12,Puente Aranda,hurto_personas,15114
+2022,12,Puente Aranda,hurto_residencias,753
+2022,12,Puente Aranda,lesiones,917
+2022,12,Puente Aranda,secuestro,0
+2022,12,Puente Aranda,violencia_intrafamiliar,1071
+2022,12,Rafael Uribe Uribe,delitos_sexuales,336
+2022,12,Rafael Uribe Uribe,extorsion,101
+2022,12,Rafael Uribe Uribe,homicidio,80
+2022,12,Rafael Uribe Uribe,hurto_automotores,349
+2022,12,Rafael Uribe Uribe,hurto_comercio,670
+2022,12,Rafael Uribe Uribe,hurto_financieras,0
+2022,12,Rafael Uribe Uribe,hurto_motos,578
+2022,12,Rafael Uribe Uribe,hurto_personas,10073
+2022,12,Rafael Uribe Uribe,hurto_residencias,693
+2022,12,Rafael Uribe Uribe,lesiones,1037
+2022,12,Rafael Uribe Uribe,secuestro,0
+2022,12,Rafael Uribe Uribe,violencia_intrafamiliar,1458
+2022,12,San Cristóbal,delitos_sexuales,386
+2022,12,San Cristóbal,extorsion,37
+2022,12,San Cristóbal,homicidio,50
+2022,12,San Cristóbal,hurto_automotores,221
+2022,12,San Cristóbal,hurto_comercio,646
+2022,12,San Cristóbal,hurto_financieras,0
+2022,12,San Cristóbal,hurto_motos,491
+2022,12,San Cristóbal,hurto_personas,8220
+2022,12,San Cristóbal,hurto_residencias,586
+2022,12,San Cristóbal,lesiones,1081
+2022,12,San Cristóbal,secuestro,1
+2022,12,San Cristóbal,violencia_intrafamiliar,1855
+2022,12,Santa Fe,delitos_sexuales,233
+2022,12,Santa Fe,extorsion,90
+2022,12,Santa Fe,homicidio,62
+2022,12,Santa Fe,hurto_automotores,78
+2022,12,Santa Fe,hurto_comercio,1009
+2022,12,Santa Fe,hurto_financieras,8
+2022,12,Santa Fe,hurto_motos,134
+2022,12,Santa Fe,hurto_personas,17254
+2022,12,Santa Fe,hurto_residencias,270
+2022,12,Santa Fe,lesiones,794
+2022,12,Santa Fe,secuestro,0
+2022,12,Santa Fe,violencia_intrafamiliar,1008
+2022,12,Sin localización,delitos_sexuales,0
+2022,12,Sin localización,extorsion,1
+2022,12,Sin localización,homicidio,0
+2022,12,Sin localización,hurto_automotores,0
+2022,12,Sin localización,hurto_comercio,1
+2022,12,Sin localización,hurto_financieras,0
+2022,12,Sin localización,hurto_motos,0
+2022,12,Sin localización,hurto_personas,18
+2022,12,Sin localización,hurto_residencias,1
+2022,12,Sin localización,lesiones,1
+2022,12,Sin localización,secuestro,0
+2022,12,Sin localización,violencia_intrafamiliar,2
+2022,12,Suba,delitos_sexuales,719
+2022,12,Suba,extorsion,147
+2022,12,Suba,homicidio,84
+2022,12,Suba,hurto_automotores,606
+2022,12,Suba,hurto_comercio,2454
+2022,12,Suba,hurto_financieras,2
+2022,12,Suba,hurto_motos,864
+2022,12,Suba,hurto_personas,33669
+2022,12,Suba,hurto_residencias,2394
+2022,12,Suba,lesiones,1909
+2022,12,Suba,secuestro,0
+2022,12,Suba,violencia_intrafamiliar,3749
+2022,12,Sumapaz,delitos_sexuales,0
+2022,12,Sumapaz,extorsion,0
+2022,12,Sumapaz,homicidio,1
+2022,12,Sumapaz,hurto_automotores,0
+2022,12,Sumapaz,hurto_comercio,1
+2022,12,Sumapaz,hurto_financieras,0
+2022,12,Sumapaz,hurto_motos,1
+2022,12,Sumapaz,hurto_personas,0
+2022,12,Sumapaz,hurto_residencias,0
+2022,12,Sumapaz,lesiones,0
+2022,12,Sumapaz,secuestro,0
+2022,12,Sumapaz,violencia_intrafamiliar,2
+2022,12,Teusaquillo,delitos_sexuales,149
+2022,12,Teusaquillo,extorsion,51
+2022,12,Teusaquillo,homicidio,15
+2022,12,Teusaquillo,hurto_automotores,148
+2022,12,Teusaquillo,hurto_comercio,1249
+2022,12,Teusaquillo,hurto_financieras,3
+2022,12,Teusaquillo,hurto_motos,129
+2022,12,Teusaquillo,hurto_personas,18613
+2022,12,Teusaquillo,hurto_residencias,881
+2022,12,Teusaquillo,lesiones,444
+2022,12,Teusaquillo,secuestro,0
+2022,12,Teusaquillo,violencia_intrafamiliar,628
+2022,12,Tunjuelito,delitos_sexuales,173
+2022,12,Tunjuelito,extorsion,23
+2022,12,Tunjuelito,homicidio,20
+2022,12,Tunjuelito,hurto_automotores,159
+2022,12,Tunjuelito,hurto_comercio,345
+2022,12,Tunjuelito,hurto_financieras,0
+2022,12,Tunjuelito,hurto_motos,196
+2022,12,Tunjuelito,hurto_personas,6250
+2022,12,Tunjuelito,hurto_residencias,258
+2022,12,Tunjuelito,lesiones,477
+2022,12,Tunjuelito,secuestro,0
+2022,12,Tunjuelito,violencia_intrafamiliar,876
+2022,12,Usaquén,delitos_sexuales,287
+2022,12,Usaquén,extorsion,80
+2022,12,Usaquén,homicidio,34
+2022,12,Usaquén,hurto_automotores,276
+2022,12,Usaquén,hurto_comercio,1974
+2022,12,Usaquén,hurto_financieras,2
+2022,12,Usaquén,hurto_motos,157
+2022,12,Usaquén,hurto_personas,21762
+2022,12,Usaquén,hurto_residencias,1553
+2022,12,Usaquén,lesiones,800
+2022,12,Usaquén,secuestro,1
+2022,12,Usaquén,violencia_intrafamiliar,1312
+2022,12,Usme,delitos_sexuales,366
+2022,12,Usme,extorsion,47
+2022,12,Usme,homicidio,71
+2022,12,Usme,hurto_automotores,184
+2022,12,Usme,hurto_comercio,495
+2022,12,Usme,hurto_financieras,0
+2022,12,Usme,hurto_motos,423
+2022,12,Usme,hurto_personas,6778
+2022,12,Usme,hurto_residencias,603
+2022,12,Usme,lesiones,1109
+2022,12,Usme,secuestro,1
+2022,12,Usme,violencia_intrafamiliar,1932
+2023,10,Antonio Nariño,delitos_sexuales,67
+2023,10,Antonio Nariño,extorsion,15
+2023,10,Antonio Nariño,homicidio,13
+2023,10,Antonio Nariño,hurto_automotores,110
+2023,10,Antonio Nariño,hurto_comercio,303
+2023,10,Antonio Nariño,hurto_financieras,1
+2023,10,Antonio Nariño,hurto_motos,74
+2023,10,Antonio Nariño,hurto_personas,2797
+2023,10,Antonio Nariño,hurto_residencias,106
+2023,10,Antonio Nariño,lesiones,240
+2023,10,Antonio Nariño,secuestro,0
+2023,10,Antonio Nariño,violencia_intrafamiliar,356
+2023,10,Barrios Unidos,delitos_sexuales,111
+2023,10,Barrios Unidos,extorsion,39
+2023,10,Barrios Unidos,homicidio,16
+2023,10,Barrios Unidos,hurto_automotores,63
+2023,10,Barrios Unidos,hurto_comercio,485
+2023,10,Barrios Unidos,hurto_financieras,2
+2023,10,Barrios Unidos,hurto_motos,78
+2023,10,Barrios Unidos,hurto_personas,5957
+2023,10,Barrios Unidos,hurto_residencias,182
+2023,10,Barrios Unidos,lesiones,509
+2023,10,Barrios Unidos,secuestro,0
+2023,10,Barrios Unidos,violencia_intrafamiliar,455
+2023,10,Bosa,delitos_sexuales,501
+2023,10,Bosa,extorsion,73
+2023,10,Bosa,homicidio,92
+2023,10,Bosa,hurto_automotores,187
+2023,10,Bosa,hurto_comercio,427
+2023,10,Bosa,hurto_financieras,1
+2023,10,Bosa,hurto_motos,374
+2023,10,Bosa,hurto_personas,6264
+2023,10,Bosa,hurto_residencias,330
+2023,10,Bosa,lesiones,1330
+2023,10,Bosa,secuestro,0
+2023,10,Bosa,violencia_intrafamiliar,3041
+2023,10,Candelaria,delitos_sexuales,37
+2023,10,Candelaria,extorsion,12
+2023,10,Candelaria,homicidio,6
+2023,10,Candelaria,hurto_automotores,7
+2023,10,Candelaria,hurto_comercio,139
+2023,10,Candelaria,hurto_financieras,0
+2023,10,Candelaria,hurto_motos,11
+2023,10,Candelaria,hurto_personas,983
+2023,10,Candelaria,hurto_residencias,28
+2023,10,Candelaria,lesiones,160
+2023,10,Candelaria,secuestro,0
+2023,10,Candelaria,violencia_intrafamiliar,118
+2023,10,Chapinero,delitos_sexuales,130
+2023,10,Chapinero,extorsion,43
+2023,10,Chapinero,homicidio,12
+2023,10,Chapinero,hurto_automotores,46
+2023,10,Chapinero,hurto_comercio,860
+2023,10,Chapinero,hurto_financieras,4
+2023,10,Chapinero,hurto_motos,75
+2023,10,Chapinero,hurto_personas,12806
+2023,10,Chapinero,hurto_residencias,283
+2023,10,Chapinero,lesiones,452
+2023,10,Chapinero,secuestro,0
+2023,10,Chapinero,violencia_intrafamiliar,542
+2023,10,Ciudad Bolívar,delitos_sexuales,837
+2023,10,Ciudad Bolívar,extorsion,49
+2023,10,Ciudad Bolívar,homicidio,163
+2023,10,Ciudad Bolívar,hurto_automotores,294
+2023,10,Ciudad Bolívar,hurto_comercio,395
+2023,10,Ciudad Bolívar,hurto_financieras,0
+2023,10,Ciudad Bolívar,hurto_motos,638
+2023,10,Ciudad Bolívar,hurto_personas,5794
+2023,10,Ciudad Bolívar,hurto_residencias,393
+2023,10,Ciudad Bolívar,lesiones,1741
+2023,10,Ciudad Bolívar,secuestro,0
+2023,10,Ciudad Bolívar,violencia_intrafamiliar,4782
+2023,10,Engativá,delitos_sexuales,354
+2023,10,Engativá,extorsion,84
+2023,10,Engativá,homicidio,50
+2023,10,Engativá,hurto_automotores,386
+2023,10,Engativá,hurto_comercio,985
+2023,10,Engativá,hurto_financieras,1
+2023,10,Engativá,hurto_motos,547
+2023,10,Engativá,hurto_personas,13356
+2023,10,Engativá,hurto_residencias,1073
+2023,10,Engativá,lesiones,1333
+2023,10,Engativá,secuestro,2
+2023,10,Engativá,violencia_intrafamiliar,2127
+2023,10,Fontibón,delitos_sexuales,146
+2023,10,Fontibón,extorsion,37
+2023,10,Fontibón,homicidio,25
+2023,10,Fontibón,hurto_automotores,125
+2023,10,Fontibón,hurto_comercio,786
+2023,10,Fontibón,hurto_financieras,0
+2023,10,Fontibón,hurto_motos,155
+2023,10,Fontibón,hurto_personas,7602
+2023,10,Fontibón,hurto_residencias,316
+2023,10,Fontibón,lesiones,634
+2023,10,Fontibón,secuestro,0
+2023,10,Fontibón,violencia_intrafamiliar,1083
+2023,10,Kennedy,delitos_sexuales,533
+2023,10,Kennedy,extorsion,151
+2023,10,Kennedy,homicidio,139
+2023,10,Kennedy,hurto_automotores,826
+2023,10,Kennedy,hurto_comercio,837
+2023,10,Kennedy,hurto_financieras,0
+2023,10,Kennedy,hurto_motos,890
+2023,10,Kennedy,hurto_personas,14037
+2023,10,Kennedy,hurto_residencias,748
+2023,10,Kennedy,lesiones,1902
+2023,10,Kennedy,secuestro,2
+2023,10,Kennedy,violencia_intrafamiliar,2964
+2023,10,Los Mártires,delitos_sexuales,394
+2023,10,Los Mártires,extorsion,133
+2023,10,Los Mártires,homicidio,40
+2023,10,Los Mártires,hurto_automotores,50
+2023,10,Los Mártires,hurto_comercio,620
+2023,10,Los Mártires,hurto_financieras,1
+2023,10,Los Mártires,hurto_motos,141
+2023,10,Los Mártires,hurto_personas,6222
+2023,10,Los Mártires,hurto_residencias,171
+2023,10,Los Mártires,lesiones,848
+2023,10,Los Mártires,secuestro,1
+2023,10,Los Mártires,violencia_intrafamiliar,1019
+2023,10,Puente Aranda,delitos_sexuales,251
+2023,10,Puente Aranda,extorsion,54
+2023,10,Puente Aranda,homicidio,10
+2023,10,Puente Aranda,hurto_automotores,286
+2023,10,Puente Aranda,hurto_comercio,556
+2023,10,Puente Aranda,hurto_financieras,0
+2023,10,Puente Aranda,hurto_motos,215
+2023,10,Puente Aranda,hurto_personas,5916
+2023,10,Puente Aranda,hurto_residencias,269
+2023,10,Puente Aranda,lesiones,722
+2023,10,Puente Aranda,secuestro,1
+2023,10,Puente Aranda,violencia_intrafamiliar,877
+2023,10,Rafael Uribe Uribe,delitos_sexuales,233
+2023,10,Rafael Uribe Uribe,extorsion,63
+2023,10,Rafael Uribe Uribe,homicidio,65
+2023,10,Rafael Uribe Uribe,hurto_automotores,266
+2023,10,Rafael Uribe Uribe,hurto_comercio,365
+2023,10,Rafael Uribe Uribe,hurto_financieras,1
+2023,10,Rafael Uribe Uribe,hurto_motos,256
+2023,10,Rafael Uribe Uribe,hurto_personas,4777
+2023,10,Rafael Uribe Uribe,hurto_residencias,340
+2023,10,Rafael Uribe Uribe,lesiones,873
+2023,10,Rafael Uribe Uribe,secuestro,0
+2023,10,Rafael Uribe Uribe,violencia_intrafamiliar,1235
+2023,10,San Cristóbal,delitos_sexuales,343
+2023,10,San Cristóbal,extorsion,33
+2023,10,San Cristóbal,homicidio,43
+2023,10,San Cristóbal,hurto_automotores,121
+2023,10,San Cristóbal,hurto_comercio,412
+2023,10,San Cristóbal,hurto_financieras,0
+2023,10,San Cristóbal,hurto_motos,270
+2023,10,San Cristóbal,hurto_personas,3375
+2023,10,San Cristóbal,hurto_residencias,281
+2023,10,San Cristóbal,lesiones,983
+2023,10,San Cristóbal,secuestro,0
+2023,10,San Cristóbal,violencia_intrafamiliar,1910
+2023,10,Santa Fe,delitos_sexuales,211
+2023,10,Santa Fe,extorsion,86
+2023,10,Santa Fe,homicidio,42
+2023,10,Santa Fe,hurto_automotores,36
+2023,10,Santa Fe,hurto_comercio,561
+2023,10,Santa Fe,hurto_financieras,0
+2023,10,Santa Fe,hurto_motos,56
+2023,10,Santa Fe,hurto_personas,7258
+2023,10,Santa Fe,hurto_residencias,138
+2023,10,Santa Fe,lesiones,639
+2023,10,Santa Fe,secuestro,0
+2023,10,Santa Fe,violencia_intrafamiliar,831
+2023,10,Sin localización,delitos_sexuales,40
+2023,10,Sin localización,extorsion,0
+2023,10,Sin localización,homicidio,0
+2023,10,Sin localización,hurto_automotores,0
+2023,10,Sin localización,hurto_comercio,10
+2023,10,Sin localización,hurto_financieras,0
+2023,10,Sin localización,hurto_motos,1
+2023,10,Sin localización,hurto_personas,602
+2023,10,Sin localización,hurto_residencias,5
+2023,10,Sin localización,lesiones,68
+2023,10,Sin localización,secuestro,0
+2023,10,Sin localización,violencia_intrafamiliar,175
+2023,10,Suba,delitos_sexuales,500
+2023,10,Suba,extorsion,116
+2023,10,Suba,homicidio,61
+2023,10,Suba,hurto_automotores,289
+2023,10,Suba,hurto_comercio,1117
+2023,10,Suba,hurto_financieras,0
+2023,10,Suba,hurto_motos,421
+2023,10,Suba,hurto_personas,15174
+2023,10,Suba,hurto_residencias,878
+2023,10,Suba,lesiones,1635
+2023,10,Suba,secuestro,0
+2023,10,Suba,violencia_intrafamiliar,3435
+2023,10,Sumapaz,delitos_sexuales,0
+2023,10,Sumapaz,extorsion,0
+2023,10,Sumapaz,homicidio,3
+2023,10,Sumapaz,hurto_automotores,0
+2023,10,Sumapaz,hurto_comercio,0
+2023,10,Sumapaz,hurto_financieras,0
+2023,10,Sumapaz,hurto_motos,0
+2023,10,Sumapaz,hurto_personas,0
+2023,10,Sumapaz,hurto_residencias,0
+2023,10,Sumapaz,lesiones,0
+2023,10,Sumapaz,secuestro,0
+2023,10,Sumapaz,violencia_intrafamiliar,0
+2023,10,Teusaquillo,delitos_sexuales,123
+2023,10,Teusaquillo,extorsion,33
+2023,10,Teusaquillo,homicidio,12
+2023,10,Teusaquillo,hurto_automotores,151
+2023,10,Teusaquillo,hurto_comercio,467
+2023,10,Teusaquillo,hurto_financieras,2
+2023,10,Teusaquillo,hurto_motos,100
+2023,10,Teusaquillo,hurto_personas,8935
+2023,10,Teusaquillo,hurto_residencias,397
+2023,10,Teusaquillo,lesiones,335
+2023,10,Teusaquillo,secuestro,3
+2023,10,Teusaquillo,violencia_intrafamiliar,297
+2023,10,Tunjuelito,delitos_sexuales,130
+2023,10,Tunjuelito,extorsion,21
+2023,10,Tunjuelito,homicidio,15
+2023,10,Tunjuelito,hurto_automotores,62
+2023,10,Tunjuelito,hurto_comercio,134
+2023,10,Tunjuelito,hurto_financieras,0
+2023,10,Tunjuelito,hurto_motos,70
+2023,10,Tunjuelito,hurto_personas,2295
+2023,10,Tunjuelito,hurto_residencias,80
+2023,10,Tunjuelito,lesiones,395
+2023,10,Tunjuelito,secuestro,0
+2023,10,Tunjuelito,violencia_intrafamiliar,636
+2023,10,Usaquén,delitos_sexuales,211
+2023,10,Usaquén,extorsion,60
+2023,10,Usaquén,homicidio,28
+2023,10,Usaquén,hurto_automotores,82
+2023,10,Usaquén,hurto_comercio,776
+2023,10,Usaquén,hurto_financieras,0
+2023,10,Usaquén,hurto_motos,77
+2023,10,Usaquén,hurto_personas,7115
+2023,10,Usaquén,hurto_residencias,547
+2023,10,Usaquén,lesiones,626
+2023,10,Usaquén,secuestro,2
+2023,10,Usaquén,violencia_intrafamiliar,1080
+2023,10,Usme,delitos_sexuales,375
+2023,10,Usme,extorsion,39
+2023,10,Usme,homicidio,50
+2023,10,Usme,hurto_automotores,131
+2023,10,Usme,hurto_comercio,260
+2023,10,Usme,hurto_financieras,0
+2023,10,Usme,hurto_motos,206
+2023,10,Usme,hurto_personas,2701
+2023,10,Usme,hurto_residencias,318
+2023,10,Usme,lesiones,836
+2023,10,Usme,secuestro,2
+2023,10,Usme,violencia_intrafamiliar,1535
+2023,12,Antonio Nariño,delitos_sexuales,79
+2023,12,Antonio Nariño,extorsion,19
+2023,12,Antonio Nariño,homicidio,13
+2023,12,Antonio Nariño,hurto_automotores,143
+2023,12,Antonio Nariño,hurto_comercio,357
+2023,12,Antonio Nariño,hurto_financieras,1
+2023,12,Antonio Nariño,hurto_motos,87
+2023,12,Antonio Nariño,hurto_personas,3228
+2023,12,Antonio Nariño,hurto_residencias,120
+2023,12,Antonio Nariño,lesiones,313
+2023,12,Antonio Nariño,secuestro,0
+2023,12,Antonio Nariño,violencia_intrafamiliar,434
+2023,12,Barrios Unidos,delitos_sexuales,142
+2023,12,Barrios Unidos,extorsion,55
+2023,12,Barrios Unidos,homicidio,17
+2023,12,Barrios Unidos,hurto_automotores,78
+2023,12,Barrios Unidos,hurto_comercio,530
+2023,12,Barrios Unidos,hurto_financieras,2
+2023,12,Barrios Unidos,hurto_motos,94
+2023,12,Barrios Unidos,hurto_personas,6931
+2023,12,Barrios Unidos,hurto_residencias,230
+2023,12,Barrios Unidos,lesiones,608
+2023,12,Barrios Unidos,secuestro,0
+2023,12,Barrios Unidos,violencia_intrafamiliar,590
+2023,12,Bosa,delitos_sexuales,594
+2023,12,Bosa,extorsion,102
+2023,12,Bosa,homicidio,112
+2023,12,Bosa,hurto_automotores,228
+2023,12,Bosa,hurto_comercio,483
+2023,12,Bosa,hurto_financieras,1
+2023,12,Bosa,hurto_motos,470
+2023,12,Bosa,hurto_personas,7284
+2023,12,Bosa,hurto_residencias,409
+2023,12,Bosa,lesiones,1615
+2023,12,Bosa,secuestro,0
+2023,12,Bosa,violencia_intrafamiliar,3829
+2023,12,Candelaria,delitos_sexuales,44
+2023,12,Candelaria,extorsion,16
+2023,12,Candelaria,homicidio,8
+2023,12,Candelaria,hurto_automotores,7
+2023,12,Candelaria,hurto_comercio,149
+2023,12,Candelaria,hurto_financieras,0
+2023,12,Candelaria,hurto_motos,15
+2023,12,Candelaria,hurto_personas,1309
+2023,12,Candelaria,hurto_residencias,33
+2023,12,Candelaria,lesiones,190
+2023,12,Candelaria,secuestro,0
+2023,12,Candelaria,violencia_intrafamiliar,136
+2023,12,Chapinero,delitos_sexuales,153
+2023,12,Chapinero,extorsion,59
+2023,12,Chapinero,homicidio,16
+2023,12,Chapinero,hurto_automotores,57
+2023,12,Chapinero,hurto_comercio,933
+2023,12,Chapinero,hurto_financieras,4
+2023,12,Chapinero,hurto_motos,90
+2023,12,Chapinero,hurto_personas,14976
+2023,12,Chapinero,hurto_residencias,376
+2023,12,Chapinero,lesiones,567
+2023,12,Chapinero,secuestro,0
+2023,12,Chapinero,violencia_intrafamiliar,723
+2023,12,Ciudad Bolívar,delitos_sexuales,990
+2023,12,Ciudad Bolívar,extorsion,69
+2023,12,Ciudad Bolívar,homicidio,188
+2023,12,Ciudad Bolívar,hurto_automotores,353
+2023,12,Ciudad Bolívar,hurto_comercio,432
+2023,12,Ciudad Bolívar,hurto_financieras,0
+2023,12,Ciudad Bolívar,hurto_motos,757
+2023,12,Ciudad Bolívar,hurto_personas,6596
+2023,12,Ciudad Bolívar,hurto_residencias,468
+2023,12,Ciudad Bolívar,lesiones,2068
+2023,12,Ciudad Bolívar,secuestro,0
+2023,12,Ciudad Bolívar,violencia_intrafamiliar,5856
+2023,12,Engativá,delitos_sexuales,416
+2023,12,Engativá,extorsion,108
+2023,12,Engativá,homicidio,60
+2023,12,Engativá,hurto_automotores,461
+2023,12,Engativá,hurto_comercio,1080
+2023,12,Engativá,hurto_financieras,2
+2023,12,Engativá,hurto_motos,635
+2023,12,Engativá,hurto_personas,15458
+2023,12,Engativá,hurto_residencias,1229
+2023,12,Engativá,lesiones,1595
+2023,12,Engativá,secuestro,2
+2023,12,Engativá,violencia_intrafamiliar,2781
+2023,12,Fontibón,delitos_sexuales,175
+2023,12,Fontibón,extorsion,56
+2023,12,Fontibón,homicidio,32
+2023,12,Fontibón,hurto_automotores,156
+2023,12,Fontibón,hurto_comercio,856
+2023,12,Fontibón,hurto_financieras,0
+2023,12,Fontibón,hurto_motos,184
+2023,12,Fontibón,hurto_personas,8938
+2023,12,Fontibón,hurto_residencias,386
+2023,12,Fontibón,lesiones,791
+2023,12,Fontibón,secuestro,0
+2023,12,Fontibón,violencia_intrafamiliar,1386
+2023,12,Kennedy,delitos_sexuales,654
+2023,12,Kennedy,extorsion,208
+2023,12,Kennedy,homicidio,171
+2023,12,Kennedy,hurto_automotores,969
+2023,12,Kennedy,hurto_comercio,936
+2023,12,Kennedy,hurto_financieras,1
+2023,12,Kennedy,hurto_motos,1058
+2023,12,Kennedy,hurto_personas,16152
+2023,12,Kennedy,hurto_residencias,872
+2023,12,Kennedy,lesiones,2306
+2023,12,Kennedy,secuestro,2
+2023,12,Kennedy,violencia_intrafamiliar,3914
+2023,12,Los Mártires,delitos_sexuales,556
+2023,12,Los Mártires,extorsion,190
+2023,12,Los Mártires,homicidio,48
+2023,12,Los Mártires,hurto_automotores,70
+2023,12,Los Mártires,hurto_comercio,713
+2023,12,Los Mártires,hurto_financieras,1
+2023,12,Los Mártires,hurto_motos,166
+2023,12,Los Mártires,hurto_personas,9097
+2023,12,Los Mártires,hurto_residencias,254
+2023,12,Los Mártires,lesiones,1179
+2023,12,Los Mártires,secuestro,1
+2023,12,Los Mártires,violencia_intrafamiliar,1432
+2023,12,Puente Aranda,delitos_sexuales,307
+2023,12,Puente Aranda,extorsion,80
+2023,12,Puente Aranda,homicidio,16
+2023,12,Puente Aranda,hurto_automotores,345
+2023,12,Puente Aranda,hurto_comercio,635
+2023,12,Puente Aranda,hurto_financieras,0
+2023,12,Puente Aranda,hurto_motos,254
+2023,12,Puente Aranda,hurto_personas,6964
+2023,12,Puente Aranda,hurto_residencias,328
+2023,12,Puente Aranda,lesiones,845
+2023,12,Puente Aranda,secuestro,1
+2023,12,Puente Aranda,violencia_intrafamiliar,1134
+2023,12,Rafael Uribe Uribe,delitos_sexuales,290
+2023,12,Rafael Uribe Uribe,extorsion,72
+2023,12,Rafael Uribe Uribe,homicidio,78
+2023,12,Rafael Uribe Uribe,hurto_automotores,328
+2023,12,Rafael Uribe Uribe,hurto_comercio,389
+2023,12,Rafael Uribe Uribe,hurto_financieras,1
+2023,12,Rafael Uribe Uribe,hurto_motos,309
+2023,12,Rafael Uribe Uribe,hurto_personas,5461
+2023,12,Rafael Uribe Uribe,hurto_residencias,380
+2023,12,Rafael Uribe Uribe,lesiones,1067
+2023,12,Rafael Uribe Uribe,secuestro,0
+2023,12,Rafael Uribe Uribe,violencia_intrafamiliar,1614
+2023,12,San Cristóbal,delitos_sexuales,415
+2023,12,San Cristóbal,extorsion,50
+2023,12,San Cristóbal,homicidio,56
+2023,12,San Cristóbal,hurto_automotores,152
+2023,12,San Cristóbal,hurto_comercio,458
+2023,12,San Cristóbal,hurto_financieras,0
+2023,12,San Cristóbal,hurto_motos,306
+2023,12,San Cristóbal,hurto_personas,3917
+2023,12,San Cristóbal,hurto_residencias,322
+2023,12,San Cristóbal,lesiones,1210
+2023,12,San Cristóbal,secuestro,0
+2023,12,San Cristóbal,violencia_intrafamiliar,2407
+2023,12,Santa Fe,delitos_sexuales,293
+2023,12,Santa Fe,extorsion,109
+2023,12,Santa Fe,homicidio,50
+2023,12,Santa Fe,hurto_automotores,41
+2023,12,Santa Fe,hurto_comercio,597
+2023,12,Santa Fe,hurto_financieras,0
+2023,12,Santa Fe,hurto_motos,65
+2023,12,Santa Fe,hurto_personas,8792
+2023,12,Santa Fe,hurto_residencias,170
+2023,12,Santa Fe,lesiones,827
+2023,12,Santa Fe,secuestro,0
+2023,12,Santa Fe,violencia_intrafamiliar,1104
+2023,12,Sin localización,delitos_sexuales,64
+2023,12,Sin localización,extorsion,0
+2023,12,Sin localización,homicidio,0
+2023,12,Sin localización,hurto_automotores,0
+2023,12,Sin localización,hurto_comercio,13
+2023,12,Sin localización,hurto_financieras,0
+2023,12,Sin localización,hurto_motos,2
+2023,12,Sin localización,hurto_personas,1143
+2023,12,Sin localización,hurto_residencias,24
+2023,12,Sin localización,lesiones,130
+2023,12,Sin localización,secuestro,0
+2023,12,Sin localización,violencia_intrafamiliar,246
+2023,12,Suba,delitos_sexuales,610
+2023,12,Suba,extorsion,148
+2023,12,Suba,homicidio,77
+2023,12,Suba,hurto_automotores,337
+2023,12,Suba,hurto_comercio,1242
+2023,12,Suba,hurto_financieras,0
+2023,12,Suba,hurto_motos,528
+2023,12,Suba,hurto_personas,17656
+2023,12,Suba,hurto_residencias,1042
+2023,12,Suba,lesiones,2008
+2023,12,Suba,secuestro,0
+2023,12,Suba,violencia_intrafamiliar,4308
+2023,12,Sumapaz,delitos_sexuales,0
+2023,12,Sumapaz,extorsion,0
+2023,12,Sumapaz,homicidio,3
+2023,12,Sumapaz,hurto_automotores,0
+2023,12,Sumapaz,hurto_comercio,0
+2023,12,Sumapaz,hurto_financieras,0
+2023,12,Sumapaz,hurto_motos,0
+2023,12,Sumapaz,hurto_personas,0
+2023,12,Sumapaz,hurto_residencias,0
+2023,12,Sumapaz,lesiones,0
+2023,12,Sumapaz,secuestro,0
+2023,12,Sumapaz,violencia_intrafamiliar,0
+2023,12,Teusaquillo,delitos_sexuales,143
+2023,12,Teusaquillo,extorsion,50
+2023,12,Teusaquillo,homicidio,13
+2023,12,Teusaquillo,hurto_automotores,179
+2023,12,Teusaquillo,hurto_comercio,516
+2023,12,Teusaquillo,hurto_financieras,3
+2023,12,Teusaquillo,hurto_motos,115
+2023,12,Teusaquillo,hurto_personas,10228
+2023,12,Teusaquillo,hurto_residencias,446
+2023,12,Teusaquillo,lesiones,403
+2023,12,Teusaquillo,secuestro,3
+2023,12,Teusaquillo,violencia_intrafamiliar,363
+2023,12,Tunjuelito,delitos_sexuales,154
+2023,12,Tunjuelito,extorsion,21
+2023,12,Tunjuelito,homicidio,21
+2023,12,Tunjuelito,hurto_automotores,70
+2023,12,Tunjuelito,hurto_comercio,152
+2023,12,Tunjuelito,hurto_financieras,0
+2023,12,Tunjuelito,hurto_motos,89
+2023,12,Tunjuelito,hurto_personas,2787
+2023,12,Tunjuelito,hurto_residencias,92
+2023,12,Tunjuelito,lesiones,485
+2023,12,Tunjuelito,secuestro,0
+2023,12,Tunjuelito,violencia_intrafamiliar,825
+2023,12,Usaquén,delitos_sexuales,268
+2023,12,Usaquén,extorsion,70
+2023,12,Usaquén,homicidio,35
+2023,12,Usaquén,hurto_automotores,102
+2023,12,Usaquén,hurto_comercio,902
+2023,12,Usaquén,hurto_financieras,1
+2023,12,Usaquén,hurto_motos,103
+2023,12,Usaquén,hurto_personas,8643
+2023,12,Usaquén,hurto_residencias,666
+2023,12,Usaquén,lesiones,786
+2023,12,Usaquén,secuestro,2
+2023,12,Usaquén,violencia_intrafamiliar,1477
+2023,12,Usme,delitos_sexuales,435
+2023,12,Usme,extorsion,45
+2023,12,Usme,homicidio,70
+2023,12,Usme,hurto_automotores,158
+2023,12,Usme,hurto_comercio,291
+2023,12,Usme,hurto_financieras,0
+2023,12,Usme,hurto_motos,240
+2023,12,Usme,hurto_personas,3187
+2023,12,Usme,hurto_residencias,377
+2023,12,Usme,lesiones,1067
+2023,12,Usme,secuestro,2
+2023,12,Usme,violencia_intrafamiliar,1990
+2024,10,Antonio Nariño,delitos_sexuales,128
+2024,10,Antonio Nariño,extorsion,26
+2024,10,Antonio Nariño,homicidio,10
+2024,10,Antonio Nariño,hurto_automotores,105
+2024,10,Antonio Nariño,hurto_comercio,312
+2024,10,Antonio Nariño,hurto_financieras,1
+2024,10,Antonio Nariño,hurto_motos,127
+2024,10,Antonio Nariño,hurto_personas,1886
+2024,10,Antonio Nariño,hurto_residencias,66
+2024,10,Antonio Nariño,lesiones,283
+2024,10,Antonio Nariño,secuestro,0
+2024,10,Antonio Nariño,violencia_intrafamiliar,307
+2024,10,Barrios Unidos,delitos_sexuales,169
+2024,10,Barrios Unidos,extorsion,68
+2024,10,Barrios Unidos,homicidio,17
+2024,10,Barrios Unidos,hurto_automotores,119
+2024,10,Barrios Unidos,hurto_comercio,447
+2024,10,Barrios Unidos,hurto_financieras,0
+2024,10,Barrios Unidos,hurto_motos,112
+2024,10,Barrios Unidos,hurto_personas,4375
+2024,10,Barrios Unidos,hurto_residencias,186
+2024,10,Barrios Unidos,lesiones,403
+2024,10,Barrios Unidos,secuestro,0
+2024,10,Barrios Unidos,violencia_intrafamiliar,755
+2024,10,Bosa,delitos_sexuales,541
+2024,10,Bosa,extorsion,95
+2024,10,Bosa,homicidio,100
+2024,10,Bosa,hurto_automotores,170
+2024,10,Bosa,hurto_comercio,310
+2024,10,Bosa,hurto_financieras,0
+2024,10,Bosa,hurto_motos,415
+2024,10,Bosa,hurto_personas,4455
+2024,10,Bosa,hurto_residencias,279
+2024,10,Bosa,lesiones,1137
+2024,10,Bosa,secuestro,2
+2024,10,Bosa,violencia_intrafamiliar,2995
+2024,10,Candelaria,delitos_sexuales,111
+2024,10,Candelaria,extorsion,26
+2024,10,Candelaria,homicidio,4
+2024,10,Candelaria,hurto_automotores,14
+2024,10,Candelaria,hurto_comercio,170
+2024,10,Candelaria,hurto_financieras,0
+2024,10,Candelaria,hurto_motos,7
+2024,10,Candelaria,hurto_personas,1325
+2024,10,Candelaria,hurto_residencias,31
+2024,10,Candelaria,lesiones,151
+2024,10,Candelaria,secuestro,0
+2024,10,Candelaria,violencia_intrafamiliar,220
+2024,10,Chapinero,delitos_sexuales,317
+2024,10,Chapinero,extorsion,81
+2024,10,Chapinero,homicidio,18
+2024,10,Chapinero,hurto_automotores,57
+2024,10,Chapinero,hurto_comercio,816
+2024,10,Chapinero,hurto_financieras,3
+2024,10,Chapinero,hurto_motos,58
+2024,10,Chapinero,hurto_personas,9215
+2024,10,Chapinero,hurto_residencias,246
+2024,10,Chapinero,lesiones,470
+2024,10,Chapinero,secuestro,3
+2024,10,Chapinero,violencia_intrafamiliar,868
+2024,10,Ciudad Bolívar,delitos_sexuales,871
+2024,10,Ciudad Bolívar,extorsion,106
+2024,10,Ciudad Bolívar,homicidio,176
+2024,10,Ciudad Bolívar,hurto_automotores,307
+2024,10,Ciudad Bolívar,hurto_comercio,337
+2024,10,Ciudad Bolívar,hurto_financieras,0
+2024,10,Ciudad Bolívar,hurto_motos,568
+2024,10,Ciudad Bolívar,hurto_personas,4081
+2024,10,Ciudad Bolívar,hurto_residencias,294
+2024,10,Ciudad Bolívar,lesiones,1944
+2024,10,Ciudad Bolívar,secuestro,4
+2024,10,Ciudad Bolívar,violencia_intrafamiliar,3762
+2024,10,Engativá,delitos_sexuales,589
+2024,10,Engativá,extorsion,179
+2024,10,Engativá,homicidio,51
+2024,10,Engativá,hurto_automotores,346
+2024,10,Engativá,hurto_comercio,760
+2024,10,Engativá,hurto_financieras,1
+2024,10,Engativá,hurto_motos,539
+2024,10,Engativá,hurto_personas,10265
+2024,10,Engativá,hurto_residencias,550
+2024,10,Engativá,lesiones,1088
+2024,10,Engativá,secuestro,0
+2024,10,Engativá,violencia_intrafamiliar,3242
+2024,10,Fontibón,delitos_sexuales,284
+2024,10,Fontibón,extorsion,120
+2024,10,Fontibón,homicidio,31
+2024,10,Fontibón,hurto_automotores,109
+2024,10,Fontibón,hurto_comercio,594
+2024,10,Fontibón,hurto_financieras,0
+2024,10,Fontibón,hurto_motos,133
+2024,10,Fontibón,hurto_personas,6922
+2024,10,Fontibón,hurto_residencias,261
+2024,10,Fontibón,lesiones,538
+2024,10,Fontibón,secuestro,0
+2024,10,Fontibón,violencia_intrafamiliar,2030
+2024,10,Kennedy,delitos_sexuales,722
+2024,10,Kennedy,extorsion,242
+2024,10,Kennedy,homicidio,148
+2024,10,Kennedy,hurto_automotores,885
+2024,10,Kennedy,hurto_comercio,742
+2024,10,Kennedy,hurto_financieras,1
+2024,10,Kennedy,hurto_motos,915
+2024,10,Kennedy,hurto_personas,9955
+2024,10,Kennedy,hurto_residencias,562
+2024,10,Kennedy,lesiones,2087
+2024,10,Kennedy,secuestro,0
+2024,10,Kennedy,violencia_intrafamiliar,3876
+2024,10,Los Mártires,delitos_sexuales,912
+2024,10,Los Mártires,extorsion,322
+2024,10,Los Mártires,homicidio,36
+2024,10,Los Mártires,hurto_automotores,117
+2024,10,Los Mártires,hurto_comercio,759
+2024,10,Los Mártires,hurto_financieras,2
+2024,10,Los Mártires,hurto_motos,157
+2024,10,Los Mártires,hurto_personas,10532
+2024,10,Los Mártires,hurto_residencias,155
+2024,10,Los Mártires,lesiones,929
+2024,10,Los Mártires,secuestro,0
+2024,10,Los Mártires,violencia_intrafamiliar,3494
+2024,10,Puente Aranda,delitos_sexuales,259
+2024,10,Puente Aranda,extorsion,99
+2024,10,Puente Aranda,homicidio,20
+2024,10,Puente Aranda,hurto_automotores,346
+2024,10,Puente Aranda,hurto_comercio,577
+2024,10,Puente Aranda,hurto_financieras,0
+2024,10,Puente Aranda,hurto_motos,219
+2024,10,Puente Aranda,hurto_personas,4549
+2024,10,Puente Aranda,hurto_residencias,216
+2024,10,Puente Aranda,lesiones,610
+2024,10,Puente Aranda,secuestro,0
+2024,10,Puente Aranda,violencia_intrafamiliar,764
+2024,10,Rafael Uribe Uribe,delitos_sexuales,471
+2024,10,Rafael Uribe Uribe,extorsion,59
+2024,10,Rafael Uribe Uribe,homicidio,44
+2024,10,Rafael Uribe Uribe,hurto_automotores,219
+2024,10,Rafael Uribe Uribe,hurto_comercio,285
+2024,10,Rafael Uribe Uribe,hurto_financieras,1
+2024,10,Rafael Uribe Uribe,hurto_motos,280
+2024,10,Rafael Uribe Uribe,hurto_personas,2804
+2024,10,Rafael Uribe Uribe,hurto_residencias,241
+2024,10,Rafael Uribe Uribe,lesiones,918
+2024,10,Rafael Uribe Uribe,secuestro,0
+2024,10,Rafael Uribe Uribe,violencia_intrafamiliar,1459
+2024,10,San Cristóbal,delitos_sexuales,382
+2024,10,San Cristóbal,extorsion,48
+2024,10,San Cristóbal,homicidio,48
+2024,10,San Cristóbal,hurto_automotores,112
+2024,10,San Cristóbal,hurto_comercio,335
+2024,10,San Cristóbal,hurto_financieras,0
+2024,10,San Cristóbal,hurto_motos,227
+2024,10,San Cristóbal,hurto_personas,2701
+2024,10,San Cristóbal,hurto_residencias,199
+2024,10,San Cristóbal,lesiones,922
+2024,10,San Cristóbal,secuestro,0
+2024,10,San Cristóbal,violencia_intrafamiliar,1648
+2024,10,Santa Fe,delitos_sexuales,404
+2024,10,Santa Fe,extorsion,177
+2024,10,Santa Fe,homicidio,73
+2024,10,Santa Fe,hurto_automotores,48
+2024,10,Santa Fe,hurto_comercio,476
+2024,10,Santa Fe,hurto_financieras,0
+2024,10,Santa Fe,hurto_motos,61
+2024,10,Santa Fe,hurto_personas,7219
+2024,10,Santa Fe,hurto_residencias,117
+2024,10,Santa Fe,lesiones,569
+2024,10,Santa Fe,secuestro,0
+2024,10,Santa Fe,violencia_intrafamiliar,1312
+2024,10,Sin localización,delitos_sexuales,207
+2024,10,Sin localización,extorsion,0
+2024,10,Sin localización,homicidio,0
+2024,10,Sin localización,hurto_automotores,0
+2024,10,Sin localización,hurto_comercio,29
+2024,10,Sin localización,hurto_financieras,0
+2024,10,Sin localización,hurto_motos,6
+2024,10,Sin localización,hurto_personas,458
+2024,10,Sin localización,hurto_residencias,16
+2024,10,Sin localización,lesiones,94
+2024,10,Sin localización,secuestro,0
+2024,10,Sin localización,violencia_intrafamiliar,477
+2024,10,Suba,delitos_sexuales,772
+2024,10,Suba,extorsion,224
+2024,10,Suba,homicidio,61
+2024,10,Suba,hurto_automotores,208
+2024,10,Suba,hurto_comercio,961
+2024,10,Suba,hurto_financieras,1
+2024,10,Suba,hurto_motos,433
+2024,10,Suba,hurto_personas,10875
+2024,10,Suba,hurto_residencias,678
+2024,10,Suba,lesiones,1354
+2024,10,Suba,secuestro,0
+2024,10,Suba,violencia_intrafamiliar,4516
+2024,10,Sumapaz,delitos_sexuales,0
+2024,10,Sumapaz,extorsion,0
+2024,10,Sumapaz,homicidio,1
+2024,10,Sumapaz,hurto_automotores,0
+2024,10,Sumapaz,hurto_comercio,0
+2024,10,Sumapaz,hurto_financieras,0
+2024,10,Sumapaz,hurto_motos,0
+2024,10,Sumapaz,hurto_personas,0
+2024,10,Sumapaz,hurto_residencias,0
+2024,10,Sumapaz,lesiones,0
+2024,10,Sumapaz,secuestro,0
+2024,10,Sumapaz,violencia_intrafamiliar,1
+2024,10,Teusaquillo,delitos_sexuales,346
+2024,10,Teusaquillo,extorsion,79
+2024,10,Teusaquillo,homicidio,8
+2024,10,Teusaquillo,hurto_automotores,119
+2024,10,Teusaquillo,hurto_comercio,456
+2024,10,Teusaquillo,hurto_financieras,1
+2024,10,Teusaquillo,hurto_motos,122
+2024,10,Teusaquillo,hurto_personas,6226
+2024,10,Teusaquillo,hurto_residencias,260
+2024,10,Teusaquillo,lesiones,427
+2024,10,Teusaquillo,secuestro,1
+2024,10,Teusaquillo,violencia_intrafamiliar,706
+2024,10,Tunjuelito,delitos_sexuales,185
+2024,10,Tunjuelito,extorsion,16
+2024,10,Tunjuelito,homicidio,22
+2024,10,Tunjuelito,hurto_automotores,68
+2024,10,Tunjuelito,hurto_comercio,137
+2024,10,Tunjuelito,hurto_financieras,0
+2024,10,Tunjuelito,hurto_motos,72
+2024,10,Tunjuelito,hurto_personas,1945
+2024,10,Tunjuelito,hurto_residencias,87
+2024,10,Tunjuelito,lesiones,445
+2024,10,Tunjuelito,secuestro,1
+2024,10,Tunjuelito,violencia_intrafamiliar,646
+2024,10,Usaquén,delitos_sexuales,386
+2024,10,Usaquén,extorsion,92
+2024,10,Usaquén,homicidio,34
+2024,10,Usaquén,hurto_automotores,106
+2024,10,Usaquén,hurto_comercio,790
+2024,10,Usaquén,hurto_financieras,0
+2024,10,Usaquén,hurto_motos,120
+2024,10,Usaquén,hurto_personas,7185
+2024,10,Usaquén,hurto_residencias,513
+2024,10,Usaquén,lesiones,676
+2024,10,Usaquén,secuestro,0
+2024,10,Usaquén,violencia_intrafamiliar,1892
+2024,10,Usme,delitos_sexuales,579
+2024,10,Usme,extorsion,47
+2024,10,Usme,homicidio,77
+2024,10,Usme,hurto_automotores,117
+2024,10,Usme,hurto_comercio,225
+2024,10,Usme,hurto_financieras,1
+2024,10,Usme,hurto_motos,183
+2024,10,Usme,hurto_personas,1973
+2024,10,Usme,hurto_residencias,207
+2024,10,Usme,lesiones,843
+2024,10,Usme,secuestro,0
+2024,10,Usme,violencia_intrafamiliar,1621
+2024,12,Antonio Nariño,delitos_sexuales,140
+2024,12,Antonio Nariño,extorsion,30
+2024,12,Antonio Nariño,homicidio,14
+2024,12,Antonio Nariño,hurto_automotores,129
+2024,12,Antonio Nariño,hurto_comercio,354
+2024,12,Antonio Nariño,hurto_financieras,1
+2024,12,Antonio Nariño,hurto_motos,142
+2024,12,Antonio Nariño,hurto_personas,2244
+2024,12,Antonio Nariño,hurto_residencias,74
+2024,12,Antonio Nariño,lesiones,330
+2024,12,Antonio Nariño,secuestro,0
+2024,12,Antonio Nariño,violencia_intrafamiliar,379
+2024,12,Barrios Unidos,delitos_sexuales,190
+2024,12,Barrios Unidos,extorsion,87
+2024,12,Barrios Unidos,homicidio,21
+2024,12,Barrios Unidos,hurto_automotores,132
+2024,12,Barrios Unidos,hurto_comercio,498
+2024,12,Barrios Unidos,hurto_financieras,0
+2024,12,Barrios Unidos,hurto_motos,130
+2024,12,Barrios Unidos,hurto_personas,5141
+2024,12,Barrios Unidos,hurto_residencias,220
+2024,12,Barrios Unidos,lesiones,478
+2024,12,Barrios Unidos,secuestro,1
+2024,12,Barrios Unidos,violencia_intrafamiliar,914
+2024,12,Bosa,delitos_sexuales,594
+2024,12,Bosa,extorsion,125
+2024,12,Bosa,homicidio,119
+2024,12,Bosa,hurto_automotores,193
+2024,12,Bosa,hurto_comercio,363
+2024,12,Bosa,hurto_financieras,0
+2024,12,Bosa,hurto_motos,495
+2024,12,Bosa,hurto_personas,5346
+2024,12,Bosa,hurto_residencias,319
+2024,12,Bosa,lesiones,1434
+2024,12,Bosa,secuestro,2
+2024,12,Bosa,violencia_intrafamiliar,3651
+2024,12,Candelaria,delitos_sexuales,132
+2024,12,Candelaria,extorsion,33
+2024,12,Candelaria,homicidio,4
+2024,12,Candelaria,hurto_automotores,16
+2024,12,Candelaria,hurto_comercio,189
+2024,12,Candelaria,hurto_financieras,0
+2024,12,Candelaria,hurto_motos,10
+2024,12,Candelaria,hurto_personas,1798
+2024,12,Candelaria,hurto_residencias,40
+2024,12,Candelaria,lesiones,198
+2024,12,Candelaria,secuestro,0
+2024,12,Candelaria,violencia_intrafamiliar,299
+2024,12,Chapinero,delitos_sexuales,354
+2024,12,Chapinero,extorsion,105
+2024,12,Chapinero,homicidio,18
+2024,12,Chapinero,hurto_automotores,68
+2024,12,Chapinero,hurto_comercio,955
+2024,12,Chapinero,hurto_financieras,4
+2024,12,Chapinero,hurto_motos,69
+2024,12,Chapinero,hurto_personas,10977
+2024,12,Chapinero,hurto_residencias,290
+2024,12,Chapinero,lesiones,552
+2024,12,Chapinero,secuestro,4
+2024,12,Chapinero,violencia_intrafamiliar,1012
+2024,12,Ciudad Bolívar,delitos_sexuales,980
+2024,12,Ciudad Bolívar,extorsion,138
+2024,12,Ciudad Bolívar,homicidio,237
+2024,12,Ciudad Bolívar,hurto_automotores,343
+2024,12,Ciudad Bolívar,hurto_comercio,374
+2024,12,Ciudad Bolívar,hurto_financieras,0
+2024,12,Ciudad Bolívar,hurto_motos,641
+2024,12,Ciudad Bolívar,hurto_personas,4769
+2024,12,Ciudad Bolívar,hurto_residencias,348
+2024,12,Ciudad Bolívar,lesiones,2283
+2024,12,Ciudad Bolívar,secuestro,4
+2024,12,Ciudad Bolívar,violencia_intrafamiliar,4773
+2024,12,Engativá,delitos_sexuales,669
+2024,12,Engativá,extorsion,228
+2024,12,Engativá,homicidio,66
+2024,12,Engativá,hurto_automotores,416
+2024,12,Engativá,hurto_comercio,888
+2024,12,Engativá,hurto_financieras,1
+2024,12,Engativá,hurto_motos,621
+2024,12,Engativá,hurto_personas,12343
+2024,12,Engativá,hurto_residencias,631
+2024,12,Engativá,lesiones,1380
+2024,12,Engativá,secuestro,0
+2024,12,Engativá,violencia_intrafamiliar,3871
+2024,12,Fontibón,delitos_sexuales,326
+2024,12,Fontibón,extorsion,163
+2024,12,Fontibón,homicidio,37
+2024,12,Fontibón,hurto_automotores,134
+2024,12,Fontibón,hurto_comercio,689
+2024,12,Fontibón,hurto_financieras,0
+2024,12,Fontibón,hurto_motos,164
+2024,12,Fontibón,hurto_personas,8185
+2024,12,Fontibón,hurto_residencias,317
+2024,12,Fontibón,lesiones,669
+2024,12,Fontibón,secuestro,0
+2024,12,Fontibón,violencia_intrafamiliar,2359
+2024,12,Kennedy,delitos_sexuales,817
+2024,12,Kennedy,extorsion,307
+2024,12,Kennedy,homicidio,177
+2024,12,Kennedy,hurto_automotores,997
+2024,12,Kennedy,hurto_comercio,884
+2024,12,Kennedy,hurto_financieras,1
+2024,12,Kennedy,hurto_motos,1050
+2024,12,Kennedy,hurto_personas,11961
+2024,12,Kennedy,hurto_residencias,662
+2024,12,Kennedy,lesiones,2446
+2024,12,Kennedy,secuestro,0
+2024,12,Kennedy,violencia_intrafamiliar,4630
+2024,12,Los Mártires,delitos_sexuales,967
+2024,12,Los Mártires,extorsion,353
+2024,12,Los Mártires,homicidio,46
+2024,12,Los Mártires,hurto_automotores,135
+2024,12,Los Mártires,hurto_comercio,830
+2024,12,Los Mártires,hurto_financieras,2
+2024,12,Los Mártires,hurto_motos,174
+2024,12,Los Mártires,hurto_personas,11499
+2024,12,Los Mártires,hurto_residencias,180
+2024,12,Los Mártires,lesiones,1069
+2024,12,Los Mártires,secuestro,0
+2024,12,Los Mártires,violencia_intrafamiliar,3674
+2024,12,Puente Aranda,delitos_sexuales,298
+2024,12,Puente Aranda,extorsion,130
+2024,12,Puente Aranda,homicidio,25
+2024,12,Puente Aranda,hurto_automotores,443
+2024,12,Puente Aranda,hurto_comercio,687
+2024,12,Puente Aranda,hurto_financieras,0
+2024,12,Puente Aranda,hurto_motos,262
+2024,12,Puente Aranda,hurto_personas,5614
+2024,12,Puente Aranda,hurto_residencias,260
+2024,12,Puente Aranda,lesiones,753
+2024,12,Puente Aranda,secuestro,0
+2024,12,Puente Aranda,violencia_intrafamiliar,969
+2024,12,Rafael Uribe Uribe,delitos_sexuales,499
+2024,12,Rafael Uribe Uribe,extorsion,67
+2024,12,Rafael Uribe Uribe,homicidio,54
+2024,12,Rafael Uribe Uribe,hurto_automotores,250
+2024,12,Rafael Uribe Uribe,hurto_comercio,318
+2024,12,Rafael Uribe Uribe,hurto_financieras,2
+2024,12,Rafael Uribe Uribe,hurto_motos,314
+2024,12,Rafael Uribe Uribe,hurto_personas,3354
+2024,12,Rafael Uribe Uribe,hurto_residencias,281
+2024,12,Rafael Uribe Uribe,lesiones,1053
+2024,12,Rafael Uribe Uribe,secuestro,0
+2024,12,Rafael Uribe Uribe,violencia_intrafamiliar,1726
+2024,12,San Cristóbal,delitos_sexuales,432
+2024,12,San Cristóbal,extorsion,56
+2024,12,San Cristóbal,homicidio,52
+2024,12,San Cristóbal,hurto_automotores,131
+2024,12,San Cristóbal,hurto_comercio,378
+2024,12,San Cristóbal,hurto_financieras,0
+2024,12,San Cristóbal,hurto_motos,252
+2024,12,San Cristóbal,hurto_personas,3236
+2024,12,San Cristóbal,hurto_residencias,228
+2024,12,San Cristóbal,lesiones,1126
+2024,12,San Cristóbal,secuestro,0
+2024,12,San Cristóbal,violencia_intrafamiliar,2082
+2024,12,Santa Fe,delitos_sexuales,526
+2024,12,Santa Fe,extorsion,235
+2024,12,Santa Fe,homicidio,91
+2024,12,Santa Fe,hurto_automotores,54
+2024,12,Santa Fe,hurto_comercio,567
+2024,12,Santa Fe,hurto_financieras,0
+2024,12,Santa Fe,hurto_motos,85
+2024,12,Santa Fe,hurto_personas,9553
+2024,12,Santa Fe,hurto_residencias,152
+2024,12,Santa Fe,lesiones,745
+2024,12,Santa Fe,secuestro,0
+2024,12,Santa Fe,violencia_intrafamiliar,1848
+2024,12,Sin localización,delitos_sexuales,241
+2024,12,Sin localización,extorsion,0
+2024,12,Sin localización,homicidio,0
+2024,12,Sin localización,hurto_automotores,1
+2024,12,Sin localización,hurto_comercio,33
+2024,12,Sin localización,hurto_financieras,0
+2024,12,Sin localización,hurto_motos,8
+2024,12,Sin localización,hurto_personas,725
+2024,12,Sin localización,hurto_residencias,19
+2024,12,Sin localización,lesiones,140
+2024,12,Sin localización,secuestro,0
+2024,12,Sin localización,violencia_intrafamiliar,562
+2024,12,Suba,delitos_sexuales,863
+2024,12,Suba,extorsion,273
+2024,12,Suba,homicidio,77
+2024,12,Suba,hurto_automotores,235
+2024,12,Suba,hurto_comercio,1093
+2024,12,Suba,hurto_financieras,1
+2024,12,Suba,hurto_motos,504
+2024,12,Suba,hurto_personas,12836
+2024,12,Suba,hurto_residencias,813
+2024,12,Suba,lesiones,1685
+2024,12,Suba,secuestro,0
+2024,12,Suba,violencia_intrafamiliar,5300
+2024,12,Sumapaz,delitos_sexuales,0
+2024,12,Sumapaz,extorsion,0
+2024,12,Sumapaz,homicidio,1
+2024,12,Sumapaz,hurto_automotores,0
+2024,12,Sumapaz,hurto_comercio,0
+2024,12,Sumapaz,hurto_financieras,0
+2024,12,Sumapaz,hurto_motos,0
+2024,12,Sumapaz,hurto_personas,0
+2024,12,Sumapaz,hurto_residencias,0
+2024,12,Sumapaz,lesiones,0
+2024,12,Sumapaz,secuestro,0
+2024,12,Sumapaz,violencia_intrafamiliar,1
+2024,12,Teusaquillo,delitos_sexuales,371
+2024,12,Teusaquillo,extorsion,104
+2024,12,Teusaquillo,homicidio,10
+2024,12,Teusaquillo,hurto_automotores,135
+2024,12,Teusaquillo,hurto_comercio,533
+2024,12,Teusaquillo,hurto_financieras,1
+2024,12,Teusaquillo,hurto_motos,135
+2024,12,Teusaquillo,hurto_personas,7545
+2024,12,Teusaquillo,hurto_residencias,304
+2024,12,Teusaquillo,lesiones,498
+2024,12,Teusaquillo,secuestro,1
+2024,12,Teusaquillo,violencia_intrafamiliar,829
+2024,12,Tunjuelito,delitos_sexuales,205
+2024,12,Tunjuelito,extorsion,20
+2024,12,Tunjuelito,homicidio,27
+2024,12,Tunjuelito,hurto_automotores,86
+2024,12,Tunjuelito,hurto_comercio,162
+2024,12,Tunjuelito,hurto_financieras,1
+2024,12,Tunjuelito,hurto_motos,89
+2024,12,Tunjuelito,hurto_personas,2354
+2024,12,Tunjuelito,hurto_residencias,100
+2024,12,Tunjuelito,lesiones,537
+2024,12,Tunjuelito,secuestro,1
+2024,12,Tunjuelito,violencia_intrafamiliar,786
+2024,12,Usaquén,delitos_sexuales,441
+2024,12,Usaquén,extorsion,123
+2024,12,Usaquén,homicidio,47
+2024,12,Usaquén,hurto_automotores,117
+2024,12,Usaquén,hurto_comercio,918
+2024,12,Usaquén,hurto_financieras,0
+2024,12,Usaquén,hurto_motos,140
+2024,12,Usaquén,hurto_personas,8641
+2024,12,Usaquén,hurto_residencias,618
+2024,12,Usaquén,lesiones,811
+2024,12,Usaquén,secuestro,0
+2024,12,Usaquén,violencia_intrafamiliar,2179
+2024,12,Usme,delitos_sexuales,623
+2024,12,Usme,extorsion,64
+2024,12,Usme,homicidio,91
+2024,12,Usme,hurto_automotores,132
+2024,12,Usme,hurto_comercio,263
+2024,12,Usme,hurto_financieras,1
+2024,12,Usme,hurto_motos,224
+2024,12,Usme,hurto_personas,2383
+2024,12,Usme,hurto_residencias,240
+2024,12,Usme,lesiones,986
+2024,12,Usme,secuestro,0
+2024,12,Usme,violencia_intrafamiliar,1927
+2025,10,Antonio Nariño,delitos_sexuales,121
+2025,10,Antonio Nariño,extorsion,22
+2025,10,Antonio Nariño,homicidio,8
+2025,10,Antonio Nariño,hurto_automotores,60
+2025,10,Antonio Nariño,hurto_comercio,213
+2025,10,Antonio Nariño,hurto_financieras,0
+2025,10,Antonio Nariño,hurto_motos,107
+2025,10,Antonio Nariño,hurto_personas,2016
+2025,10,Antonio Nariño,hurto_residencias,72
+2025,10,Antonio Nariño,lesiones,251
+2025,10,Antonio Nariño,secuestro,1
+2025,10,Antonio Nariño,violencia_intrafamiliar,473
+2025,10,Barrios Unidos,delitos_sexuales,178
+2025,10,Barrios Unidos,extorsion,65
+2025,10,Barrios Unidos,homicidio,16
+2025,10,Barrios Unidos,hurto_automotores,92
+2025,10,Barrios Unidos,hurto_comercio,403
+2025,10,Barrios Unidos,hurto_financieras,0
+2025,10,Barrios Unidos,hurto_motos,121
+2025,10,Barrios Unidos,hurto_personas,4194
+2025,10,Barrios Unidos,hurto_residencias,210
+2025,10,Barrios Unidos,lesiones,478
+2025,10,Barrios Unidos,secuestro,0
+2025,10,Barrios Unidos,violencia_intrafamiliar,1004
+2025,10,Bosa,delitos_sexuales,561
+2025,10,Bosa,extorsion,90
+2025,10,Bosa,homicidio,73
+2025,10,Bosa,hurto_automotores,153
+2025,10,Bosa,hurto_comercio,203
+2025,10,Bosa,hurto_financieras,0
+2025,10,Bosa,hurto_motos,400
+2025,10,Bosa,hurto_personas,4978
+2025,10,Bosa,hurto_residencias,239
+2025,10,Bosa,lesiones,1313
+2025,10,Bosa,secuestro,7
+2025,10,Bosa,violencia_intrafamiliar,3099
+2025,10,Candelaria,delitos_sexuales,69
+2025,10,Candelaria,extorsion,14
+2025,10,Candelaria,homicidio,2
+2025,10,Candelaria,hurto_automotores,7
+2025,10,Candelaria,hurto_comercio,144
+2025,10,Candelaria,hurto_financieras,0
+2025,10,Candelaria,hurto_motos,12
+2025,10,Candelaria,hurto_personas,1409
+2025,10,Candelaria,hurto_residencias,21
+2025,10,Candelaria,lesiones,171
+2025,10,Candelaria,secuestro,0
+2025,10,Candelaria,violencia_intrafamiliar,182
+2025,10,Chapinero,delitos_sexuales,225
+2025,10,Chapinero,extorsion,75
+2025,10,Chapinero,homicidio,12
+2025,10,Chapinero,hurto_automotores,33
+2025,10,Chapinero,hurto_comercio,674
+2025,10,Chapinero,hurto_financieras,1
+2025,10,Chapinero,hurto_motos,58
+2025,10,Chapinero,hurto_personas,8395
+2025,10,Chapinero,hurto_residencias,281
+2025,10,Chapinero,lesiones,486
+2025,10,Chapinero,secuestro,19
+2025,10,Chapinero,violencia_intrafamiliar,901
+2025,10,Ciudad Bolívar,delitos_sexuales,906
+2025,10,Ciudad Bolívar,extorsion,74
+2025,10,Ciudad Bolívar,homicidio,205
+2025,10,Ciudad Bolívar,hurto_automotores,209
+2025,10,Ciudad Bolívar,hurto_comercio,231
+2025,10,Ciudad Bolívar,hurto_financieras,0
+2025,10,Ciudad Bolívar,hurto_motos,467
+2025,10,Ciudad Bolívar,hurto_personas,4608
+2025,10,Ciudad Bolívar,hurto_residencias,275
+2025,10,Ciudad Bolívar,lesiones,1689
+2025,10,Ciudad Bolívar,secuestro,4
+2025,10,Ciudad Bolívar,violencia_intrafamiliar,4575
+2025,10,Engativá,delitos_sexuales,705
+2025,10,Engativá,extorsion,166
+2025,10,Engativá,homicidio,40
+2025,10,Engativá,hurto_automotores,315
+2025,10,Engativá,hurto_comercio,687
+2025,10,Engativá,hurto_financieras,0
+2025,10,Engativá,hurto_motos,437
+2025,10,Engativá,hurto_personas,10704
+2025,10,Engativá,hurto_residencias,658
+2025,10,Engativá,lesiones,1371
+2025,10,Engativá,secuestro,0
+2025,10,Engativá,violencia_intrafamiliar,4263
+2025,10,Fontibón,delitos_sexuales,273
+2025,10,Fontibón,extorsion,99
+2025,10,Fontibón,homicidio,32
+2025,10,Fontibón,hurto_automotores,104
+2025,10,Fontibón,hurto_comercio,484
+2025,10,Fontibón,hurto_financieras,0
+2025,10,Fontibón,hurto_motos,109
+2025,10,Fontibón,hurto_personas,6858
+2025,10,Fontibón,hurto_residencias,262
+2025,10,Fontibón,lesiones,510
+2025,10,Fontibón,secuestro,2
+2025,10,Fontibón,violencia_intrafamiliar,2272
+2025,10,Kennedy,delitos_sexuales,662
+2025,10,Kennedy,extorsion,215
+2025,10,Kennedy,homicidio,133
+2025,10,Kennedy,hurto_automotores,519
+2025,10,Kennedy,hurto_comercio,564
+2025,10,Kennedy,hurto_financieras,2
+2025,10,Kennedy,hurto_motos,725
+2025,10,Kennedy,hurto_personas,9999
+2025,10,Kennedy,hurto_residencias,496
+2025,10,Kennedy,lesiones,1882
+2025,10,Kennedy,secuestro,2
+2025,10,Kennedy,violencia_intrafamiliar,4556
+2025,10,Los Mártires,delitos_sexuales,303
+2025,10,Los Mártires,extorsion,75
+2025,10,Los Mártires,homicidio,38
+2025,10,Los Mártires,hurto_automotores,68
+2025,10,Los Mártires,hurto_comercio,290
+2025,10,Los Mártires,hurto_financieras,0
+2025,10,Los Mártires,hurto_motos,109
+2025,10,Los Mártires,hurto_personas,4765
+2025,10,Los Mártires,hurto_residencias,101
+2025,10,Los Mártires,lesiones,520
+2025,10,Los Mártires,secuestro,0
+2025,10,Los Mártires,violencia_intrafamiliar,943
+2025,10,Puente Aranda,delitos_sexuales,389
+2025,10,Puente Aranda,extorsion,109
+2025,10,Puente Aranda,homicidio,31
+2025,10,Puente Aranda,hurto_automotores,313
+2025,10,Puente Aranda,hurto_comercio,517
+2025,10,Puente Aranda,hurto_financieras,0
+2025,10,Puente Aranda,hurto_motos,183
+2025,10,Puente Aranda,hurto_personas,6145
+2025,10,Puente Aranda,hurto_residencias,264
+2025,10,Puente Aranda,lesiones,858
+2025,10,Puente Aranda,secuestro,0
+2025,10,Puente Aranda,violencia_intrafamiliar,2086
+2025,10,Rafael Uribe Uribe,delitos_sexuales,309
+2025,10,Rafael Uribe Uribe,extorsion,58
+2025,10,Rafael Uribe Uribe,homicidio,65
+2025,10,Rafael Uribe Uribe,hurto_automotores,167
+2025,10,Rafael Uribe Uribe,hurto_comercio,176
+2025,10,Rafael Uribe Uribe,hurto_financieras,0
+2025,10,Rafael Uribe Uribe,hurto_motos,243
+2025,10,Rafael Uribe Uribe,hurto_personas,3550
+2025,10,Rafael Uribe Uribe,hurto_residencias,208
+2025,10,Rafael Uribe Uribe,lesiones,874
+2025,10,Rafael Uribe Uribe,secuestro,0
+2025,10,Rafael Uribe Uribe,violencia_intrafamiliar,1875
+2025,10,San Cristóbal,delitos_sexuales,485
+2025,10,San Cristóbal,extorsion,61
+2025,10,San Cristóbal,homicidio,71
+2025,10,San Cristóbal,hurto_automotores,138
+2025,10,San Cristóbal,hurto_comercio,269
+2025,10,San Cristóbal,hurto_financieras,0
+2025,10,San Cristóbal,hurto_motos,170
+2025,10,San Cristóbal,hurto_personas,2937
+2025,10,San Cristóbal,hurto_residencias,201
+2025,10,San Cristóbal,lesiones,1085
+2025,10,San Cristóbal,secuestro,2
+2025,10,San Cristóbal,violencia_intrafamiliar,2384
+2025,10,Santa Fe,delitos_sexuales,396
+2025,10,Santa Fe,extorsion,244
+2025,10,Santa Fe,homicidio,55
+2025,10,Santa Fe,hurto_automotores,38
+2025,10,Santa Fe,hurto_comercio,249
+2025,10,Santa Fe,hurto_financieras,0
+2025,10,Santa Fe,hurto_motos,91
+2025,10,Santa Fe,hurto_personas,5974
+2025,10,Santa Fe,hurto_residencias,127
+2025,10,Santa Fe,lesiones,717
+2025,10,Santa Fe,secuestro,1
+2025,10,Santa Fe,violencia_intrafamiliar,1406
+2025,10,Sin localización,delitos_sexuales,628
+2025,10,Sin localización,extorsion,0
+2025,10,Sin localización,homicidio,0
+2025,10,Sin localización,hurto_automotores,0
+2025,10,Sin localización,hurto_comercio,173
+2025,10,Sin localización,hurto_financieras,1
+2025,10,Sin localización,hurto_motos,1
+2025,10,Sin localización,hurto_personas,4568
+2025,10,Sin localización,hurto_residencias,181
+2025,10,Sin localización,lesiones,571
+2025,10,Sin localización,secuestro,0
+2025,10,Sin localización,violencia_intrafamiliar,2462
+2025,10,Suba,delitos_sexuales,667
+2025,10,Suba,extorsion,212
+2025,10,Suba,homicidio,74
+2025,10,Suba,hurto_automotores,195
+2025,10,Suba,hurto_comercio,836
+2025,10,Suba,hurto_financieras,0
+2025,10,Suba,hurto_motos,277
+2025,10,Suba,hurto_personas,11328
+2025,10,Suba,hurto_residencias,746
+2025,10,Suba,lesiones,1675
+2025,10,Suba,secuestro,0
+2025,10,Suba,violencia_intrafamiliar,4194
+2025,10,Sumapaz,delitos_sexuales,0
+2025,10,Sumapaz,extorsion,0
+2025,10,Sumapaz,homicidio,0
+2025,10,Sumapaz,hurto_automotores,0
+2025,10,Sumapaz,hurto_comercio,0
+2025,10,Sumapaz,hurto_financieras,0
+2025,10,Sumapaz,hurto_motos,0
+2025,10,Sumapaz,hurto_personas,0
+2025,10,Sumapaz,hurto_residencias,0
+2025,10,Sumapaz,lesiones,0
+2025,10,Sumapaz,secuestro,0
+2025,10,Sumapaz,violencia_intrafamiliar,0
+2025,10,Teusaquillo,delitos_sexuales,247
+2025,10,Teusaquillo,extorsion,75
+2025,10,Teusaquillo,homicidio,10
+2025,10,Teusaquillo,hurto_automotores,91
+2025,10,Teusaquillo,hurto_comercio,446
+2025,10,Teusaquillo,hurto_financieras,0
+2025,10,Teusaquillo,hurto_motos,105
+2025,10,Teusaquillo,hurto_personas,7673
+2025,10,Teusaquillo,hurto_residencias,271
+2025,10,Teusaquillo,lesiones,488
+2025,10,Teusaquillo,secuestro,0
+2025,10,Teusaquillo,violencia_intrafamiliar,932
+2025,10,Tunjuelito,delitos_sexuales,215
+2025,10,Tunjuelito,extorsion,32
+2025,10,Tunjuelito,homicidio,19
+2025,10,Tunjuelito,hurto_automotores,93
+2025,10,Tunjuelito,hurto_comercio,137
+2025,10,Tunjuelito,hurto_financieras,0
+2025,10,Tunjuelito,hurto_motos,93
+2025,10,Tunjuelito,hurto_personas,2352
+2025,10,Tunjuelito,hurto_residencias,111
+2025,10,Tunjuelito,lesiones,435
+2025,10,Tunjuelito,secuestro,0
+2025,10,Tunjuelito,violencia_intrafamiliar,1030
+2025,10,Usaquén,delitos_sexuales,333
+2025,10,Usaquén,extorsion,134
+2025,10,Usaquén,homicidio,39
+2025,10,Usaquén,hurto_automotores,61
+2025,10,Usaquén,hurto_comercio,688
+2025,10,Usaquén,hurto_financieras,1
+2025,10,Usaquén,hurto_motos,99
+2025,10,Usaquén,hurto_personas,7170
+2025,10,Usaquén,hurto_residencias,462
+2025,10,Usaquén,lesiones,810
+2025,10,Usaquén,secuestro,0
+2025,10,Usaquén,violencia_intrafamiliar,1543
+2025,10,Usme,delitos_sexuales,456
+2025,10,Usme,extorsion,42
+2025,10,Usme,homicidio,59
+2025,10,Usme,hurto_automotores,100
+2025,10,Usme,hurto_comercio,173
+2025,10,Usme,hurto_financieras,0
+2025,10,Usme,hurto_motos,192
+2025,10,Usme,hurto_personas,2269
+2025,10,Usme,hurto_residencias,137
+2025,10,Usme,lesiones,973
+2025,10,Usme,secuestro,0
+2025,10,Usme,violencia_intrafamiliar,1622
+2025,12,Antonio Nariño,delitos_sexuales,128
+2025,12,Antonio Nariño,extorsion,23
+2025,12,Antonio Nariño,homicidio,10
+2025,12,Antonio Nariño,hurto_automotores,73
+2025,12,Antonio Nariño,hurto_comercio,243
+2025,12,Antonio Nariño,hurto_financieras,0
+2025,12,Antonio Nariño,hurto_motos,126
+2025,12,Antonio Nariño,hurto_personas,2221
+2025,12,Antonio Nariño,hurto_residencias,80
+2025,12,Antonio Nariño,lesiones,293
+2025,12,Antonio Nariño,secuestro,1
+2025,12,Antonio Nariño,violencia_intrafamiliar,519
+2025,12,Barrios Unidos,delitos_sexuales,191
+2025,12,Barrios Unidos,extorsion,73
+2025,12,Barrios Unidos,homicidio,18
+2025,12,Barrios Unidos,hurto_automotores,119
+2025,12,Barrios Unidos,hurto_comercio,431
+2025,12,Barrios Unidos,hurto_financieras,0
+2025,12,Barrios Unidos,hurto_motos,143
+2025,12,Barrios Unidos,hurto_personas,4573
+2025,12,Barrios Unidos,hurto_residencias,229
+2025,12,Barrios Unidos,lesiones,562
+2025,12,Barrios Unidos,secuestro,0
+2025,12,Barrios Unidos,violencia_intrafamiliar,1098
+2025,12,Bosa,delitos_sexuales,619
+2025,12,Bosa,extorsion,103
+2025,12,Bosa,homicidio,90
+2025,12,Bosa,hurto_automotores,184
+2025,12,Bosa,hurto_comercio,222
+2025,12,Bosa,hurto_financieras,0
+2025,12,Bosa,hurto_motos,477
+2025,12,Bosa,hurto_personas,5595
+2025,12,Bosa,hurto_residencias,283
+2025,12,Bosa,lesiones,1598
+2025,12,Bosa,secuestro,7
+2025,12,Bosa,violencia_intrafamiliar,3662
+2025,12,Candelaria,delitos_sexuales,77
+2025,12,Candelaria,extorsion,15
+2025,12,Candelaria,homicidio,3
+2025,12,Candelaria,hurto_automotores,9
+2025,12,Candelaria,hurto_comercio,147
+2025,12,Candelaria,hurto_financieras,0
+2025,12,Candelaria,hurto_motos,13
+2025,12,Candelaria,hurto_personas,1575
+2025,12,Candelaria,hurto_residencias,22
+2025,12,Candelaria,lesiones,199
+2025,12,Candelaria,secuestro,0
+2025,12,Candelaria,violencia_intrafamiliar,206
+2025,12,Chapinero,delitos_sexuales,250
+2025,12,Chapinero,extorsion,90
+2025,12,Chapinero,homicidio,14
+2025,12,Chapinero,hurto_automotores,42
+2025,12,Chapinero,hurto_comercio,742
+2025,12,Chapinero,hurto_financieras,1
+2025,12,Chapinero,hurto_motos,69
+2025,12,Chapinero,hurto_personas,9287
+2025,12,Chapinero,hurto_residencias,326
+2025,12,Chapinero,lesiones,585
+2025,12,Chapinero,secuestro,19
+2025,12,Chapinero,violencia_intrafamiliar,992
+2025,12,Ciudad Bolívar,delitos_sexuales,1016
+2025,12,Ciudad Bolívar,extorsion,89
+2025,12,Ciudad Bolívar,homicidio,240
+2025,12,Ciudad Bolívar,hurto_automotores,267
+2025,12,Ciudad Bolívar,hurto_comercio,250
+2025,12,Ciudad Bolívar,hurto_financieras,0
+2025,12,Ciudad Bolívar,hurto_motos,550
+2025,12,Ciudad Bolívar,hurto_personas,5035
+2025,12,Ciudad Bolívar,hurto_residencias,320
+2025,12,Ciudad Bolívar,lesiones,1910
+2025,12,Ciudad Bolívar,secuestro,4
+2025,12,Ciudad Bolívar,violencia_intrafamiliar,5147
+2025,12,Engativá,delitos_sexuales,770
+2025,12,Engativá,extorsion,190
+2025,12,Engativá,homicidio,52
+2025,12,Engativá,hurto_automotores,383
+2025,12,Engativá,hurto_comercio,746
+2025,12,Engativá,hurto_financieras,0
+2025,12,Engativá,hurto_motos,515
+2025,12,Engativá,hurto_personas,11734
+2025,12,Engativá,hurto_residencias,749
+2025,12,Engativá,lesiones,1664
+2025,12,Engativá,secuestro,0
+2025,12,Engativá,violencia_intrafamiliar,4753
+2025,12,Fontibón,delitos_sexuales,303
+2025,12,Fontibón,extorsion,109
+2025,12,Fontibón,homicidio,36
+2025,12,Fontibón,hurto_automotores,124
+2025,12,Fontibón,hurto_comercio,529
+2025,12,Fontibón,hurto_financieras,0
+2025,12,Fontibón,hurto_motos,156
+2025,12,Fontibón,hurto_personas,7576
+2025,12,Fontibón,hurto_residencias,290
+2025,12,Fontibón,lesiones,614
+2025,12,Fontibón,secuestro,2
+2025,12,Fontibón,violencia_intrafamiliar,2629
+2025,12,Kennedy,delitos_sexuales,725
+2025,12,Kennedy,extorsion,258
+2025,12,Kennedy,homicidio,161
+2025,12,Kennedy,hurto_automotores,631
+2025,12,Kennedy,hurto_comercio,617
+2025,12,Kennedy,hurto_financieras,2
+2025,12,Kennedy,hurto_motos,849
+2025,12,Kennedy,hurto_personas,11013
+2025,12,Kennedy,hurto_residencias,574
+2025,12,Kennedy,lesiones,2272
+2025,12,Kennedy,secuestro,3
+2025,12,Kennedy,violencia_intrafamiliar,5214
+2025,12,Los Mártires,delitos_sexuales,325
+2025,12,Los Mártires,extorsion,87
+2025,12,Los Mártires,homicidio,45
+2025,12,Los Mártires,hurto_automotores,74
+2025,12,Los Mártires,hurto_comercio,323
+2025,12,Los Mártires,hurto_financieras,0
+2025,12,Los Mártires,hurto_motos,126
+2025,12,Los Mártires,hurto_personas,5292
+2025,12,Los Mártires,hurto_residencias,119
+2025,12,Los Mártires,lesiones,609
+2025,12,Los Mártires,secuestro,0
+2025,12,Los Mártires,violencia_intrafamiliar,1059
+2025,12,Puente Aranda,delitos_sexuales,422
+2025,12,Puente Aranda,extorsion,116
+2025,12,Puente Aranda,homicidio,36
+2025,12,Puente Aranda,hurto_automotores,353
+2025,12,Puente Aranda,hurto_comercio,572
+2025,12,Puente Aranda,hurto_financieras,0
+2025,12,Puente Aranda,hurto_motos,217
+2025,12,Puente Aranda,hurto_personas,6696
+2025,12,Puente Aranda,hurto_residencias,286
+2025,12,Puente Aranda,lesiones,981
+2025,12,Puente Aranda,secuestro,0
+2025,12,Puente Aranda,violencia_intrafamiliar,2254
+2025,12,Rafael Uribe Uribe,delitos_sexuales,341
+2025,12,Rafael Uribe Uribe,extorsion,68
+2025,12,Rafael Uribe Uribe,homicidio,82
+2025,12,Rafael Uribe Uribe,hurto_automotores,201
+2025,12,Rafael Uribe Uribe,hurto_comercio,184
+2025,12,Rafael Uribe Uribe,hurto_financieras,0
+2025,12,Rafael Uribe Uribe,hurto_motos,306
+2025,12,Rafael Uribe Uribe,hurto_personas,3880
+2025,12,Rafael Uribe Uribe,hurto_residencias,238
+2025,12,Rafael Uribe Uribe,lesiones,1030
+2025,12,Rafael Uribe Uribe,secuestro,0
+2025,12,Rafael Uribe Uribe,violencia_intrafamiliar,2128
+2025,12,San Cristóbal,delitos_sexuales,515
+2025,12,San Cristóbal,extorsion,70
+2025,12,San Cristóbal,homicidio,81
+2025,12,San Cristóbal,hurto_automotores,160
+2025,12,San Cristóbal,hurto_comercio,294
+2025,12,San Cristóbal,hurto_financieras,0
+2025,12,San Cristóbal,hurto_motos,215
+2025,12,San Cristóbal,hurto_personas,3239
+2025,12,San Cristóbal,hurto_residencias,228
+2025,12,San Cristóbal,lesiones,1319
+2025,12,San Cristóbal,secuestro,2
+2025,12,San Cristóbal,violencia_intrafamiliar,2806
+2025,12,Santa Fe,delitos_sexuales,451
+2025,12,Santa Fe,extorsion,309
+2025,12,Santa Fe,homicidio,62
+2025,12,Santa Fe,hurto_automotores,42
+2025,12,Santa Fe,hurto_comercio,275
+2025,12,Santa Fe,hurto_financieras,0
+2025,12,Santa Fe,hurto_motos,106
+2025,12,Santa Fe,hurto_personas,6793
+2025,12,Santa Fe,hurto_residencias,143
+2025,12,Santa Fe,lesiones,898
+2025,12,Santa Fe,secuestro,1
+2025,12,Santa Fe,violencia_intrafamiliar,1668
+2025,12,Sin localización,delitos_sexuales,702
+2025,12,Sin localización,extorsion,0
+2025,12,Sin localización,homicidio,0
+2025,12,Sin localización,hurto_automotores,2
+2025,12,Sin localización,hurto_comercio,174
+2025,12,Sin localización,hurto_financieras,1
+2025,12,Sin localización,hurto_motos,3
+2025,12,Sin localización,hurto_personas,4701
+2025,12,Sin localización,hurto_residencias,186
+2025,12,Sin localización,lesiones,651
+2025,12,Sin localización,secuestro,0
+2025,12,Sin localización,violencia_intrafamiliar,2666
+2025,12,Suba,delitos_sexuales,731
+2025,12,Suba,extorsion,234
+2025,12,Suba,homicidio,94
+2025,12,Suba,hurto_automotores,230
+2025,12,Suba,hurto_comercio,923
+2025,12,Suba,hurto_financieras,0
+2025,12,Suba,hurto_motos,338
+2025,12,Suba,hurto_personas,12441
+2025,12,Suba,hurto_residencias,868
+2025,12,Suba,lesiones,1985
+2025,12,Suba,secuestro,0
+2025,12,Suba,violencia_intrafamiliar,4764
+2025,12,Sumapaz,delitos_sexuales,0
+2025,12,Sumapaz,extorsion,0
+2025,12,Sumapaz,homicidio,0
+2025,12,Sumapaz,hurto_automotores,0
+2025,12,Sumapaz,hurto_comercio,0
+2025,12,Sumapaz,hurto_financieras,0
+2025,12,Sumapaz,hurto_motos,0
+2025,12,Sumapaz,hurto_personas,0
+2025,12,Sumapaz,hurto_residencias,0
+2025,12,Sumapaz,lesiones,0
+2025,12,Sumapaz,secuestro,0
+2025,12,Sumapaz,violencia_intrafamiliar,0
+2025,12,Teusaquillo,delitos_sexuales,264
+2025,12,Teusaquillo,extorsion,92
+2025,12,Teusaquillo,homicidio,13
+2025,12,Teusaquillo,hurto_automotores,106
+2025,12,Teusaquillo,hurto_comercio,470
+2025,12,Teusaquillo,hurto_financieras,0
+2025,12,Teusaquillo,hurto_motos,122
+2025,12,Teusaquillo,hurto_personas,8455
+2025,12,Teusaquillo,hurto_residencias,300
+2025,12,Teusaquillo,lesiones,557
+2025,12,Teusaquillo,secuestro,0
+2025,12,Teusaquillo,violencia_intrafamiliar,1007
+2025,12,Tunjuelito,delitos_sexuales,239
+2025,12,Tunjuelito,extorsion,38
+2025,12,Tunjuelito,homicidio,30
+2025,12,Tunjuelito,hurto_automotores,114
+2025,12,Tunjuelito,hurto_comercio,144
+2025,12,Tunjuelito,hurto_financieras,0
+2025,12,Tunjuelito,hurto_motos,122
+2025,12,Tunjuelito,hurto_personas,2568
+2025,12,Tunjuelito,hurto_residencias,127
+2025,12,Tunjuelito,lesiones,494
+2025,12,Tunjuelito,secuestro,1
+2025,12,Tunjuelito,violencia_intrafamiliar,1155
+2025,12,Usaquén,delitos_sexuales,370
+2025,12,Usaquén,extorsion,204
+2025,12,Usaquén,homicidio,49
+2025,12,Usaquén,hurto_automotores,83
+2025,12,Usaquén,hurto_comercio,742
+2025,12,Usaquén,hurto_financieras,1
+2025,12,Usaquén,hurto_motos,118
+2025,12,Usaquén,hurto_personas,7853
+2025,12,Usaquén,hurto_residencias,540
+2025,12,Usaquén,lesiones,945
+2025,12,Usaquén,secuestro,0
+2025,12,Usaquén,violencia_intrafamiliar,1722
+2025,12,Usme,delitos_sexuales,500
+2025,12,Usme,extorsion,49
+2025,12,Usme,homicidio,70
+2025,12,Usme,hurto_automotores,119
+2025,12,Usme,hurto_comercio,180
+2025,12,Usme,hurto_financieras,0
+2025,12,Usme,hurto_motos,229
+2025,12,Usme,hurto_personas,2478
+2025,12,Usme,hurto_residencias,165
+2025,12,Usme,lesiones,1159
+2025,12,Usme,secuestro,0
+2025,12,Usme,violencia_intrafamiliar,1903
+2026,10,Antonio Nariño,delitos_sexuales,89
+2026,10,Antonio Nariño,extorsion,19
+2026,10,Antonio Nariño,homicidio,14
+2026,10,Antonio Nariño,hurto_automotores,69
+2026,10,Antonio Nariño,hurto_comercio,249
+2026,10,Antonio Nariño,hurto_financieras,0
+2026,10,Antonio Nariño,hurto_motos,77
+2026,10,Antonio Nariño,hurto_personas,1729
+2026,10,Antonio Nariño,hurto_residencias,66
+2026,10,Antonio Nariño,lesiones,268
+2026,10,Antonio Nariño,secuestro,0
+2026,10,Antonio Nariño,violencia_intrafamiliar,522
+2026,10,Barrios Unidos,delitos_sexuales,194
+2026,10,Barrios Unidos,extorsion,40
+2026,10,Barrios Unidos,homicidio,13
+2026,10,Barrios Unidos,hurto_automotores,97
+2026,10,Barrios Unidos,hurto_comercio,388
+2026,10,Barrios Unidos,hurto_financieras,0
+2026,10,Barrios Unidos,hurto_motos,96
+2026,10,Barrios Unidos,hurto_personas,3831
+2026,10,Barrios Unidos,hurto_residencias,204
+2026,10,Barrios Unidos,lesiones,604
+2026,10,Barrios Unidos,secuestro,0
+2026,10,Barrios Unidos,violencia_intrafamiliar,1161
+2026,10,Bosa,delitos_sexuales,459
+2026,10,Bosa,extorsion,117
+2026,10,Bosa,homicidio,77
+2026,10,Bosa,hurto_automotores,173
+2026,10,Bosa,hurto_comercio,257
+2026,10,Bosa,hurto_financieras,2
+2026,10,Bosa,hurto_motos,355
+2026,10,Bosa,hurto_personas,4867
+2026,10,Bosa,hurto_residencias,283
+2026,10,Bosa,lesiones,1490
+2026,10,Bosa,secuestro,2
+2026,10,Bosa,violencia_intrafamiliar,4140
+2026,10,Candelaria,delitos_sexuales,41
+2026,10,Candelaria,extorsion,10
+2026,10,Candelaria,homicidio,3
+2026,10,Candelaria,hurto_automotores,3
+2026,10,Candelaria,hurto_comercio,145
+2026,10,Candelaria,hurto_financieras,0
+2026,10,Candelaria,hurto_motos,13
+2026,10,Candelaria,hurto_personas,1168
+2026,10,Candelaria,hurto_residencias,30
+2026,10,Candelaria,lesiones,147
+2026,10,Candelaria,secuestro,0
+2026,10,Candelaria,violencia_intrafamiliar,151
+2026,10,Chapinero,delitos_sexuales,191
+2026,10,Chapinero,extorsion,80
+2026,10,Chapinero,homicidio,8
+2026,10,Chapinero,hurto_automotores,48
+2026,10,Chapinero,hurto_comercio,790
+2026,10,Chapinero,hurto_financieras,0
+2026,10,Chapinero,hurto_motos,85
+2026,10,Chapinero,hurto_personas,7141
+2026,10,Chapinero,hurto_residencias,302
+2026,10,Chapinero,lesiones,495
+2026,10,Chapinero,secuestro,6
+2026,10,Chapinero,violencia_intrafamiliar,880
+2026,10,Ciudad Bolívar,delitos_sexuales,661
+2026,10,Ciudad Bolívar,extorsion,103
+2026,10,Ciudad Bolívar,homicidio,162
+2026,10,Ciudad Bolívar,hurto_automotores,199
+2026,10,Ciudad Bolívar,hurto_comercio,192
+2026,10,Ciudad Bolívar,hurto_financieras,0
+2026,10,Ciudad Bolívar,hurto_motos,349
+2026,10,Ciudad Bolívar,hurto_personas,3362
+2026,10,Ciudad Bolívar,hurto_residencias,254
+2026,10,Ciudad Bolívar,lesiones,1727
+2026,10,Ciudad Bolívar,secuestro,1
+2026,10,Ciudad Bolívar,violencia_intrafamiliar,4714
+2026,10,Engativá,delitos_sexuales,601
+2026,10,Engativá,extorsion,165
+2026,10,Engativá,homicidio,49
+2026,10,Engativá,hurto_automotores,286
+2026,10,Engativá,hurto_comercio,633
+2026,10,Engativá,hurto_financieras,1
+2026,10,Engativá,hurto_motos,334
+2026,10,Engativá,hurto_personas,8799
+2026,10,Engativá,hurto_residencias,658
+2026,10,Engativá,lesiones,1615
+2026,10,Engativá,secuestro,0
+2026,10,Engativá,violencia_intrafamiliar,4000
+2026,10,Fontibón,delitos_sexuales,336
+2026,10,Fontibón,extorsion,69
+2026,10,Fontibón,homicidio,25
+2026,10,Fontibón,hurto_automotores,133
+2026,10,Fontibón,hurto_comercio,399
+2026,10,Fontibón,hurto_financieras,0
+2026,10,Fontibón,hurto_motos,276
+2026,10,Fontibón,hurto_personas,5734
+2026,10,Fontibón,hurto_residencias,246
+2026,10,Fontibón,lesiones,720
+2026,10,Fontibón,secuestro,6
+2026,10,Fontibón,violencia_intrafamiliar,2130
+2026,10,Kennedy,delitos_sexuales,626
+2026,10,Kennedy,extorsion,232
+2026,10,Kennedy,homicidio,122
+2026,10,Kennedy,hurto_automotores,457
+2026,10,Kennedy,hurto_comercio,506
+2026,10,Kennedy,hurto_financieras,1
+2026,10,Kennedy,hurto_motos,627
+2026,10,Kennedy,hurto_personas,8122
+2026,10,Kennedy,hurto_residencias,558
+2026,10,Kennedy,lesiones,2162
+2026,10,Kennedy,secuestro,1
+2026,10,Kennedy,violencia_intrafamiliar,4701
+2026,10,Los Mártires,delitos_sexuales,352
+2026,10,Los Mártires,extorsion,62
+2026,10,Los Mártires,homicidio,37
+2026,10,Los Mártires,hurto_automotores,55
+2026,10,Los Mártires,hurto_comercio,274
+2026,10,Los Mártires,hurto_financieras,0
+2026,10,Los Mártires,hurto_motos,104
+2026,10,Los Mártires,hurto_personas,3802
+2026,10,Los Mártires,hurto_residencias,94
+2026,10,Los Mártires,lesiones,561
+2026,10,Los Mártires,secuestro,0
+2026,10,Los Mártires,violencia_intrafamiliar,864
+2026,10,Puente Aranda,delitos_sexuales,516
+2026,10,Puente Aranda,extorsion,114
+2026,10,Puente Aranda,homicidio,24
+2026,10,Puente Aranda,hurto_automotores,208
+2026,10,Puente Aranda,hurto_comercio,493
+2026,10,Puente Aranda,hurto_financieras,0
+2026,10,Puente Aranda,hurto_motos,220
+2026,10,Puente Aranda,hurto_personas,5229
+2026,10,Puente Aranda,hurto_residencias,237
+2026,10,Puente Aranda,lesiones,934
+2026,10,Puente Aranda,secuestro,2
+2026,10,Puente Aranda,violencia_intrafamiliar,2239
+2026,10,Rafael Uribe Uribe,delitos_sexuales,306
+2026,10,Rafael Uribe Uribe,extorsion,65
+2026,10,Rafael Uribe Uribe,homicidio,73
+2026,10,Rafael Uribe Uribe,hurto_automotores,140
+2026,10,Rafael Uribe Uribe,hurto_comercio,178
+2026,10,Rafael Uribe Uribe,hurto_financieras,0
+2026,10,Rafael Uribe Uribe,hurto_motos,272
+2026,10,Rafael Uribe Uribe,hurto_personas,2760
+2026,10,Rafael Uribe Uribe,hurto_residencias,193
+2026,10,Rafael Uribe Uribe,lesiones,830
+2026,10,Rafael Uribe Uribe,secuestro,1
+2026,10,Rafael Uribe Uribe,violencia_intrafamiliar,1919
+2026,10,San Cristóbal,delitos_sexuales,436
+2026,10,San Cristóbal,extorsion,58
+2026,10,San Cristóbal,homicidio,48
+2026,10,San Cristóbal,hurto_automotores,127
+2026,10,San Cristóbal,hurto_comercio,217
+2026,10,San Cristóbal,hurto_financieras,0
+2026,10,San Cristóbal,hurto_motos,208
+2026,10,San Cristóbal,hurto_personas,2558
+2026,10,San Cristóbal,hurto_residencias,226
+2026,10,San Cristóbal,lesiones,1198
+2026,10,San Cristóbal,secuestro,1
+2026,10,San Cristóbal,violencia_intrafamiliar,2966
+2026,10,Santa Fe,delitos_sexuales,338
+2026,10,Santa Fe,extorsion,225
+2026,10,Santa Fe,homicidio,63
+2026,10,Santa Fe,hurto_automotores,35
+2026,10,Santa Fe,hurto_comercio,248
+2026,10,Santa Fe,hurto_financieras,0
+2026,10,Santa Fe,hurto_motos,104
+2026,10,Santa Fe,hurto_personas,5538
+2026,10,Santa Fe,hurto_residencias,168
+2026,10,Santa Fe,lesiones,770
+2026,10,Santa Fe,secuestro,4
+2026,10,Santa Fe,violencia_intrafamiliar,1670
+2026,10,Sin localización,delitos_sexuales,644
+2026,10,Sin localización,extorsion,1
+2026,10,Sin localización,homicidio,0
+2026,10,Sin localización,hurto_automotores,13
+2026,10,Sin localización,hurto_comercio,113
+2026,10,Sin localización,hurto_financieras,0
+2026,10,Sin localización,hurto_motos,12
+2026,10,Sin localización,hurto_personas,2619
+2026,10,Sin localización,hurto_residencias,174
+2026,10,Sin localización,lesiones,692
+2026,10,Sin localización,secuestro,0
+2026,10,Sin localización,violencia_intrafamiliar,3393
+2026,10,Suba,delitos_sexuales,629
+2026,10,Suba,extorsion,204
+2026,10,Suba,homicidio,58
+2026,10,Suba,hurto_automotores,216
+2026,10,Suba,hurto_comercio,862
+2026,10,Suba,hurto_financieras,0
+2026,10,Suba,hurto_motos,275
+2026,10,Suba,hurto_personas,9143
+2026,10,Suba,hurto_residencias,778
+2026,10,Suba,lesiones,1800
+2026,10,Suba,secuestro,1
+2026,10,Suba,violencia_intrafamiliar,4331
+2026,10,Sumapaz,delitos_sexuales,0
+2026,10,Sumapaz,extorsion,0
+2026,10,Sumapaz,homicidio,0
+2026,10,Sumapaz,hurto_automotores,0
+2026,10,Sumapaz,hurto_comercio,0
+2026,10,Sumapaz,hurto_financieras,0
+2026,10,Sumapaz,hurto_motos,0
+2026,10,Sumapaz,hurto_personas,0
+2026,10,Sumapaz,hurto_residencias,0
+2026,10,Sumapaz,lesiones,0
+2026,10,Sumapaz,secuestro,0
+2026,10,Sumapaz,violencia_intrafamiliar,0
+2026,10,Teusaquillo,delitos_sexuales,260
+2026,10,Teusaquillo,extorsion,79
+2026,10,Teusaquillo,homicidio,5
+2026,10,Teusaquillo,hurto_automotores,102
+2026,10,Teusaquillo,hurto_comercio,418
+2026,10,Teusaquillo,hurto_financieras,0
+2026,10,Teusaquillo,hurto_motos,94
+2026,10,Teusaquillo,hurto_personas,6698
+2026,10,Teusaquillo,hurto_residencias,272
+2026,10,Teusaquillo,lesiones,485
+2026,10,Teusaquillo,secuestro,1
+2026,10,Teusaquillo,violencia_intrafamiliar,959
+2026,10,Tunjuelito,delitos_sexuales,261
+2026,10,Tunjuelito,extorsion,19
+2026,10,Tunjuelito,homicidio,18
+2026,10,Tunjuelito,hurto_automotores,83
+2026,10,Tunjuelito,hurto_comercio,120
+2026,10,Tunjuelito,hurto_financieras,0
+2026,10,Tunjuelito,hurto_motos,78
+2026,10,Tunjuelito,hurto_personas,1745
+2026,10,Tunjuelito,hurto_residencias,96
+2026,10,Tunjuelito,lesiones,465
+2026,10,Tunjuelito,secuestro,0
+2026,10,Tunjuelito,violencia_intrafamiliar,840
+2026,10,Usaquén,delitos_sexuales,280
+2026,10,Usaquén,extorsion,163
+2026,10,Usaquén,homicidio,40
+2026,10,Usaquén,hurto_automotores,86
+2026,10,Usaquén,hurto_comercio,795
+2026,10,Usaquén,hurto_financieras,0
+2026,10,Usaquén,hurto_motos,126
+2026,10,Usaquén,hurto_personas,6145
+2026,10,Usaquén,hurto_residencias,448
+2026,10,Usaquén,lesiones,768
+2026,10,Usaquén,secuestro,0
+2026,10,Usaquén,violencia_intrafamiliar,1524
+2026,10,Usme,delitos_sexuales,368
+2026,10,Usme,extorsion,60
+2026,10,Usme,homicidio,63
+2026,10,Usme,hurto_automotores,82
+2026,10,Usme,hurto_comercio,159
+2026,10,Usme,hurto_financieras,0
+2026,10,Usme,hurto_motos,184
+2026,10,Usme,hurto_personas,1757
+2026,10,Usme,hurto_residencias,177
+2026,10,Usme,lesiones,1006
+2026,10,Usme,secuestro,1
+2026,10,Usme,violencia_intrafamiliar,2219

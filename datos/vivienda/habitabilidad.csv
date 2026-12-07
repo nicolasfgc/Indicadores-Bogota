@@ -1,0 +1,970 @@
+periodo,serie,valor
+2011,arriendo_ingreso|Arrendatarios|Decil 1,40.75471698
+2011,arriendo_ingreso|Arrendatarios|Decil 10,11.0619469
+2011,arriendo_ingreso|Arrendatarios|Decil 2,27.14747868
+2011,arriendo_ingreso|Arrendatarios|Decil 3,25.36011361
+2011,arriendo_ingreso|Arrendatarios|Decil 4,22.04724409
+2011,arriendo_ingreso|Arrendatarios|Decil 5,19.28702305
+2011,arriendo_ingreso|Arrendatarios|Decil 6,15.63314226
+2011,arriendo_ingreso|Arrendatarios|Decil 7,15.84984359
+2011,arriendo_ingreso|Arrendatarios|Decil 8,12.94386676
+2011,arriendo_ingreso|Arrendatarios|Decil 9,12.40601597
+2011,arriendo_ingreso|Arrendatarios|Total,22.2392638
+2011,arriendo_ingreso|Están pagando por la vivienda|Decil 1,69.29577465
+2011,arriendo_ingreso|Están pagando por la vivienda|Decil 10,11.16751269
+2011,arriendo_ingreso|Están pagando por la vivienda|Decil 2,39.54002654
+2011,arriendo_ingreso|Están pagando por la vivienda|Decil 3,30.76923077
+2011,arriendo_ingreso|Están pagando por la vivienda|Decil 4,23.89295954
+2011,arriendo_ingreso|Están pagando por la vivienda|Decil 5,19.12249017
+2011,arriendo_ingreso|Están pagando por la vivienda|Decil 6,16.79546014
+2011,arriendo_ingreso|Están pagando por la vivienda|Decil 7,15.83333333
+2011,arriendo_ingreso|Están pagando por la vivienda|Decil 8,12.70567308
+2011,arriendo_ingreso|Están pagando por la vivienda|Decil 9,11.22538293
+2011,arriendo_ingreso|Están pagando por la vivienda|Total,14.13427562
+2011,precio_ingreso|No VIS|Decil 1,0.03930987
+2011,precio_ingreso|No VIS|Decil 10,0.80459149
+2011,precio_ingreso|No VIS|Decil 2,0.06557035
+2011,precio_ingreso|No VIS|Decil 3,0.08773963
+2011,precio_ingreso|No VIS|Decil 4,0.11303442
+2011,precio_ingreso|No VIS|Decil 5,0.13844047
+2011,precio_ingreso|No VIS|Decil 6,0.17079769
+2011,precio_ingreso|No VIS|Decil 7,0.21338585
+2011,precio_ingreso|No VIS|Decil 8,0.2750445
+2011,precio_ingreso|No VIS|Decil 9,0.39458208
+2011,precio_ingreso|No VIS|Total,0.11606054
+2011,precio_ingreso|Total|Decil 1,0.05296515
+2011,precio_ingreso|Total|Decil 10,1.08408679
+2011,precio_ingreso|Total|Decil 2,0.08834788
+2011,precio_ingreso|Total|Decil 3,0.11821823
+2011,precio_ingreso|Total|Decil 4,0.1522998
+2011,precio_ingreso|Total|Decil 5,0.18653128
+2011,precio_ingreso|Total|Decil 6,0.2301286
+2011,precio_ingreso|Total|Decil 7,0.28751085
+2011,precio_ingreso|Total|Decil 8,0.37058819
+2011,precio_ingreso|Total|Decil 9,0.53165019
+2011,precio_ingreso|Total|Total,0.15637712
+2011,precio_ingreso|VIP|Decil 1,0.16683218
+2011,precio_ingreso|VIP|Decil 10,3.41470839
+2011,precio_ingreso|VIP|Decil 2,0.27828237
+2011,precio_ingreso|VIP|Decil 3,0.37236942
+2011,precio_ingreso|VIP|Decil 4,0.4797212
+2011,precio_ingreso|VIP|Decil 5,0.58754515
+2011,precio_ingreso|VIP|Decil 6,0.72487007
+2011,precio_ingreso|VIP|Decil 7,0.90561542
+2011,precio_ingreso|VIP|Decil 8,1.16729641
+2011,precio_ingreso|VIP|Decil 9,1.67461719
+2011,precio_ingreso|VIP|Total,0.49256413
+2011,precio_ingreso|VIS|Decil 1,0.10018655
+2011,precio_ingreso|VIS|Decil 10,2.05061071
+2011,precio_ingreso|VIS|Decil 2,0.16711494
+2011,precio_ingreso|VIS|Decil 3,0.22361638
+2011,precio_ingreso|VIS|Decil 4,0.28808358
+2011,precio_ingreso|VIS|Decil 5,0.35283434
+2011,precio_ingreso|VIS|Decil 6,0.4353011
+2011,precio_ingreso|VIS|Decil 7,0.54384283
+2011,precio_ingreso|VIS|Decil 8,0.70098827
+2011,precio_ingreso|VIS|Decil 9,1.00564603
+2011,precio_ingreso|VIS|Total,0.29579606
+2012,arriendo_ingreso|Arrendatarios|Decil 1,48
+2012,arriendo_ingreso|Arrendatarios|Decil 10,10
+2012,arriendo_ingreso|Arrendatarios|Decil 2,32.78688525
+2012,arriendo_ingreso|Arrendatarios|Decil 3,25
+2012,arriendo_ingreso|Arrendatarios|Decil 4,23.07692308
+2012,arriendo_ingreso|Arrendatarios|Decil 5,18.93341748
+2012,arriendo_ingreso|Arrendatarios|Decil 6,17.45155909
+2012,arriendo_ingreso|Arrendatarios|Decil 7,16.10169492
+2012,arriendo_ingreso|Arrendatarios|Decil 8,14.78901012
+2012,arriendo_ingreso|Arrendatarios|Decil 9,11.76470588
+2012,arriendo_ingreso|Arrendatarios|Total,22.17185652
+2012,arriendo_ingreso|Están pagando por la vivienda|Decil 1,85.71428571
+2012,arriendo_ingreso|Están pagando por la vivienda|Decil 10,11.88118812
+2012,arriendo_ingreso|Están pagando por la vivienda|Decil 2,38.46153846
+2012,arriendo_ingreso|Están pagando por la vivienda|Decil 3,29.07915994
+2012,arriendo_ingreso|Están pagando por la vivienda|Decil 4,22.55639098
+2012,arriendo_ingreso|Están pagando por la vivienda|Decil 5,20.47569804
+2012,arriendo_ingreso|Están pagando por la vivienda|Decil 6,20.37628201
+2012,arriendo_ingreso|Están pagando por la vivienda|Decil 7,16.04758644
+2012,arriendo_ingreso|Están pagando por la vivienda|Decil 8,14.00662252
+2012,arriendo_ingreso|Están pagando por la vivienda|Decil 9,9.44337812
+2012,arriendo_ingreso|Están pagando por la vivienda|Total,15.07537878
+2012,precio_ingreso|No VIS|Decil 1,0.03309637
+2012,precio_ingreso|No VIS|Decil 10,0.63545035
+2012,precio_ingreso|No VIS|Decil 2,0.06056636
+2012,precio_ingreso|No VIS|Decil 3,0.07943129
+2012,precio_ingreso|No VIS|Decil 4,0.10326068
+2012,precio_ingreso|No VIS|Decil 5,0.12585889
+2012,precio_ingreso|No VIS|Decil 6,0.15475202
+2012,precio_ingreso|No VIS|Decil 7,0.18745785
+2012,precio_ingreso|No VIS|Decil 8,0.24169354
+2012,precio_ingreso|No VIS|Decil 9,0.337583
+2012,precio_ingreso|No VIS|Total,0.10747584
+2012,precio_ingreso|Total|Decil 1,0.04176604
+2012,precio_ingreso|Total|Decil 10,0.80190795
+2012,precio_ingreso|Total|Decil 2,0.07643185
+2012,precio_ingreso|Total|Decil 3,0.10023849
+2012,precio_ingreso|Total|Decil 4,0.13031004
+2012,precio_ingreso|Total|Decil 5,0.15882789
+2012,precio_ingreso|Total|Decil 6,0.19528965
+2012,precio_ingreso|Total|Decil 7,0.23656284
+2012,precio_ingreso|Total|Decil 8,0.30500569
+2012,precio_ingreso|Total|Decil 9,0.4260136
+2012,precio_ingreso|Total|Total,0.13562936
+2012,precio_ingreso|VIP|Decil 1,0.1520409
+2012,precio_ingreso|VIP|Decil 10,2.91918526
+2012,precio_ingreso|VIP|Decil 2,0.27823485
+2012,precio_ingreso|VIP|Decil 3,0.36489816
+2012,precio_ingreso|VIP|Decil 4,0.47436761
+2012,precio_ingreso|VIP|Decil 5,0.57818113
+2012,precio_ingreso|VIP|Decil 6,0.71091284
+2012,precio_ingreso|VIP|Decil 7,0.86115965
+2012,precio_ingreso|VIP|Decil 8,1.11031211
+2012,precio_ingreso|VIP|Decil 9,1.55081717
+2012,precio_ingreso|VIP|Total,0.49373153
+2012,precio_ingreso|VIS|Decil 1,0.08516669
+2012,precio_ingreso|VIS|Decil 10,1.63520044
+2012,precio_ingreso|VIS|Decil 2,0.15585504
+2012,precio_ingreso|VIS|Decil 3,0.20440006
+2012,precio_ingreso|VIS|Decil 4,0.26572007
+2012,precio_ingreso|VIS|Decil 5,0.32387189
+2012,precio_ingreso|VIS|Decil 6,0.39822241
+2012,precio_ingreso|VIS|Decil 7,0.48238413
+2012,precio_ingreso|VIS|Decil 8,0.62194849
+2012,precio_ingreso|VIS|Decil 9,0.86870024
+2012,precio_ingreso|VIS|Total,0.2765669
+2013,arriendo_ingreso|Arrendatarios|Decil 1,44
+2013,arriendo_ingreso|Arrendatarios|Decil 10,12.08470805
+2013,arriendo_ingreso|Arrendatarios|Decil 2,31.25
+2013,arriendo_ingreso|Arrendatarios|Decil 3,27.27272727
+2013,arriendo_ingreso|Arrendatarios|Decil 4,22.53521127
+2013,arriendo_ingreso|Arrendatarios|Decil 5,20.23121387
+2013,arriendo_ingreso|Arrendatarios|Decil 6,18.08081649
+2013,arriendo_ingreso|Arrendatarios|Decil 7,15.92885113
+2013,arriendo_ingreso|Arrendatarios|Decil 8,14.18508154
+2013,arriendo_ingreso|Arrendatarios|Decil 9,12.73972603
+2013,arriendo_ingreso|Arrendatarios|Total,23.33333333
+2013,arriendo_ingreso|Están pagando por la vivienda|Decil 1,46.31578947
+2013,arriendo_ingreso|Están pagando por la vivienda|Decil 10,10.99454854
+2013,arriendo_ingreso|Están pagando por la vivienda|Decil 2,32.68355317
+2013,arriendo_ingreso|Están pagando por la vivienda|Decil 3,35.43481471
+2013,arriendo_ingreso|Están pagando por la vivienda|Decil 4,24.66792277
+2013,arriendo_ingreso|Están pagando por la vivienda|Decil 5,27.71428571
+2013,arriendo_ingreso|Están pagando por la vivienda|Decil 6,16.86746988
+2013,arriendo_ingreso|Están pagando por la vivienda|Decil 7,17.19526175
+2013,arriendo_ingreso|Están pagando por la vivienda|Decil 8,17.81882708
+2013,arriendo_ingreso|Están pagando por la vivienda|Decil 9,14
+2013,arriendo_ingreso|Están pagando por la vivienda|Total,17.10149806
+2013,precio_ingreso|No VIS|Decil 1,0.03579719
+2013,precio_ingreso|No VIS|Decil 10,0.62205971
+2013,precio_ingreso|No VIS|Decil 2,0.0572755
+2013,precio_ingreso|No VIS|Decil 3,0.07875382
+2013,precio_ingreso|No VIS|Decil 4,0.10166402
+2013,precio_ingreso|No VIS|Decil 5,0.12385828
+2013,precio_ingreso|No VIS|Decil 6,0.15046812
+2013,precio_ingreso|No VIS|Decil 7,0.18877469
+2013,precio_ingreso|No VIS|Decil 8,0.24731086
+2013,precio_ingreso|No VIS|Decil 9,0.34842599
+2013,precio_ingreso|No VIS|Total,0.10739157
+2013,precio_ingreso|Total|Decil 1,0.0441487
+2013,precio_ingreso|Total|Decil 10,0.76718676
+2013,precio_ingreso|Total|Decil 2,0.07063793
+2013,precio_ingreso|Total|Decil 3,0.09712715
+2013,precio_ingreso|Total|Decil 4,0.12538232
+2013,precio_ingreso|Total|Decil 5,0.15275452
+2013,precio_ingreso|Total|Decil 6,0.18557246
+2013,precio_ingreso|Total|Decil 7,0.23281599
+2013,precio_ingreso|Total|Decil 8,0.30500869
+2013,precio_ingreso|Total|Decil 9,0.42971406
+2013,precio_ingreso|Total|Total,0.13244611
+2013,precio_ingreso|VIP|Decil 1,0.17342366
+2013,precio_ingreso|VIP|Decil 10,3.01364083
+2013,precio_ingreso|VIP|Decil 2,0.27747786
+2013,precio_ingreso|VIP|Decil 3,0.38153206
+2013,precio_ingreso|VIP|Decil 4,0.49252321
+2013,precio_ingreso|VIP|Decil 5,0.60004588
+2013,precio_ingreso|VIP|Decil 6,0.72896036
+2013,precio_ingreso|VIP|Decil 7,0.91454103
+2013,precio_ingreso|VIP|Decil 8,1.19812629
+2013,precio_ingreso|VIP|Decil 9,1.68799034
+2013,precio_ingreso|VIP|Total,0.52027099
+2013,precio_ingreso|VIS|Decil 1,0.09199252
+2013,precio_ingreso|VIS|Decil 10,1.59858475
+2013,precio_ingreso|VIS|Decil 2,0.14718804
+2013,precio_ingreso|VIS|Decil 3,0.20238355
+2013,precio_ingreso|VIS|Decil 4,0.26125877
+2013,precio_ingreso|VIS|Decil 5,0.31829413
+2013,precio_ingreso|VIS|Decil 6,0.38667678
+2013,precio_ingreso|VIS|Decil 7,0.48511798
+2013,precio_ingreso|VIS|Decil 8,0.63554568
+2013,precio_ingreso|VIS|Decil 9,0.8953939
+2013,precio_ingreso|VIS|Total,0.27597757
+2014,arriendo_ingreso|Arrendatarios|Decil 1,46
+2014,arriendo_ingreso|Arrendatarios|Decil 10,12.77777778
+2014,arriendo_ingreso|Arrendatarios|Decil 2,32.58246179
+2014,arriendo_ingreso|Arrendatarios|Decil 3,26.88573562
+2014,arriendo_ingreso|Arrendatarios|Decil 4,22.06642915
+2014,arriendo_ingreso|Arrendatarios|Decil 5,19.85408169
+2014,arriendo_ingreso|Arrendatarios|Decil 6,17.89976134
+2014,arriendo_ingreso|Arrendatarios|Decil 7,16.25037617
+2014,arriendo_ingreso|Arrendatarios|Decil 8,15.32887402
+2014,arriendo_ingreso|Arrendatarios|Decil 9,13.9959432
+2014,arriendo_ingreso|Arrendatarios|Total,22.90455997
+2014,arriendo_ingreso|Están pagando por la vivienda|Decil 1,84.5
+2014,arriendo_ingreso|Están pagando por la vivienda|Decil 10,11.27020785
+2014,arriendo_ingreso|Están pagando por la vivienda|Decil 2,39.64285714
+2014,arriendo_ingreso|Están pagando por la vivienda|Decil 3,35.92629976
+2014,arriendo_ingreso|Están pagando por la vivienda|Decil 4,27.48511223
+2014,arriendo_ingreso|Están pagando por la vivienda|Decil 5,16.66666667
+2014,arriendo_ingreso|Están pagando por la vivienda|Decil 6,16.97032031
+2014,arriendo_ingreso|Están pagando por la vivienda|Decil 7,17.33302519
+2014,arriendo_ingreso|Están pagando por la vivienda|Decil 8,15.31423215
+2014,arriendo_ingreso|Están pagando por la vivienda|Decil 9,15.625
+2014,arriendo_ingreso|Están pagando por la vivienda|Total,18.19354839
+2014,precio_ingreso|No VIS|Decil 1,0.03303719
+2014,precio_ingreso|No VIS|Decil 10,0.59466937
+2014,precio_ingreso|No VIS|Decil 2,0.05475363
+2014,precio_ingreso|No VIS|Decil 3,0.07372799
+2014,precio_ingreso|No VIS|Decil 4,0.09581886
+2014,precio_ingreso|No VIS|Decil 5,0.11980798
+2014,precio_ingreso|No VIS|Decil 6,0.1476542
+2014,precio_ingreso|No VIS|Decil 7,0.18297096
+2014,precio_ingreso|No VIS|Decil 8,0.23707486
+2014,precio_ingreso|No VIS|Decil 9,0.32574667
+2014,precio_ingreso|No VIS|Total,0.10096693
+2014,precio_ingreso|Total|Decil 1,0.04462011
+2014,precio_ingreso|Total|Decil 10,0.8031619
+2014,precio_ingreso|Total|Decil 2,0.07395039
+2014,precio_ingreso|Total|Decil 3,0.0995772
+2014,precio_ingreso|Total|Decil 4,0.12941318
+2014,precio_ingreso|Total|Decil 5,0.16181295
+2014,precio_ingreso|Total|Decil 6,0.19942213
+2014,precio_ingreso|Total|Decil 7,0.24712102
+2014,precio_ingreso|Total|Decil 8,0.32019388
+2014,precio_ingreso|Total|Decil 9,0.43995424
+2014,precio_ingreso|Total|Total,0.13636618
+2014,precio_ingreso|VIP|Decil 1,0.15308225
+2014,precio_ingreso|VIP|Decil 10,2.75548046
+2014,precio_ingreso|VIP|Decil 2,0.25370831
+2014,precio_ingreso|VIP|Decil 3,0.34162855
+2014,precio_ingreso|VIP|Decil 4,0.44398955
+2014,precio_ingreso|VIP|Decil 5,0.55514639
+2014,precio_ingreso|VIP|Decil 6,0.68417559
+2014,precio_ingreso|VIP|Decil 7,0.84782051
+2014,precio_ingreso|VIP|Decil 8,1.09851821
+2014,precio_ingreso|VIP|Decil 9,1.50939096
+2014,precio_ingreso|VIP|Total,0.46784384
+2014,precio_ingreso|VIS|Decil 1,0.08949621
+2014,precio_ingreso|VIS|Decil 10,1.61093181
+2014,precio_ingreso|VIS|Decil 2,0.14832506
+2014,precio_ingreso|VIS|Decil 3,0.19972571
+2014,precio_ingreso|VIS|Decil 4,0.25956885
+2014,precio_ingreso|VIS|Decil 5,0.32455428
+2014,precio_ingreso|VIS|Decil 6,0.3999884
+2014,precio_ingreso|VIS|Decil 7,0.49565985
+2014,precio_ingreso|VIS|Decil 8,0.64222482
+2014,precio_ingreso|VIS|Decil 9,0.88243265
+2014,precio_ingreso|VIS|Total,0.27351474
+2015,arriendo_ingreso|Arrendatarios|Decil 1,53.00349611
+2015,arriendo_ingreso|Arrendatarios|Decil 10,12.50679717
+2015,arriendo_ingreso|Arrendatarios|Decil 2,34.84927688
+2015,arriendo_ingreso|Arrendatarios|Decil 3,27.80956243
+2015,arriendo_ingreso|Arrendatarios|Decil 4,23.93980848
+2015,arriendo_ingreso|Arrendatarios|Decil 5,20.59369202
+2015,arriendo_ingreso|Arrendatarios|Decil 6,20.02579079
+2015,arriendo_ingreso|Arrendatarios|Decil 7,17.55712161
+2015,arriendo_ingreso|Arrendatarios|Decil 8,14.44390948
+2015,arriendo_ingreso|Arrendatarios|Decil 9,13.33333333
+2015,arriendo_ingreso|Arrendatarios|Total,23.42225114
+2015,arriendo_ingreso|Están pagando por la vivienda|Decil 1,79.3611603
+2015,arriendo_ingreso|Están pagando por la vivienda|Decil 10,13.33333333
+2015,arriendo_ingreso|Están pagando por la vivienda|Decil 2,30.34351145
+2015,arriendo_ingreso|Están pagando por la vivienda|Decil 3,26.92307692
+2015,arriendo_ingreso|Están pagando por la vivienda|Decil 4,23.83627882
+2015,arriendo_ingreso|Están pagando por la vivienda|Decil 5,25
+2015,arriendo_ingreso|Están pagando por la vivienda|Decil 6,17.96945193
+2015,arriendo_ingreso|Están pagando por la vivienda|Decil 7,14.70047777
+2015,arriendo_ingreso|Están pagando por la vivienda|Decil 8,14.24359394
+2015,arriendo_ingreso|Están pagando por la vivienda|Decil 9,13.51127595
+2015,arriendo_ingreso|Están pagando por la vivienda|Total,16.60593031
+2015,precio_ingreso|No VIS|Decil 1,0.02930378
+2015,precio_ingreso|No VIS|Decil 10,0.57126808
+2015,precio_ingreso|No VIS|Decil 2,0.05348299
+2015,precio_ingreso|No VIS|Decil 3,0.07148979
+2015,precio_ingreso|No VIS|Decil 4,0.09083131
+2015,precio_ingreso|No VIS|Decil 5,0.11162352
+2015,precio_ingreso|No VIS|Decil 6,0.13650584
+2015,precio_ingreso|No VIS|Decil 7,0.16985414
+2015,precio_ingreso|No VIS|Decil 8,0.21506685
+2015,precio_ingreso|No VIS|Decil 9,0.30287459
+2015,precio_ingreso|No VIS|Total,0.09549092
+2015,precio_ingreso|Total|Decil 1,0.03657609
+2015,precio_ingreso|Total|Decil 10,0.71303936
+2015,precio_ingreso|Total|Decil 2,0.06675584
+2015,precio_ingreso|Total|Decil 3,0.08923138
+2015,precio_ingreso|Total|Decil 4,0.11337287
+2015,precio_ingreso|Total|Decil 5,0.13932507
+2015,precio_ingreso|Total|Decil 6,0.17038242
+2015,precio_ingreso|Total|Decil 7,0.21200675
+2015,precio_ingreso|Total|Decil 8,0.26843987
+2015,precio_ingreso|Total|Decil 9,0.37803881
+2015,precio_ingreso|Total|Total,0.11918885
+2015,precio_ingreso|VIP|Decil 1,0.117604
+2015,precio_ingreso|VIP|Decil 10,2.292653
+2015,precio_ingreso|VIP|Decil 2,0.21464169
+2015,precio_ingreso|VIP|Decil 3,0.28690784
+2015,precio_ingreso|VIP|Decil 4,0.36453058
+2015,precio_ingreso|VIP|Decil 5,0.44797534
+2015,precio_ingreso|VIP|Decil 6,0.54783477
+2015,precio_ingreso|VIP|Decil 7,0.68167052
+2015,precio_ingreso|VIP|Decil 8,0.86312131
+2015,precio_ingreso|VIP|Decil 9,1.2155175
+2015,precio_ingreso|VIP|Total,0.38323085
+2015,precio_ingreso|VIS|Decil 1,0.08252934
+2015,precio_ingreso|VIS|Decil 10,1.6088836
+2015,precio_ingreso|VIS|Decil 2,0.15062615
+2015,precio_ingreso|VIS|Decil 3,0.20133937
+2015,precio_ingreso|VIS|Decil 4,0.25581162
+2015,precio_ingreso|VIS|Decil 5,0.3143695
+2015,precio_ingreso|VIS|Decil 6,0.38444648
+2015,precio_ingreso|VIS|Decil 7,0.47836656
+2015,precio_ingreso|VIS|Decil 8,0.60570078
+2015,precio_ingreso|VIS|Decil 9,0.85299701
+2015,precio_ingreso|VIS|Total,0.26893465
+2016,arriendo_ingreso|Arrendatarios|Decil 1,54.54545455
+2016,arriendo_ingreso|Arrendatarios|Decil 10,11.94226176
+2016,arriendo_ingreso|Arrendatarios|Decil 2,33.33333333
+2016,arriendo_ingreso|Arrendatarios|Decil 3,29.16666667
+2016,arriendo_ingreso|Arrendatarios|Decil 4,25.45307805
+2016,arriendo_ingreso|Arrendatarios|Decil 5,20.9242886
+2016,arriendo_ingreso|Arrendatarios|Decil 6,19.49982656
+2016,arriendo_ingreso|Arrendatarios|Decil 7,17.30702665
+2016,arriendo_ingreso|Arrendatarios|Decil 8,16.26256893
+2016,arriendo_ingreso|Arrendatarios|Decil 9,13.96861717
+2016,arriendo_ingreso|Arrendatarios|Total,24.24242424
+2016,arriendo_ingreso|Están pagando por la vivienda|Decil 1,50
+2016,arriendo_ingreso|Están pagando por la vivienda|Decil 10,13.31360947
+2016,arriendo_ingreso|Están pagando por la vivienda|Decil 2,46.025878
+2016,arriendo_ingreso|Están pagando por la vivienda|Decil 3,32
+2016,arriendo_ingreso|Están pagando por la vivienda|Decil 4,28.10333701
+2016,arriendo_ingreso|Están pagando por la vivienda|Decil 5,25.65012815
+2016,arriendo_ingreso|Están pagando por la vivienda|Decil 6,20.99884506
+2016,arriendo_ingreso|Están pagando por la vivienda|Decil 7,17.30068886
+2016,arriendo_ingreso|Están pagando por la vivienda|Decil 8,13.48025311
+2016,arriendo_ingreso|Están pagando por la vivienda|Decil 9,15.2866242
+2016,arriendo_ingreso|Están pagando por la vivienda|Total,17.36571718
+2016,precio_ingreso|No VIS|Decil 1,0.03571326
+2016,precio_ingreso|No VIS|Decil 10,0.62528502
+2016,precio_ingreso|No VIS|Decil 2,0.05843988
+2016,precio_ingreso|No VIS|Decil 3,0.07791983
+2016,precio_ingreso|No VIS|Decil 4,0.10204376
+2016,precio_ingreso|No VIS|Decil 5,0.1241298
+2016,precio_ingreso|No VIS|Decil 6,0.14984717
+2016,precio_ingreso|No VIS|Decil 7,0.187592
+2016,precio_ingreso|No VIS|Decil 8,0.23956803
+2016,precio_ingreso|No VIS|Decil 9,0.32539539
+2016,precio_ingreso|No VIS|Total,0.10713977
+2016,precio_ingreso|Total|Decil 1,0.04828013
+2016,precio_ingreso|Total|Decil 10,0.845312
+2016,precio_ingreso|Total|Decil 2,0.07900386
+2016,precio_ingreso|Total|Decil 3,0.10533848
+2016,precio_ingreso|Total|Decil 4,0.13795119
+2016,precio_ingreso|Total|Decil 5,0.16780893
+2016,precio_ingreso|Total|Decil 6,0.20257579
+2016,precio_ingreso|Total|Decil 7,0.25360238
+2016,precio_ingreso|Total|Decil 8,0.32386788
+2016,precio_ingreso|Total|Decil 9,0.4398964
+2016,precio_ingreso|Total|Total,0.1448404
+2016,precio_ingreso|VIP|Decil 1,0.14352471
+2016,precio_ingreso|VIP|Decil 10,2.51290028
+2016,precio_ingreso|VIP|Decil 2,0.23485862
+2016,precio_ingreso|VIP|Decil 3,0.31314483
+2016,precio_ingreso|VIP|Decil 4,0.41009425
+2016,precio_ingreso|VIP|Decil 5,0.49885381
+2016,precio_ingreso|VIP|Decil 6,0.60220695
+2016,precio_ingreso|VIP|Decil 7,0.75389618
+2016,precio_ingreso|VIP|Decil 8,0.96277787
+2016,precio_ingreso|VIP|Decil 9,1.30770151
+2016,precio_ingreso|VIP|Total,0.43057414
+2016,precio_ingreso|VIS|Decil 1,0.08034306
+2016,precio_ingreso|VIS|Decil 10,1.40668529
+2016,precio_ingreso|VIS|Decil 2,0.13147047
+2016,precio_ingreso|VIS|Decil 3,0.17529395
+2016,precio_ingreso|VIS|Decil 4,0.22956484
+2016,precio_ingreso|VIS|Decil 5,0.27925116
+2016,precio_ingreso|VIS|Decil 6,0.33710676
+2016,precio_ingreso|VIS|Decil 7,0.4220202
+2016,precio_ingreso|VIS|Decil 8,0.53894915
+2016,precio_ingreso|VIS|Decil 9,0.73203242
+2016,precio_ingreso|VIS|Total,0.24102919
+2016,rezago|Alto,26.57795128
+2016,rezago|Bajo,19.19153707
+2016,rezago|Medio,3.19966684
+2016,rezago|Medio Alto,30.37527075
+2016,rezago|Medio Bajo,20.65557406
+2017,arriendo_ingreso|Arrendatarios|Decil 1,60
+2017,arriendo_ingreso|Arrendatarios|Decil 10,13.00277393
+2017,arriendo_ingreso|Arrendatarios|Decil 2,38.88888889
+2017,arriendo_ingreso|Arrendatarios|Decil 3,31.66666667
+2017,arriendo_ingreso|Arrendatarios|Decil 4,26.09024616
+2017,arriendo_ingreso|Arrendatarios|Decil 5,23.56020942
+2017,arriendo_ingreso|Arrendatarios|Decil 6,21.83406114
+2017,arriendo_ingreso|Arrendatarios|Decil 7,18.91956211
+2017,arriendo_ingreso|Arrendatarios|Decil 8,16.51388267
+2017,arriendo_ingreso|Arrendatarios|Decil 9,15.87301587
+2017,arriendo_ingreso|Arrendatarios|Total,26.63772691
+2017,arriendo_ingreso|Están pagando por la vivienda|Decil 1,57.40740741
+2017,arriendo_ingreso|Están pagando por la vivienda|Decil 10,12.52326831
+2017,arriendo_ingreso|Están pagando por la vivienda|Decil 2,48.88888889
+2017,arriendo_ingreso|Están pagando por la vivienda|Decil 3,38.13559322
+2017,arriendo_ingreso|Están pagando por la vivienda|Decil 4,31.14075852
+2017,arriendo_ingreso|Están pagando por la vivienda|Decil 5,23.68421053
+2017,arriendo_ingreso|Están pagando por la vivienda|Decil 6,21.74678593
+2017,arriendo_ingreso|Están pagando por la vivienda|Decil 7,16.14359235
+2017,arriendo_ingreso|Están pagando por la vivienda|Decil 8,19.44444444
+2017,arriendo_ingreso|Están pagando por la vivienda|Decil 9,13.1825525
+2017,arriendo_ingreso|Están pagando por la vivienda|Total,18.91217476
+2017,precio_ingreso|No VIS|Decil 1,0.0315221
+2017,precio_ingreso|No VIS|Decil 10,0.60606498
+2017,precio_ingreso|No VIS|Decil 2,0.05673979
+2017,precio_ingreso|No VIS|Decil 3,0.07565305
+2017,precio_ingreso|No VIS|Decil 4,0.0966556
+2017,precio_ingreso|No VIS|Decil 5,0.12041444
+2017,precio_ingreso|No VIS|Decil 6,0.14437123
+2017,precio_ingreso|No VIS|Decil 7,0.17660784
+2017,precio_ingreso|No VIS|Decil 8,0.22905894
+2017,precio_ingreso|No VIS|Decil 9,0.3177428
+2017,precio_ingreso|No VIS|Total,0.10650268
+2017,precio_ingreso|Total|Decil 1,0.03925146
+2017,precio_ingreso|Total|Decil 10,0.75467482
+2017,precio_ingreso|Total|Decil 2,0.07065264
+2017,precio_ingreso|Total|Decil 3,0.09420351
+2017,precio_ingreso|Total|Decil 4,0.12035598
+2017,precio_ingreso|Total|Decil 5,0.14994059
+2017,precio_ingreso|Total|Decil 6,0.17977171
+2017,precio_ingreso|Total|Decil 7,0.21991287
+2017,precio_ingreso|Total|Decil 8,0.28522522
+2017,precio_ingreso|Total|Decil 9,0.39565476
+2017,precio_ingreso|Total|Total,0.13261761
+2017,precio_ingreso|VIP|Decil 1,0.12741263
+2017,precio_ingreso|VIP|Decil 10,2.44972021
+2017,precio_ingreso|VIP|Decil 2,0.22934274
+2017,precio_ingreso|VIP|Decil 3,0.30579032
+2017,precio_ingreso|VIP|Decil 4,0.39068281
+2017,precio_ingreso|VIP|Decil 5,0.48671626
+2017,precio_ingreso|VIP|Decil 6,0.58354986
+2017,precio_ingreso|VIP|Decil 7,0.71385051
+2017,precio_ingreso|VIP|Decil 8,0.92585833
+2017,precio_ingreso|VIP|Decil 9,1.28431933
+2017,precio_ingreso|VIP|Total,0.43048481
+2017,precio_ingreso|VIS|Decil 1,0.06863471
+2017,precio_ingreso|VIS|Decil 10,1.31961664
+2017,precio_ingreso|VIS|Decil 2,0.12354247
+2017,precio_ingreso|VIS|Decil 3,0.1647233
+2017,precio_ingreso|VIS|Decil 4,0.21045323
+2017,precio_ingreso|VIS|Decil 5,0.26218458
+2017,precio_ingreso|VIS|Decil 6,0.31434696
+2017,precio_ingreso|VIS|Decil 7,0.38453739
+2017,precio_ingreso|VIS|Decil 8,0.49874188
+2017,precio_ingreso|VIS|Decil 9,0.69183785
+2017,precio_ingreso|VIS|Total,0.2318938
+2017,rezago|Alto,26.19075723
+2017,rezago|Bajo,19.37816184
+2017,rezago|Medio,3.11654211
+2017,rezago|Medio Alto,30.31184058
+2017,rezago|Medio Bajo,21.00269824
+2018,arriendo_ingreso|Arrendatarios|Decil 1,58.18181818
+2018,arriendo_ingreso|Arrendatarios|Decil 10,13.62683438
+2018,arriendo_ingreso|Arrendatarios|Decil 2,36.97183099
+2018,arriendo_ingreso|Arrendatarios|Decil 3,31.23287671
+2018,arriendo_ingreso|Arrendatarios|Decil 4,26.59793814
+2018,arriendo_ingreso|Arrendatarios|Decil 5,22.52252252
+2018,arriendo_ingreso|Arrendatarios|Decil 6,20.83333333
+2018,arriendo_ingreso|Arrendatarios|Decil 7,18.3537284
+2018,arriendo_ingreso|Arrendatarios|Decil 8,16.01980643
+2018,arriendo_ingreso|Arrendatarios|Decil 9,15.5625
+2018,arriendo_ingreso|Arrendatarios|Total,25.8407825
+2018,arriendo_ingreso|Están pagando por la vivienda|Decil 1,64.28571429
+2018,arriendo_ingreso|Están pagando por la vivienda|Decil 10,13.77643471
+2018,arriendo_ingreso|Están pagando por la vivienda|Decil 2,55
+2018,arriendo_ingreso|Están pagando por la vivienda|Decil 3,33.33333333
+2018,arriendo_ingreso|Están pagando por la vivienda|Decil 4,37.5
+2018,arriendo_ingreso|Están pagando por la vivienda|Decil 5,30
+2018,arriendo_ingreso|Están pagando por la vivienda|Decil 6,19.7474764
+2018,arriendo_ingreso|Están pagando por la vivienda|Decil 7,16.57458564
+2018,arriendo_ingreso|Están pagando por la vivienda|Decil 8,16.20582113
+2018,arriendo_ingreso|Están pagando por la vivienda|Decil 9,17.58308157
+2018,arriendo_ingreso|Están pagando por la vivienda|Total,20.33898305
+2018,precio_ingreso|No VIS|Decil 1,0.03381157
+2018,precio_ingreso|No VIS|Decil 10,0.58647706
+2018,precio_ingreso|No VIS|Decil 2,0.05819689
+2018,precio_ingreso|No VIS|Decil 3,0.07479529
+2018,precio_ingreso|No VIS|Decil 4,0.09938553
+2018,precio_ingreso|No VIS|Decil 5,0.12282822
+2018,precio_ingreso|No VIS|Decil 6,0.1475414
+2018,precio_ingreso|No VIS|Decil 7,0.18422181
+2018,precio_ingreso|No VIS|Decil 8,0.23408589
+2018,precio_ingreso|No VIS|Decil 9,0.32786978
+2018,precio_ingreso|No VIS|Total,0.10705563
+2018,precio_ingreso|Total|Decil 1,0.04448884
+2018,precio_ingreso|Total|Decil 10,0.77167907
+2018,precio_ingreso|Total|Decil 2,0.07657472
+2018,precio_ingreso|Total|Decil 3,0.0984147
+2018,precio_ingreso|Total|Decil 4,0.13077021
+2018,precio_ingreso|Total|Decil 5,0.16161581
+2018,precio_ingreso|Total|Decil 6,0.1941331
+2018,precio_ingreso|Total|Decil 7,0.24239672
+2018,precio_ingreso|Total|Decil 8,0.30800723
+2018,precio_ingreso|Total|Decil 9,0.43140689
+2018,precio_ingreso|Total|Total,0.14086244
+2018,precio_ingreso|VIP|Decil 1,0.11924719
+2018,precio_ingreso|VIP|Decil 10,2.06839678
+2018,precio_ingreso|VIP|Decil 2,0.20524972
+2018,precio_ingreso|VIP|Decil 3,0.26378925
+2018,precio_ingreso|VIP|Decil 4,0.35051448
+2018,precio_ingreso|VIP|Decil 5,0.43319253
+2018,precio_ingreso|VIP|Decil 6,0.52035139
+2018,precio_ingreso|VIP|Decil 7,0.64971646
+2018,precio_ingreso|VIP|Decil 8,0.82557788
+2018,precio_ingreso|VIP|Decil 9,1.15633643
+2018,precio_ingreso|VIP|Total,0.37756552
+2018,precio_ingreso|VIS|Decil 1,0.06613688
+2018,precio_ingreso|VIS|Decil 10,1.14717419
+2018,precio_ingreso|VIS|Decil 2,0.11383559
+2018,precio_ingreso|VIS|Decil 3,0.14630279
+2018,precio_ingreso|VIS|Decil 4,0.19440234
+2018,precio_ingreso|VIS|Decil 5,0.24025724
+2018,precio_ingreso|VIS|Decil 6,0.28859728
+2018,precio_ingreso|VIS|Decil 7,0.36034573
+2018,precio_ingreso|VIS|Decil 8,0.45788199
+2018,precio_ingreso|VIS|Decil 9,0.64132729
+2018,precio_ingreso|VIS|Total,0.20940539
+2018,rezago|Alto,25.40168161
+2018,rezago|Bajo,10.11263241
+2018,rezago|Medio,17.51355196
+2018,rezago|Medio Alto,19.12378388
+2018,rezago|Medio Bajo,27.84835014
+2019,arriendo_ingreso|Arrendatarios|Decil 1,63.63636364
+2019,arriendo_ingreso|Arrendatarios|Decil 10,14.07349492
+2019,arriendo_ingreso|Arrendatarios|Decil 2,40
+2019,arriendo_ingreso|Arrendatarios|Decil 3,31.53846154
+2019,arriendo_ingreso|Arrendatarios|Decil 4,26.47058824
+2019,arriendo_ingreso|Arrendatarios|Decil 5,24.14872135
+2019,arriendo_ingreso|Arrendatarios|Decil 6,21.5687797
+2019,arriendo_ingreso|Arrendatarios|Decil 7,18.89495779
+2019,arriendo_ingreso|Arrendatarios|Decil 8,17.02045437
+2019,arriendo_ingreso|Arrendatarios|Decil 9,15.51724138
+2019,arriendo_ingreso|Arrendatarios|Total,27.36678942
+2019,arriendo_ingreso|Están pagando por la vivienda|Decil 1,97.84615385
+2019,arriendo_ingreso|Están pagando por la vivienda|Decil 10,14.03369893
+2019,arriendo_ingreso|Están pagando por la vivienda|Decil 2,42.05607477
+2019,arriendo_ingreso|Están pagando por la vivienda|Decil 3,36.16778234
+2019,arriendo_ingreso|Están pagando por la vivienda|Decil 4,29.41176471
+2019,arriendo_ingreso|Están pagando por la vivienda|Decil 5,32.03927585
+2019,arriendo_ingreso|Están pagando por la vivienda|Decil 6,27.51738181
+2019,arriendo_ingreso|Están pagando por la vivienda|Decil 7,24.41201472
+2019,arriendo_ingreso|Están pagando por la vivienda|Decil 8,17.07317073
+2019,arriendo_ingreso|Están pagando por la vivienda|Decil 9,16
+2019,arriendo_ingreso|Están pagando por la vivienda|Total,24
+2019,precio_ingreso|No VIS|Decil 1,0.03105887
+2019,precio_ingreso|No VIS|Decil 10,0.60188316
+2019,precio_ingreso|No VIS|Decil 2,0.05647066
+2019,precio_ingreso|No VIS|Decil 3,0.07341186
+2019,precio_ingreso|No VIS|Decil 4,0.09600013
+2019,precio_ingreso|No VIS|Decil 5,0.11692268
+2019,precio_ingreso|No VIS|Decil 6,0.14399918
+2019,precio_ingreso|No VIS|Decil 7,0.17931979
+2019,precio_ingreso|No VIS|Decil 8,0.23224682
+2019,precio_ingreso|No VIS|Decil 9,0.32752985
+2019,precio_ingreso|No VIS|Total,0.10317371
+2019,precio_ingreso|Total|Decil 1,0.04053402
+2019,precio_ingreso|Total|Decil 10,0.7855002
+2019,precio_ingreso|Total|Decil 2,0.07369822
+2019,precio_ingreso|Total|Decil 3,0.09580769
+2019,precio_ingreso|Total|Decil 4,0.12528697
+2019,precio_ingreso|Total|Decil 5,0.15259239
+2019,precio_ingreso|Total|Decil 6,0.18792914
+2019,precio_ingreso|Total|Decil 7,0.23402504
+2019,precio_ingreso|Total|Decil 8,0.30309857
+2019,precio_ingreso|Total|Decil 9,0.42744968
+2019,precio_ingreso|Total|Total,0.13464901
+2019,precio_ingreso|VIP|Decil 1,0.09272967
+2019,precio_ingreso|VIP|Decil 10,1.79698854
+2019,precio_ingreso|VIP|Decil 2,0.16859939
+2019,precio_ingreso|VIP|Decil 3,0.21917921
+2019,precio_ingreso|VIP|Decil 4,0.28661897
+2019,precio_ingreso|VIP|Decil 5,0.34908555
+2019,precio_ingreso|VIP|Decil 6,0.42992542
+2019,precio_ingreso|VIP|Decil 7,0.535379
+2019,precio_ingreso|VIP|Decil 8,0.6933985
+2019,precio_ingreso|VIP|Decil 9,0.97787649
+2019,precio_ingreso|VIP|Total,0.30803649
+2019,precio_ingreso|VIS|Decil 1,0.05130326
+2019,precio_ingreso|VIS|Decil 10,0.99419499
+2019,precio_ingreso|VIS|Decil 2,0.09327865
+2019,precio_ingreso|VIS|Decil 3,0.12126225
+2019,precio_ingreso|VIS|Decil 4,0.15857371
+2019,precio_ingreso|VIS|Decil 5,0.19313373
+2019,precio_ingreso|VIS|Decil 6,0.23785889
+2019,precio_ingreso|VIS|Decil 7,0.29620173
+2019,precio_ingreso|VIS|Decil 8,0.383627
+2019,precio_ingreso|VIS|Decil 9,0.54101619
+2019,precio_ingreso|VIS|Total,0.17042309
+2019,rezago|Alto,25.50150361
+2019,rezago|Bajo,10.25281049
+2019,rezago|Medio,17.72935828
+2019,rezago|Medio Alto,19.18476775
+2019,rezago|Medio Bajo,27.33155988
+2020,arriendo_ingreso|Arrendatarios|Decil 1,120
+2020,arriendo_ingreso|Arrendatarios|Decil 10,14.12952061
+2020,arriendo_ingreso|Arrendatarios|Decil 2,46.12280196
+2020,arriendo_ingreso|Arrendatarios|Decil 3,39.88625032
+2020,arriendo_ingreso|Arrendatarios|Decil 4,34.98542274
+2020,arriendo_ingreso|Arrendatarios|Decil 5,29.9968476
+2020,arriendo_ingreso|Arrendatarios|Decil 6,24.22107233
+2020,arriendo_ingreso|Arrendatarios|Decil 7,21.09512407
+2020,arriendo_ingreso|Arrendatarios|Decil 8,18.80625084
+2020,arriendo_ingreso|Arrendatarios|Decil 9,16.61538462
+2020,arriendo_ingreso|Arrendatarios|Total,33.19052557
+2020,arriendo_ingreso|Están pagando por la vivienda|Decil 1,318.18181818
+2020,arriendo_ingreso|Están pagando por la vivienda|Decil 10,14.16666667
+2020,arriendo_ingreso|Están pagando por la vivienda|Decil 2,43.95604396
+2020,arriendo_ingreso|Están pagando por la vivienda|Decil 3,41.95804196
+2020,arriendo_ingreso|Están pagando por la vivienda|Decil 4,38.79932711
+2020,arriendo_ingreso|Están pagando por la vivienda|Decil 5,25
+2020,arriendo_ingreso|Están pagando por la vivienda|Decil 6,25.28188689
+2020,arriendo_ingreso|Están pagando por la vivienda|Decil 7,18.74737327
+2020,arriendo_ingreso|Están pagando por la vivienda|Decil 8,17.86693625
+2020,arriendo_ingreso|Están pagando por la vivienda|Decil 9,18.96865884
+2020,arriendo_ingreso|Están pagando por la vivienda|Total,22.22814149
+2020,precio_ingreso|No VIS|Decil 1,0.01540794
+2020,precio_ingreso|No VIS|Decil 10,0.57874892
+2020,precio_ingreso|No VIS|Decil 2,0.0500931
+2020,precio_ingreso|No VIS|Decil 3,0.06491309
+2020,precio_ingreso|No VIS|Decil 4,0.08274635
+2020,precio_ingreso|No VIS|Decil 5,0.10715955
+2020,precio_ingreso|No VIS|Decil 6,0.13239417
+2020,precio_ingreso|No VIS|Decil 7,0.16473184
+2020,precio_ingreso|No VIS|Decil 8,0.21875473
+2020,precio_ingreso|No VIS|Decil 9,0.31259878
+2020,precio_ingreso|No VIS|Total,0.08830027
+2020,precio_ingreso|Total|Decil 1,0.0200862
+2020,precio_ingreso|Total|Decil 10,0.75447255
+2020,precio_ingreso|Total|Decil 2,0.0653027
+2020,precio_ingreso|Total|Decil 3,0.08462243
+2020,precio_ingreso|Total|Decil 4,0.10787036
+2020,precio_ingreso|Total|Decil 5,0.13969605
+2020,precio_ingreso|Total|Decil 6,0.17259257
+2020,precio_ingreso|Total|Decil 7,0.21474883
+2020,precio_ingreso|Total|Decil 8,0.2851745
+2020,precio_ingreso|Total|Decil 9,0.40751211
+2020,precio_ingreso|Total|Total,0.11511059
+2020,precio_ingreso|VIP|Decil 1,0.02330774
+2020,precio_ingreso|VIP|Decil 10,0.87547911
+2020,precio_ingreso|VIP|Decil 2,0.07577632
+2020,precio_ingreso|VIP|Decil 3,0.09819466
+2020,precio_ingreso|VIP|Decil 4,0.12517121
+2020,precio_ingreso|VIP|Decil 5,0.16210129
+2020,precio_ingreso|VIP|Decil 6,0.20027394
+2020,precio_ingreso|VIP|Decil 7,0.24919145
+2020,precio_ingreso|VIP|Decil 8,0.3309124
+2020,precio_ingreso|VIP|Decil 9,0.4728712
+2020,precio_ingreso|VIP|Total,0.13357267
+2020,precio_ingreso|VIS|Decil 1,0.02383896
+2020,precio_ingreso|VIS|Decil 10,0.89543256
+2020,precio_ingreso|VIS|Decil 2,0.07750337
+2020,precio_ingreso|VIS|Decil 3,0.10043266
+2020,precio_ingreso|VIS|Decil 4,0.12802405
+2020,precio_ingreso|VIS|Decil 5,0.16579582
+2020,precio_ingreso|VIS|Decil 6,0.20483848
+2020,precio_ingreso|VIS|Decil 7,0.25487089
+2020,precio_ingreso|VIS|Decil 8,0.33845438
+2020,precio_ingreso|VIS|Decil 9,0.48364863
+2020,precio_ingreso|VIS|Total,0.13661699
+2020,rezago|Alto,25.49162607
+2020,rezago|Bajo,10.47174409
+2020,rezago|Medio,17.51039087
+2020,rezago|Medio Alto,18.87791138
+2020,rezago|Medio Bajo,27.64832759
+2021,arriendo_ingreso|Arrendatarios|Decil 1,120
+2021,arriendo_ingreso|Arrendatarios|Decil 10,14.12952061
+2021,arriendo_ingreso|Arrendatarios|Decil 2,46.12280196
+2021,arriendo_ingreso|Arrendatarios|Decil 3,39.88625032
+2021,arriendo_ingreso|Arrendatarios|Decil 4,34.98542274
+2021,arriendo_ingreso|Arrendatarios|Decil 5,29.9968476
+2021,arriendo_ingreso|Arrendatarios|Decil 6,24.22107233
+2021,arriendo_ingreso|Arrendatarios|Decil 7,21.09512407
+2021,arriendo_ingreso|Arrendatarios|Decil 8,18.80625084
+2021,arriendo_ingreso|Arrendatarios|Decil 9,16.61538462
+2021,arriendo_ingreso|Arrendatarios|Total,33.19052557
+2021,arriendo_ingreso|Están pagando por la vivienda|Decil 1,200
+2021,arriendo_ingreso|Están pagando por la vivienda|Decil 10,14.50151057
+2021,arriendo_ingreso|Están pagando por la vivienda|Decil 2,77.77777778
+2021,arriendo_ingreso|Están pagando por la vivienda|Decil 3,50
+2021,arriendo_ingreso|Están pagando por la vivienda|Decil 4,34.76585659
+2021,arriendo_ingreso|Están pagando por la vivienda|Decil 5,22.63157895
+2021,arriendo_ingreso|Están pagando por la vivienda|Decil 6,21.55172414
+2021,arriendo_ingreso|Están pagando por la vivienda|Decil 7,22.69819932
+2021,arriendo_ingreso|Están pagando por la vivienda|Decil 8,18.18181818
+2021,arriendo_ingreso|Están pagando por la vivienda|Decil 9,21.63009404
+2021,arriendo_ingreso|Están pagando por la vivienda|Total,23.94731591
+2021,precio_ingreso|No VIS|Decil 1,0.01505581
+2021,precio_ingreso|No VIS|Decil 10,0.51146732
+2021,precio_ingreso|No VIS|Decil 2,0.04476737
+2021,precio_ingreso|No VIS|Decil 3,0.05823802
+2021,precio_ingreso|No VIS|Decil 4,0.07377346
+2021,precio_ingreso|No VIS|Decil 5,0.09464646
+2021,precio_ingreso|No VIS|Decil 6,0.11721592
+2021,precio_ingreso|No VIS|Decil 7,0.14682041
+2021,precio_ingreso|No VIS|Decil 8,0.19213792
+2021,precio_ingreso|No VIS|Decil 9,0.27960787
+2021,precio_ingreso|No VIS|Total,0.07776303
+2021,precio_ingreso|Total|Decil 1,0.01983629
+2021,precio_ingreso|Total|Decil 10,0.67386719
+2021,precio_ingreso|Total|Decil 2,0.0589818
+2021,precio_ingreso|Total|Decil 3,0.07672961
+2021,precio_ingreso|Total|Decil 4,0.09719783
+2021,precio_ingreso|Total|Decil 5,0.12469837
+2021,precio_ingreso|Total|Decil 6,0.15443404
+2021,precio_ingreso|Total|Decil 7,0.19343848
+2021,precio_ingreso|Total|Decil 8,0.2531451
+2021,precio_ingreso|Total|Decil 9,0.36838829
+2021,precio_ingreso|Total|Total,0.10245416
+2021,precio_ingreso|VIP|Decil 1,0.02852415
+2021,precio_ingreso|VIP|Decil 10,0.96900622
+2021,precio_ingreso|VIP|Decil 2,0.08481453
+2021,precio_ingreso|VIP|Decil 3,0.1103355
+2021,precio_ingreso|VIP|Decil 4,0.13976835
+2021,precio_ingreso|VIP|Decil 5,0.17931352
+2021,precio_ingreso|VIP|Decil 6,0.22207275
+2021,precio_ingreso|VIP|Decil 7,0.27816029
+2021,precio_ingreso|VIP|Decil 8,0.36401709
+2021,precio_ingreso|VIP|Decil 9,0.52973427
+2021,precio_ingreso|VIP|Total,0.14732683
+2021,precio_ingreso|VIS|Decil 1,0.02359847
+2021,precio_ingreso|VIS|Decil 10,0.80167389
+2021,precio_ingreso|VIS|Decil 2,0.07016838
+2021,precio_ingreso|VIS|Decil 3,0.09128227
+2021,precio_ingreso|VIS|Decil 4,0.11563253
+2021,precio_ingreso|VIS|Decil 5,0.14834886
+2021,precio_ingreso|VIS|Decil 6,0.18372424
+2021,precio_ingreso|VIS|Decil 7,0.23012632
+2021,precio_ingreso|VIS|Decil 8,0.30115699
+2021,precio_ingreso|VIS|Decil 9,0.43825738
+2021,precio_ingreso|VIS|Total,0.12188577
+2021,rezago|Alto,26.49092748
+2021,rezago|Bajo,10.53993804
+2021,rezago|Medio,16.86819659
+2021,rezago|Medio Alto,18.0995413
+2021,rezago|Medio Bajo,28.0013966
+2023,arriendo_ingreso|Arrendatarios|Decil 1,2.15
+2023,arriendo_ingreso|Arrendatarios|Decil 10,0.18978405
+2023,arriendo_ingreso|Arrendatarios|Decil 2,0.78947368
+2023,arriendo_ingreso|Arrendatarios|Decil 3,0.625
+2023,arriendo_ingreso|Arrendatarios|Decil 4,0.5
+2023,arriendo_ingreso|Arrendatarios|Decil 5,0.38461538
+2023,arriendo_ingreso|Arrendatarios|Decil 6,0.375
+2023,arriendo_ingreso|Arrendatarios|Decil 7,0.3
+2023,arriendo_ingreso|Arrendatarios|Decil 8,0.24677288
+2023,arriendo_ingreso|Arrendatarios|Decil 9,0.22220165
+2023,arriendo_ingreso|Arrendatarios|Total,0.37396884
+2023,arriendo_ingreso|Están pagando por la vivienda|Decil 1,2
+2023,arriendo_ingreso|Están pagando por la vivienda|Decil 10,0.14433291
+2023,arriendo_ingreso|Están pagando por la vivienda|Decil 2,0.73059361
+2023,arriendo_ingreso|Están pagando por la vivienda|Decil 3,0.5
+2023,arriendo_ingreso|Están pagando por la vivienda|Decil 4,0.37698413
+2023,arriendo_ingreso|Están pagando por la vivienda|Decil 5,0.36153846
+2023,arriendo_ingreso|Están pagando por la vivienda|Decil 6,0.24897541
+2023,arriendo_ingreso|Están pagando por la vivienda|Decil 7,0.19950125
+2023,arriendo_ingreso|Están pagando por la vivienda|Decil 8,0.20947631
+2023,arriendo_ingreso|Están pagando por la vivienda|Decil 9,0.15760369
+2023,arriendo_ingreso|Están pagando por la vivienda|Total,0.19056261
+2023,precio_ingreso|No VIS|Decil 1,0.00698206
+2023,precio_ingreso|No VIS|Decil 10,0.2299343
+2023,precio_ingreso|No VIS|Decil 2,0.01989887
+2023,precio_ingreso|No VIS|Decil 3,0.02792823
+2023,precio_ingreso|No VIS|Decil 4,0.03491029
+2023,precio_ingreso|No VIS|Decil 5,0.04538338
+2023,precio_ingreso|No VIS|Decil 6,0.05585646
+2023,precio_ingreso|No VIS|Decil 7,0.06982058
+2023,precio_ingreso|No VIS|Decil 8,0.09195374
+2023,precio_ingreso|No VIS|Decil 9,0.12568868
+2023,precio_ingreso|No VIS|Total,0.06347854
+2023,precio_ingreso|Total|Decil 1,0.0092191
+2023,precio_ingreso|Total|Decil 10,0.30360505
+2023,precio_ingreso|Total|Decil 2,0.02627445
+2023,precio_ingreso|Total|Decil 3,0.03687641
+2023,precio_ingreso|Total|Decil 4,0.04609552
+2023,precio_ingreso|Total|Decil 5,0.05992417
+2023,precio_ingreso|Total|Decil 6,0.07375283
+2023,precio_ingreso|Total|Decil 7,0.09219104
+2023,precio_ingreso|Total|Decil 8,0.12141564
+2023,precio_ingreso|Total|Decil 9,0.16595923
+2023,precio_ingreso|Total|Total,0.08381702
+2023,precio_ingreso|VIP|Decil 1,0.01962958
+2023,precio_ingreso|VIP|Decil 10,0.64644465
+2023,precio_ingreso|VIP|Decil 2,0.05594431
+2023,precio_ingreso|VIP|Decil 3,0.07851833
+2023,precio_ingreso|VIP|Decil 4,0.09814791
+2023,precio_ingreso|VIP|Decil 5,0.12759228
+2023,precio_ingreso|VIP|Decil 6,0.15703665
+2023,precio_ingreso|VIP|Decil 7,0.19629582
+2023,precio_ingreso|VIP|Decil 8,0.25852169
+2023,precio_ingreso|VIP|Decil 9,0.35336518
+2023,precio_ingreso|VIP|Total,0.17846561
+2023,precio_ingreso|VIS|Decil 1,0.01050257
+2023,precio_ingreso|VIS|Decil 10,0.34587239
+2023,precio_ingreso|VIS|Decil 2,0.02993232
+2023,precio_ingreso|VIS|Decil 3,0.04201028
+2023,precio_ingreso|VIS|Decil 4,0.05251285
+2023,precio_ingreso|VIS|Decil 5,0.06826671
+2023,precio_ingreso|VIS|Decil 6,0.08402056
+2023,precio_ingreso|VIS|Decil 7,0.1050257
+2023,precio_ingreso|VIS|Decil 8,0.1383189
+2023,precio_ingreso|VIS|Decil 9,0.18906376
+2023,precio_ingreso|VIS|Total,0.09548587
+2023,rezago|Alto,0.13430375
+2023,rezago|Bajo,26.47718263
+2023,rezago|Medio,18.09147031
+2023,rezago|Medio Alto,19.94106703
+2023,rezago|Medio Bajo,35.35597628
+2024,arriendo_ingreso|Arrendatarios|Decil 1,0.9
+2024,arriendo_ingreso|Arrendatarios|Decil 10,0.15146553
+2024,arriendo_ingreso|Arrendatarios|Decil 2,0.42307692
+2024,arriendo_ingreso|Arrendatarios|Decil 3,0.33707865
+2024,arriendo_ingreso|Arrendatarios|Decil 4,0.3
+2024,arriendo_ingreso|Arrendatarios|Decil 5,0.2687747
+2024,arriendo_ingreso|Arrendatarios|Decil 6,0.22743272
+2024,arriendo_ingreso|Arrendatarios|Decil 7,0.21407546
+2024,arriendo_ingreso|Arrendatarios|Decil 8,0.18584802
+2024,arriendo_ingreso|Arrendatarios|Decil 9,0.17786561
+2024,arriendo_ingreso|Arrendatarios|Total,0.24911032
+2024,arriendo_ingreso|Están pagando por la vivienda|Decil 1,0.42307692
+2024,arriendo_ingreso|Están pagando por la vivienda|Decil 10,0.10619469
+2024,arriendo_ingreso|Están pagando por la vivienda|Decil 2,0.3
+2024,arriendo_ingreso|Están pagando por la vivienda|Decil 3,0.22711391
+2024,arriendo_ingreso|Están pagando por la vivienda|Decil 4,0.18130976
+2024,arriendo_ingreso|Están pagando por la vivienda|Decil 5,0.21021299
+2024,arriendo_ingreso|Están pagando por la vivienda|Decil 6,0.14707559
+2024,arriendo_ingreso|Están pagando por la vivienda|Decil 7,0.1726122
+2024,arriendo_ingreso|Están pagando por la vivienda|Decil 8,0.16084713
+2024,arriendo_ingreso|Están pagando por la vivienda|Decil 9,0.13333333
+2024,arriendo_ingreso|Están pagando por la vivienda|Total,0.18867925
+2024,precio_ingreso|No VIS|Decil 1,0.01534311
+2024,precio_ingreso|No VIS|Decil 10,0.37480152
+2024,precio_ingreso|No VIS|Decil 2,0.03989209
+2024,precio_ingreso|No VIS|Decil 3,0.05006967
+2024,precio_ingreso|No VIS|Decil 4,0.06137244
+2024,precio_ingreso|No VIS|Decil 5,0.07763614
+2024,precio_ingreso|No VIS|Decil 6,0.09444707
+2024,precio_ingreso|No VIS|Decil 7,0.11467441
+2024,precio_ingreso|No VIS|Decil 8,0.14860312
+2024,precio_ingreso|No VIS|Decil 9,0.20702969
+2024,precio_ingreso|No VIS|Total,0.08622828
+2024,precio_ingreso|Total|Decil 1,0.02118418
+2024,precio_ingreso|Total|Decil 10,0.51748723
+2024,precio_ingreso|Total|Decil 2,0.05507888
+2024,precio_ingreso|Total|Decil 3,0.06913102
+2024,precio_ingreso|Total|Decil 4,0.08473673
+2024,precio_ingreso|Total|Decil 5,0.10719197
+2024,precio_ingreso|Total|Decil 6,0.13040276
+2024,precio_ingreso|Total|Decil 7,0.15833059
+2024,precio_ingreso|Total|Decil 8,0.20517585
+2024,precio_ingreso|Total|Decil 9,0.28584522
+2024,precio_ingreso|Total|Total,0.11905511
+2024,precio_ingreso|VIP|Decil 1,0.04052177
+2024,precio_ingreso|VIP|Decil 10,0.98986585
+2024,precio_ingreso|VIP|Decil 2,0.10535661
+2024,precio_ingreso|VIP|Decil 3,0.132236
+2024,precio_ingreso|VIP|Decil 4,0.16208709
+2024,precio_ingreso|VIP|Decil 5,0.20504017
+2024,precio_ingreso|VIP|Decil 6,0.2494385
+2024,precio_ingreso|VIP|Decil 7,0.30285973
+2024,precio_ingreso|VIP|Decil 8,0.39246682
+2024,precio_ingreso|VIP|Decil 9,0.54677373
+2024,precio_ingreso|VIP|Total,0.22773236
+2024,precio_ingreso|VIS|Decil 1,0.02545646
+2024,precio_ingreso|VIS|Decil 10,0.62185036
+2024,precio_ingreso|VIS|Decil 2,0.06618679
+2024,precio_ingreso|VIS|Decil 3,0.08307288
+2024,precio_ingreso|VIS|Decil 4,0.10182583
+2024,precio_ingreso|VIS|Decil 5,0.12880968
+2024,precio_ingreso|VIS|Decil 6,0.15670146
+2024,precio_ingreso|VIS|Decil 7,0.19026157
+2024,precio_ingreso|VIS|Decil 8,0.24655425
+2024,precio_ingreso|VIS|Decil 9,0.34349244
+2024,precio_ingreso|VIS|Total,0.1430653
+2024,rezago|Alto,0.13024209
+2024,rezago|Bajo,27.3304178
+2024,rezago|Medio,17.63818418
+2024,rezago|Medio Alto,19.52962647
+2024,rezago|Medio Bajo,35.37152945
+2025,arriendo_ingreso|Arrendatarios|Decil 1,1
+2025,arriendo_ingreso|Arrendatarios|Decil 10,0
+2025,arriendo_ingreso|Arrendatarios|Decil 2,0
+2025,arriendo_ingreso|Arrendatarios|Decil 3,0
+2025,arriendo_ingreso|Arrendatarios|Decil 4,0
+2025,arriendo_ingreso|Arrendatarios|Decil 5,0
+2025,arriendo_ingreso|Arrendatarios|Decil 6,0
+2025,arriendo_ingreso|Arrendatarios|Decil 7,0
+2025,arriendo_ingreso|Arrendatarios|Decil 8,0
+2025,arriendo_ingreso|Arrendatarios|Decil 9,0
+2025,arriendo_ingreso|Arrendatarios|Total,0
+2025,arriendo_ingreso|Están pagando por la vivienda|Decil 1,0
+2025,arriendo_ingreso|Están pagando por la vivienda|Decil 10,0
+2025,arriendo_ingreso|Están pagando por la vivienda|Decil 2,0
+2025,arriendo_ingreso|Están pagando por la vivienda|Decil 3,0
+2025,arriendo_ingreso|Están pagando por la vivienda|Decil 4,0
+2025,arriendo_ingreso|Están pagando por la vivienda|Decil 5,0
+2025,arriendo_ingreso|Están pagando por la vivienda|Decil 6,0
+2025,arriendo_ingreso|Están pagando por la vivienda|Decil 7,0
+2025,arriendo_ingreso|Están pagando por la vivienda|Decil 8,0
+2025,arriendo_ingreso|Están pagando por la vivienda|Decil 9,0
+2025,arriendo_ingreso|Están pagando por la vivienda|Total,0
+2025,precio_ingreso|No VIS|Decil 1,0
+2025,precio_ingreso|No VIS|Decil 10,0
+2025,precio_ingreso|No VIS|Decil 2,0
+2025,precio_ingreso|No VIS|Decil 3,0
+2025,precio_ingreso|No VIS|Decil 4,0
+2025,precio_ingreso|No VIS|Decil 5,0
+2025,precio_ingreso|No VIS|Decil 6,0
+2025,precio_ingreso|No VIS|Decil 7,0
+2025,precio_ingreso|No VIS|Decil 8,0
+2025,precio_ingreso|No VIS|Decil 9,0
+2025,precio_ingreso|No VIS|Total,0
+2025,precio_ingreso|Total|Decil 1,0
+2025,precio_ingreso|Total|Decil 10,1
+2025,precio_ingreso|Total|Decil 2,0
+2025,precio_ingreso|Total|Decil 3,0
+2025,precio_ingreso|Total|Decil 4,0
+2025,precio_ingreso|Total|Decil 5,0
+2025,precio_ingreso|Total|Decil 6,0
+2025,precio_ingreso|Total|Decil 7,0
+2025,precio_ingreso|Total|Decil 8,0
+2025,precio_ingreso|Total|Decil 9,0
+2025,precio_ingreso|Total|Total,0
+2025,precio_ingreso|VIP|Decil 1,0
+2025,precio_ingreso|VIP|Decil 10,1
+2025,precio_ingreso|VIP|Decil 2,0
+2025,precio_ingreso|VIP|Decil 3,0
+2025,precio_ingreso|VIP|Decil 4,0
+2025,precio_ingreso|VIP|Decil 5,0
+2025,precio_ingreso|VIP|Decil 6,0
+2025,precio_ingreso|VIP|Decil 7,0
+2025,precio_ingreso|VIP|Decil 8,0
+2025,precio_ingreso|VIP|Decil 9,1
+2025,precio_ingreso|VIP|Total,0
+2025,precio_ingreso|VIS|Decil 1,0
+2025,precio_ingreso|VIS|Decil 10,1
+2025,precio_ingreso|VIS|Decil 2,0
+2025,precio_ingreso|VIS|Decil 3,0
+2025,precio_ingreso|VIS|Decil 4,0
+2025,precio_ingreso|VIS|Decil 5,0
+2025,precio_ingreso|VIS|Decil 6,0
+2025,precio_ingreso|VIS|Decil 7,0
+2025,precio_ingreso|VIS|Decil 8,0
+2025,precio_ingreso|VIS|Decil 9,0
+2025,precio_ingreso|VIS|Total,0
+2025,rezago|Alto,0
+2025,rezago|Bajo,27
+2025,rezago|Medio,18
+2025,rezago|Medio Alto,19
+2025,rezago|Medio Bajo,35

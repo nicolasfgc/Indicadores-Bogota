@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bogotá en datos</title>
+<meta name="author" content="Nicolás González">
+<meta name="description" content="Explorador abierto de cómo va Bogotá: seguridad, empleo, inflación, plata del Distrito, salud, educación y vivienda, con actualización automática.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/estilos.css?v=1a">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="assets/comun.js?v=1a"></script>
+<script src="assets/bogota.js?v=1a"></script>
+<script src="assets/resumen.js?v=1a"></script>
+<script src="assets/seguridad.js?v=1a"></script>
+<script src="assets/economia.js?v=1a"></script>
+<script src="assets/plata.js?v=1a"></script>
+<script src="assets/salud.js?v=1a"></script>
+<script src="assets/educacion.js?v=1a"></script>
+<script src="assets/vivienda.js?v=1a"></script>
+</head>
+<body>
+<header class="appbar">
+  <div class="wrap">
+    <div class="marca">
+      <div>
+        <h1>Bogotá en datos</h1>
+        <p class="sub">Cómo va la ciudad en seguridad, bolsillo, salud, colegios y vivienda, con las cifras oficiales explicadas para todos.</p>
+      </div>
+      <p class="autor"><span>Por <strong>Nicolás González</strong></span><a href="mailto:nicolasfgcht@gmail.com">nicolasfgcht@gmail.com</a><a href="https://www.linkedin.com/in/nicolas-gonzalezc/" target="_blank" rel="noopener">LinkedIn</a></p>
+    </div>
+  </div>
+</header>
+<div class="navbar"><div class="wrap">
+  <nav class="tabs">
+    <a href="#resumen" data-tab="resumen">Resumen</a>
+    <a href="#seguridad" data-tab="seguridad">Seguridad</a>
+    <a href="#economia" data-tab="economia">Empleo y bolsillo</a>
+    <a href="#plata" data-tab="plata">Plata de la ciudad</a>
+    <a href="#salud" data-tab="salud">Salud</a>
+    <a href="#educacion" data-tab="educacion">Educación</a>
+    <a href="#vivienda" data-tab="vivienda">Vivienda</a>
+  </nav>
+</div></div>
+<div class="wrap">
+  <div class="subbar"><label class="toggle"><input type="checkbox" id="ver-anios" checked> Marcar el inicio de cada año</label><label class="toggle"><input type="checkbox" id="ver-gobiernos" checked> Marcar alcaldías en las gráficas</label></div>
+
+  <!-- ============================================================ RESUMEN -->
+  <section class="tab" id="tab-resumen" hidden>
+    <div class="cargando">Cargando datos…</div>
+    <div class="contenido" hidden>
+      <p class="hint mb">El dato más reciente de cada tema y cómo se compara con un año atrás. Toca “Ver más” para entrar al detalle.</p>
+      <div class="tarjetas" id="res-tarjetas"></div>
+      <p class="foot">Las fuentes de cada cifra están al pie de cada pestaña.</p>
+    </div>
+  </section>
+
+  <!-- ============================================================ SEGURIDAD -->
+  <section class="tab" id="tab-seguridad" hidden>
+    <div class="cargando">Cargando datos…</div>
+    <div class="contenido" hidden>
+      <div class="row spread mb"><p class="hint" style="margin:0">Delitos registrados por la Policía en Bogotá: denuncias y casos que conoce la Fuerza Pública. Los que se denuncian poco (robos, extorsión, violencia en el hogar) en realidad son más.</p><span class="badge" id="seg-ultima"></span></div>
+      <section class="kpis">
+        <div class="kpi"><div class="l">Homicidios en lo que va del año</div><div class="v" id="seg-k1"></div><div class="d" id="seg-k1d"></div></div>
+        <div class="kpi"><div class="l">Homicidios por 100.000 habitantes</div><div class="v" id="seg-k2"></div><div class="d" id="seg-k2d"></div></div>
+        <div class="kpi"><div class="l">Robos a personas en lo que va del año</div><div class="v" id="seg-k3"></div><div class="d" id="seg-k3d"></div></div>
+        <div class="kpi"><div class="l">Se sienten inseguros en Bogotá</div><div class="v" id="seg-k4"></div><div class="d" id="seg-k4d"></div></div>
+      </section>
+      <section class="panel">
+        <span class="paso"><b>1</b>Mes a mes</span>
+        <h2 id="seg-mes-t"></h2>
+        <div class="row controles"><label class="lbl">Delito:</label><select id="seg-delito"></select></div>
+        <p class="hint" id="seg-mes-h"></p>
+        <div class="chartbox" style="height:300px"><canvas id="seg-mes"></canvas></div>
+        <p class="interp" id="seg-mes-txt"></p>
+      </section>
+      <section class="panel">
+        <span class="paso"><b>2</b>Por localidad</span>
+        <h2 id="seg-loc-t"></h2>
+        <div class="row controles"><label class="lbl">Delito:</label><select id="seg-loc-delito"></select>
+          <div class="seg" id="seg-loc-med"><button data-v="tasa" class="on">Por 100.000 habitantes</button><button data-v="casos">Casos</button><button data-v="cambio">Cambio frente al año anterior</button></div>
+          <label class="lbl">Periodo:</label><select id="seg-loc-per"></select></div>
+        <p class="hint" id="seg-loc-h"></p>
+        <div id="seg-loc-mapa"></div>
+        <div id="seg-loc-tiempo" hidden></div>
+        <p class="interp" id="seg-loc-txt"></p>
+        <p class="aviso" id="seg-loc-aviso"></p>
+      </section>
+      <section class="panel">
+        <span class="paso"><b>3</b>Frente a otras ciudades</span>
+        <h2 id="seg-ciu-t"></h2>
+        <div class="row controles"><label class="lbl">Delito:</label><select id="seg-ciu-delito"></select><label class="lbl">Año:</label><select id="seg-ciu-anio"></select></div>
+        <p class="hint">Casos por cada 100.000 habitantes en las capitales más grandes del país. Toca una ciudad para verla en el tiempo.</p>
+        <div class="chartbox"><canvas id="seg-ciu"></canvas></div>
+        <div id="seg-ciu-tiempo" hidden></div>
+        <p class="interp" id="seg-ciu-txt"></p>
+      </section>
+      <section class="panel">
+        <span class="paso"><b>4</b>Lo que dice la gente</span>
+        <h2>¿Los bogotanos se sienten seguros?</h2>
+        <div class="row controles"><div class="seg" id="seg-per-ind"><button data-v="inseguridad_ciudad" class="on">Inseguridad en la ciudad</button><button data-v="inseguridad_barrio">En el barrio</button><button data-v="victimizacion">Fueron víctimas</button><button data-v="denuncia">Denunciaron</button></div></div>
+        <p class="hint" id="seg-per-h"></p>
+        <div class="chartbox" style="height:280px"><canvas id="seg-per"></canvas></div>
+        <p class="interp" id="seg-per-txt"></p>
+      </section>
+      <p class="foot">Fuentes: Ministerio de Defensa con datos de la Policía Nacional (delitos por mes, desde 2003); Secretaría de Seguridad, Convivencia y Justicia de Bogotá (delitos por localidad); DANE, proyecciones de población y Encuesta de Convivencia y Seguridad Ciudadana.
+        El último mes publicado llega incompleto y no se muestra hasta el mes siguiente.</p>
+    </div>
+  </section>
+
+  <!-- ============================================================ ECONOMÍA -->
+  <section class="tab" id="tab-economia" hidden>
+    <div class="cargando">Cargando datos…</div>
+    <div class="contenido" hidden>
+      <div class="row spread mb"><p class="hint" style="margin:0">¿Hay trabajo, qué tan caro está vivir y cómo va la economía de la ciudad?</p><span class="badge" id="eco-ultima"></span></div>
+      <section class="kpis">
+        <div class="kpi"><div class="l">Desempleo en Bogotá</div><div class="v" id="eco-k1"></div><div class="d" id="eco-k1d"></div></div>
+        <div class="kpi"><div class="l">Inflación en Bogotá (12 meses)</div><div class="v" id="eco-k2"></div><div class="d" id="eco-k2d"></div></div>
+        <div class="kpi"><div class="l">Crecimiento de la economía</div><div class="v" id="eco-k3"></div><div class="d" id="eco-k3d"></div></div>
+        <div class="kpi"><div class="l">Pobreza multidimensional</div><div class="v" id="eco-k4"></div><div class="d" id="eco-k4d"></div></div>
+      </section>
+      <section class="panel">
+        <span class="paso"><b>1</b>Trabajo</span>
+        <h2 id="eco-emp-t"></h2>
+        <div class="row controles"><div class="seg" id="eco-emp-ind"><button data-v="td" class="on">Desempleo</button><button data-v="to">Ocupación</button><button data-v="tgp">Participación</button><button data-v="ocupados">Personas con trabajo</button></div></div>
+        <p class="hint" id="eco-emp-h"></p>
+        <div class="chartbox" style="height:300px"><canvas id="eco-emp"></canvas></div>
+        <p class="interp" id="eco-emp-txt"></p>
+      </section>
+      <section class="panel">
+        <span class="paso"><b>2</b>Precios</span>
+        <h2>¿Qué tan rápido suben los precios en Bogotá?</h2>
+        <p class="hint">Inflación de los últimos 12 meses: cuánto más caro está lo que compra un hogar típico frente al mismo mes del año anterior.</p>
+        <div class="chartbox" style="height:300px"><canvas id="eco-ipc"></canvas></div>
+        <p class="interp" id="eco-ipc-txt"></p>
+        <h2 style="margin-top:22px" id="eco-div-t"></h2>
+        <p class="hint">Inflación de los últimos 12 meses en Bogotá por tipo de gasto. Toca uno para verlo en el tiempo.</p>
+        <div class="chartbox"><canvas id="eco-div"></canvas></div>
+        <div id="eco-div-tiempo" hidden></div>
+        <p class="interp" id="eco-div-txt"></p>
+        <h2 style="margin-top:22px" id="eco-ciu-t"></h2>
+        <div class="chartbox"><canvas id="eco-ciu"></canvas></div>
+        <p class="interp" id="eco-ciu-txt"></p>
+      </section>
+      <section class="panel">
+        <span class="paso"><b>3</b>Economía de la ciudad</span>
+        <h2>¿Cuánto crece la economía de Bogotá?</h2>
+        <p class="hint">Crecimiento del PIB frente al mismo trimestre del año anterior (descontando la inflación). Bogotá produce cerca de la cuarta parte de todo lo que produce el país.</p>
+        <div class="chartbox" style="height:300px"><canvas id="eco-pib"></canvas></div>
+        <p class="interp" id="eco-pib-txt"></p>
+        <h2 style="margin-top:22px" id="eco-ramas-t"></h2>
+        <p class="hint">Crecimiento de cada sector frente al mismo trimestre del año anterior. Entre paréntesis, cuánto pesa en la economía de la ciudad.</p>
+        <div class="chartbox"><canvas id="eco-ramas"></canvas></div>
+        <p class="interp" id="eco-ramas-txt"></p>
+      </section>
+      <section class="panel">
+        <span class="paso"><b>4</b>Pobreza y desigualdad</span>
+        <h2>¿Cuánta gente es pobre en Bogotá?</h2>
+        <div class="row controles"><div class="seg" id="eco-pob-ind"><button data-v="ipm" class="on">Pobreza multidimensional</button><button data-v="pobreza">Pobreza por ingresos</button><button data-v="gini">Desigualdad (Gini)</button></div></div>
+        <p class="hint" id="eco-pob-h"></p>
+        <div class="chartbox" style="height:280px"><canvas id="eco-pob"></canvas></div>
+        <p class="interp" id="eco-pob-txt"></p>
+      </section>
+      <p class="foot">Fuentes: DANE (Gran Encuesta Integrada de Hogares; IPC por ciudades; cuentas departamentales) vía la Secretaría de Desarrollo Económico; Secretaría de Salud con base en el DANE y la Encuesta Multipropósito (pobreza).
+        El desempleo es el promedio de tres meses (trimestre móvil), como lo publica el DANE para las ciudades.</p>
+    </div>
+  </section>
+
+  <!-- ============================================================ PLATA DE LA CIUDAD -->
+  <section class="tab" id="tab-plata" hidden>
+    <div class="cargando">Cargando datos…</div>
+    <div class="contenido" hidden>
+      <div class="row spread mb"><p class="hint" style="margin:0">Cuánto debe Bogotá, de dónde saca la plata y en qué se la gasta. Cifras de la administración central del Distrito (alcaldía, secretarías y departamentos administrativos).</p><span class="badge" id="pla-ultima"></span></div>
+      <section class="kpis">
+        <div class="kpi"><div class="l">Deuda de la administración central</div><div class="v" id="pla-k1"></div><div class="d" id="pla-k1d"></div></div>
+        <div class="kpi"><div class="l">Ingresos del año</div><div class="v" id="pla-k2"></div><div class="d" id="pla-k2d"></div></div>
+        <div class="kpi"><div class="l">Gasto del año</div><div class="v" id="pla-k3"></div><div class="d" id="pla-k3d"></div></div>
+        <div class="kpi"><div class="l">De cada $100 que se gastan</div><div class="v" id="pla-k4"></div><div class="d" id="pla-k4d"></div></div>
+      </section>
+      <section class="panel">
+        <span class="paso"><b>1</b>Deuda</span>
+        <h2>¿Cuánto debe Bogotá?</h2>
+        <p class="hint">Saldo de los préstamos y bonos de la administración central al cierre de cada mes. “Externa” es la que se le debe a bancos y organismos de fuera del país.</p>
+        <div class="chartbox" style="height:300px"><canvas id="pla-deuda"></canvas></div>
+        <p class="interp" id="pla-deuda-txt"></p>
+      </section>
+      <section class="panel">
+        <span class="paso"><b>2</b>Ingresos</span>
+        <h2>¿De dónde sale la plata?</h2>
+        <p class="hint">Lo que recaudó la administración central en cada año, por fuente.</p>
+        <div class="chartbox" style="height:320px"><canvas id="pla-ing"></canvas></div>
+        <p class="interp" id="pla-ing-txt"></p>
+      </section>
+      <section class="panel">
+        <span class="paso"><b>3</b>Gastos</span>
+        <h2>¿En qué se la gasta?</h2>
+        <p class="hint">Lo que se comprometió en cada año. Funcionamiento es nómina y gastos de operación; deuda, el pago de intereses y capital; inversión, los programas y obras.</p>
+        <div class="chartbox" style="height:300px"><canvas id="pla-gas"></canvas></div>
+        <p class="interp" id="pla-gas-txt"></p>
+        <h2 style="margin-top:22px" id="pla-sec-t"></h2>
+        <p class="hint">Inversión de cada entidad del Distrito (secretarías, institutos y fondos), agrupada por sector. Toca un sector para ver sus entidades.</p>
+        <div class="chartbox"><canvas id="pla-sec"></canvas></div>
+        <div id="pla-sec-tiempo" hidden></div>
+        <p class="interp" id="pla-sec-txt"></p>
+      </section>
+      <p class="foot">Fuente: Secretaría Distrital de Hacienda (informe acumulado de la deuda pública; informes de rentas e ingresos y de gastos e inversiones), en el portal de Datos Abiertos Bogotá. Pesos de cada año, sin ajustar por inflación.</p>
+    </div>
+  </section>
+
+  <!-- ============================================================ SALUD -->
+  <section class="tab" id="tab-salud" hidden>
+    <div class="cargando">Cargando datos…</div>
+    <div class="contenido" hidden>
+      <div class="row spread mb"><p class="hint" style="margin:0">Hospitales, EPS, quejas y los resultados que más dicen de la salud de una ciudad.</p><span class="badge" id="sal-ultima"></span></div>
+      <section class="kpis">
+        <div class="kpi"><div class="l">Camas de UCI ocupadas</div><div class="v" id="sal-k1"></div><div class="d" id="sal-k1d"></div></div>
+        <div class="kpi"><div class="l">Quejas de salud por cada 10.000 afiliados</div><div class="v" id="sal-k2"></div><div class="d" id="sal-k2d"></div></div>
+        <div class="kpi"><div class="l">Mortalidad infantil</div><div class="v" id="sal-k3"></div><div class="d" id="sal-k3d"></div></div>
+        <div class="kpi"><div class="l">Medicamentos desabastecidos</div><div class="v" id="sal-k4"></div><div class="d" id="sal-k4d"></div></div>
+      </section>
+      <section class="panel">
+        <span class="paso"><b>1</b>Hospitales</span>
+        <h2>¿Qué tan llenos están los hospitales?</h2>
+        <div class="row controles"><div class="seg" id="sal-oc-ind"><button data-v="intensivo" class="on">Cuidado intensivo (UCI)</button><button data-v="intermedio">Cuidado intermedio</button><button data-v="general">Hospitalización general</button></div></div>
+        <p class="hint">Porcentaje de camas ocupadas en clínicas y hospitales públicos y privados de Bogotá. Por encima de 85-90% el sistema queda sin margen para emergencias.</p>
+        <div class="chartbox" style="height:280px"><canvas id="sal-oc"></canvas></div>
+        <p class="interp" id="sal-oc-txt"></p>
+      </section>
+      <section class="panel">
+        <span class="paso"><b>2</b>EPS y quejas</span>
+        <h2 id="sal-eps-t"></h2>
+        <p class="hint">Afiliados que viven en Bogotá, régimen contributivo (pagan con su salario) y subsidiado (los paga el Estado).</p>
+        <div class="chartbox"><canvas id="sal-eps"></canvas></div>
+        <p class="interp" id="sal-eps-txt"></p>
+        <h2 style="margin-top:22px">¿Se queja más la gente de Bogotá?</h2>
+        <p class="hint">Quejas y reclamos ante la Superintendencia de Salud por cada 10.000 afiliados, cada mes.</p>
+        <div class="chartbox" style="height:280px"><canvas id="sal-quejas"></canvas></div>
+        <p class="interp" id="sal-quejas-txt"></p>
+      </section>
+      <section class="panel">
+        <span class="paso"><b>3</b>Niños y nacimientos</span>
+        <h2>¿Se están muriendo menos niños?</h2>
+        <p class="hint">Muertes de bebés antes del primer año y de niños antes de los cinco años, por cada 1.000 nacidos vivos.</p>
+        <div class="chartbox" style="height:280px"><canvas id="sal-ninos"></canvas></div>
+        <p class="interp" id="sal-ninos-txt"></p>
+        <h2 style="margin-top:22px">Cada vez nacen menos bebés, y menos de mamás adolescentes</h2>
+        <div class="row controles"><div class="seg" id="sal-nac-ind"><button data-v="nac" class="on">Nacimientos</button><button data-v="15a19">Mamás de 15 a 19 años</button><button data-v="10a14">Niñas de 10 a 14 años</button></div></div>
+        <p class="hint" id="sal-nac-h"></p>
+        <div class="chartbox" style="height:260px"><canvas id="sal-nac"></canvas></div>
+        <p class="interp" id="sal-nac-txt"></p>
+      </section>
+      <section class="panel">
+        <span class="paso"><b>4</b>Salud mental</span>
+        <h2>Suicidios en Bogotá</h2>
+        <p class="hint">Personas que se quitaron la vida, por año, y tasa por cada 100.000 habitantes.</p>
+        <div class="chartbox" style="height:260px"><canvas id="sal-sui"></canvas></div>
+        <p class="interp" id="sal-sui-txt"></p>
+        <p class="aviso">Si tú o alguien cercano está pasando por un momento difícil, en Bogotá puedes llamar gratis a la <strong>Línea 106</strong>, de apoyo psicológico las 24 horas. En una emergencia, marca el <strong>123</strong>.</p>
+      </section>
+      <section class="panel">
+        <span class="paso"><b>5</b>Medicamentos</span>
+        <h2 id="sal-med-t"></h2>
+        <p class="hint">Medicamentos que el INVIMA vigila por problemas de abastecimiento en el país, según la lista que publica la Secretaría de Salud.</p>
+        <div class="chartbox" style="height:200px"><canvas id="sal-med"></canvas></div>
+        <p class="interp" id="sal-med-txt"></p>
+        <h2 style="margin-top:22px">¿Por qué faltan?</h2>
+        <div class="chartbox"><canvas id="sal-med-causa"></canvas></div>
+      </section>
+      <p class="foot">Fuentes: Secretaría Distrital de Salud (ocupación hospitalaria, mortalidad, nacimientos, suicidio, medicamentos) en el portal de Datos Abiertos Bogotá; ADRES (afiliados) y Superintendencia de Salud (quejas), tomados del tablero <a href="https://nicolasfgc.github.io/Indicadores-de-salud/">Salud en Colombia en datos</a>.
+        Los datos del año en curso son preliminares.</p>
+    </div>
+  </section>
+
+  <!-- ============================================================ EDUCACIÓN -->
+  <section class="tab" id="tab-educacion" hidden>
+    <div class="cargando">Cargando datos…</div>
+    <div class="contenido" hidden>
+      <div class="row spread mb"><p class="hint" style="margin:0">¿Los niños están en el colegio y qué tanto aprenden? Bogotá frente al promedio del país.</p><span class="badge" id="edu-ultima"></span></div>
+      <section class="kpis">
+        <div class="kpi"><div class="l">Estudiantes en colegios</div><div class="v" id="edu-k1"></div><div class="d" id="edu-k1d"></div></div>
+        <div class="kpi"><div class="l">Cobertura neta</div><div class="v" id="edu-k2"></div><div class="d" id="edu-k2d"></div></div>
+        <div class="kpi"><div class="l">Deserción</div><div class="v" id="edu-k3"></div><div class="d" id="edu-k3d"></div></div>
+        <div class="kpi"><div class="l">Puntaje Saber 11</div><div class="v" id="edu-k4"></div><div class="d" id="edu-k4d"></div></div>
+      </section>
+      <section class="panel">
+        <span class="paso"><b>1</b>Acceso</span>
+        <h2 id="edu-ind-t"></h2>
+        <div class="row controles"><select id="edu-ind"></select></div>
+        <p class="hint" id="edu-ind-h"></p>
+        <div class="chartbox" style="height:280px"><canvas id="edu-ind-g"></canvas></div>
+        <p class="interp" id="edu-ind-txt"></p>
+      </section>
+      <section class="panel">
+        <span class="paso"><b>2</b>Matrícula</span>
+        <h2>¿Cuántos niños y jóvenes estudian en los colegios de Bogotá?</h2>
+        <div class="row controles"><div class="seg" id="edu-mat-ver"><button data-v="sector" class="on">Oficial y privado</button><button data-v="nivel">Por nivel</button></div></div>
+        <div class="chartbox" style="height:280px"><canvas id="edu-mat"></canvas></div>
+        <p class="interp" id="edu-mat-txt"></p>
+      </section>
+      <section class="panel">
+        <span class="paso"><b>3</b>Calidad</span>
+        <h2>¿Qué tanto aprenden? Pruebas Saber 11</h2>
+        <div class="row controles"><select id="edu-saber-m"></select></div>
+        <p class="hint">Puntaje promedio de los estudiantes que terminan el bachillerato (de 0 a 100 por materia; el global va de 0 a 500).</p>
+        <div class="chartbox" style="height:280px"><canvas id="edu-saber"></canvas></div>
+        <p class="interp" id="edu-saber-txt"></p>
+      </section>
+      <p class="foot">Fuentes: Ministerio de Educación (matrícula e indicadores de cobertura, deserción y aprobación) e ICFES (Saber 11), tomados del tablero <a href="https://nicolasfgc.github.io/Indicadores-educativos/">Educación en Colombia en datos</a>.</p>
+    </div>
+  </section>
+
+  <!-- ============================================================ VIVIENDA -->
+  <section class="tab" id="tab-vivienda" hidden>
+    <div class="cargando">Cargando datos…</div>
+    <div class="contenido" hidden>
+      <div class="row spread mb"><p class="hint" style="margin:0">Cuánta vivienda nueva se vende y se construye, y cuánto pesa el arriendo en el bolsillo.</p><span class="badge" id="viv-ultima"></span></div>
+      <section class="kpis">
+        <div class="kpi"><div class="l">Viviendas nuevas vendidas</div><div class="v" id="viv-k1"></div><div class="d" id="viv-k1d"></div></div>
+        <div class="kpi"><div class="l">De ellas, vivienda social (VIS y VIP)</div><div class="v" id="viv-k2"></div><div class="d" id="viv-k2d"></div></div>
+        <div class="kpi"><div class="l">Obras de vivienda que arrancaron</div><div class="v" id="viv-k3"></div><div class="d" id="viv-k3d"></div></div>
+        <div class="kpi"><div class="l">Peso del arriendo en el ingreso</div><div class="v" id="viv-k4"></div><div class="d" id="viv-k4d"></div></div>
+      </section>
+      <section class="panel">
+        <span class="paso"><b>1</b>Vivienda nueva</span>
+        <h2 id="viv-mer-t"></h2>
+        <div class="row controles"><div class="seg" id="viv-mer-ind"><button data-v="ventas" class="on">Ventas</button><button data-v="lanzamientos">Lanzamientos</button><button data-v="iniciaciones">Obras que arrancaron</button><button data-v="oferta">Oferta disponible</button></div></div>
+        <p class="hint" id="viv-mer-h"></p>
+        <div class="chartbox" style="height:300px"><canvas id="viv-mer"></canvas></div>
+        <p class="interp" id="viv-mer-txt"></p>
+      </section>
+      <section class="panel">
+        <span class="paso"><b>2</b>Arriendo</span>
+        <h2>¿Cuánto del ingreso se va en el arriendo?</h2>
+        <p class="hint">Porcentaje del ingreso del hogar que se va en pagar el arriendo, para los hogares que viven arrendados.</p>
+        <div class="chartbox" style="height:260px"><canvas id="viv-arr"></canvas></div>
+        <p class="interp" id="viv-arr-txt"></p>
+      </section>
+      <p class="foot">Fuente: Secretaría Distrital del Hábitat, batería de indicadores de vivienda y mercado inmobiliario y de condiciones de habitabilidad, en el portal de Datos Abiertos Bogotá. VIP: vivienda de interés prioritario (la más barata); VIS: vivienda de interés social.</p>
+    </div>
+  </section>
+
+  <details class="sobre">
+    <summary>¿De dónde salen los datos y cada cuánto se actualizan?</summary>
+    <p class="hint" style="margin-top:8px">Todos los días a las 10 de la mañana un robot revisa las fuentes: el portal de Datos Abiertos Bogotá, el DANE y los otros tableros de este proyecto (seguridad, economía, educación y salud). Si hay datos nuevos, la página se actualiza sola.</p>
+    <ul class="hint">
+      <li><strong>Cada dato tiene su ritmo</strong>: los delitos y el desempleo salen cada mes; el PIB, cada trimestre; la mortalidad, la pobreza y los colegios, una vez al año.</li>
+      <li><strong>Los datos del año en curso son preliminares</strong>: las entidades los corrigen cuando cierran el año.</li>
+      <li><strong>Tasas</strong>: se calculan por cada 100.000 habitantes con las proyecciones de población del DANE y la Secretaría de Planeación.</li>
+    </ul>
+  </details>
+  <p class="foot">Todos los datos y el código están en <a href="https://github.com/nicolasfgc/Indicadores-Bogota">GitHub</a>. Proyectos hermanos: <a href="https://nicolasfgc.github.io/Indicadores-economia-colombiana/">Economía colombiana en datos</a> · <a href="https://nicolasfgc.github.io/Indicadores-educativos/">Educación en Colombia en datos</a> · <a href="https://nicolasfgc.github.io/Indicadores-seguridad/">Seguridad en Colombia en datos</a> · <a href="https://nicolasfgc.github.io/Indicadores-de-salud/">Salud en Colombia en datos</a>.</p>
+</div>
+</body>
+</html>

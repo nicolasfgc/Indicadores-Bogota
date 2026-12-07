@@ -1,0 +1,411 @@
+periodo,serie,valor
+2022,Deuda,570497911266.0
+2022,Funcionamiento,1628566114062.7163
+2022,Inversión,16347423629268.484
+2022,entidad|Agencia Distrital para la Educación Superior la Ciencia y la Tecnología - ATENEA,250795717596.40698
+2022,entidad|Caja de Vivienda Popular,104613382272.45
+2022,entidad|Concejo de Bogotá D.C.,80270215824.0
+2022,entidad|Contraloría de Bogotá,196346346601.59
+2022,entidad|Departamento Administrativo de la Defensoría del Espacio Público - DADEP,39489206659.811
+2022,entidad|Departamento Administrativo del Servicio Civil Distrital - DASCD,17612954709.204998
+2022,entidad|Fondo Financiero de Salud - FFDS,3447940141851.752
+2022,"entidad|Fondo de Prestaciones Económicas, Cesantias y Pensiones - FONCEP - Unidad 01",69479799245.701
+2022,"entidad|Fondo de Prestaciones Económicas, Cesantias y Pensiones - FONCEP - Unidad 02",779422376997.0
+2022,entidad|Fundación Gilberto Alzate Avendaño,21329143788.667
+2022,entidad|Instituto Distrital de Gestión de Riesgos y Cambio Climático - IDIGER,48055601515.332
+2022,entidad|Instituto Distrital de Protección y Bienestar Animal - IDPYBA,33905477238.116
+2022,entidad|Instituto Distrital de Recreación y Deporte - IDRD,450152843174.29297
+2022,entidad|Instituto Distrital de Turismo - Unidad 01,28009127427.9
+2022,entidad|Instituto Distrital de Turismo - Unidad 02,3042982852.0
+2022,entidad|Instituto Distrital de la Participación y Acción Comunal,41428385725.757
+2022,entidad|Instituto Distrital de las Artes - IDARTES,184074309693.958
+2022,entidad|Instituto Distrital del Patrimonio Cultural - IDPC,35463984461.270996
+2022,entidad|Instituto Distrital para la Protección de la Niñez y la Juventud - IDIPRON,119238627058.945
+2022,entidad|Instituto de Desarrollo Urbano - IDU,1779881268973.118
+2022,entidad|Instituto para la Economía Social-IPES,72882939264.249
+2022,entidad|Instituto para la Investigación Educativa y el Desarrollo Pedagógico - IDEP,12631181130.75
+2022,"entidad|Jardín Botánico ""José Celestino Mutis""",63071287394.098
+2022,entidad|Orquesta Filarmónica de Bogotá,65237041893.627
+2022,entidad|Personería Distrital,173001760335.036
+2022,entidad|Secretaría Distrital de Ambiente,199521164054.279
+2022,"entidad|Secretaría Distrital de Cultura, Recreación y Deporte",185527850289.69598
+2022,entidad|Secretaría Distrital de Desarrollo Económico,251028195135.383
+2022,entidad|Secretaría Distrital de Gobierno,226310622793.011
+2022,entidad|Secretaría Distrital de Hacienda - Unidad 01,296845546354.197
+2022,entidad|Secretaría Distrital de Hacienda - Unidad 02,7793742993509.0
+2022,entidad|Secretaría Distrital de Hacienda - Unidad 03,570497911266.0
+2022,entidad|Secretaría Distrital de Hacienda - Unidad 04,56695302912.311005
+2022,entidad|Secretaría Distrital de Integración Social,1258005024910.933
+2022,entidad|Secretaría Distrital de Movilidad - Unidad 01,145034553901.858
+2022,entidad|Secretaría Distrital de Movilidad - Unidad 02,314106024343.0
+2022,entidad|Secretaría Distrital de Planeación,145647880773.783
+2022,entidad|Secretaría Distrital de Salud,74430739189.263
+2022,"entidad|Secretaría Distrital de Seguridad, Convivencia y Justicia - Unidad 01",179080695645.056
+2022,"entidad|Secretaría Distrital de Seguridad, Convivencia y Justicia - Unidad 02",355844208669.171
+2022,entidad|Secretaría Distrital de la Mujer,119940809231.956
+2022,entidad|Secretaría Distrital del Hábitat,448541059745.81
+2022,entidad|Secretaría General,205854986146.885
+2022,entidad|Secretaría Jurídica Distrital,33643529569.503998
+2022,entidad|Secretaría de Educación del Distrito,5213133596619.176
+2022,entidad|Unidad Administrativa Especial Cuerpo Oficial de Bomberos,139727286036.1
+2022,entidad|Unidad Administrativa Especial de Catastro Distrital,121053677595.41
+2022,entidad|Unidad Administrativa Especial de Rehabilitación y Mantenimiento Vial,208663383117.81
+2022,entidad|Unidad Administrativa Especial de Servicios Públicos,382582777928.343
+2022,"entidad|Universidad Distrital ""Francisco José de Caldas""",409323858976.54
+2022,entidad|Veeduría Distrital,22953535972.775
+2022,inversion|Agencia Distrital para la Educación Superior la Ciencia y la Tecnología - ATENEA,243555796762.0
+2022,inversion|Caja de Vivienda Popular,92812409410.95
+2022,inversion|Contraloría de Bogotá,17462300707.045
+2022,inversion|Departamento Administrativo de la Defensoría del Espacio Público - DADEP,27340264965.0
+2022,inversion|Departamento Administrativo del Servicio Civil Distrital - DASCD,4999951684.0
+2022,inversion|Fondo Financiero de Salud - FFDS,3426887510175.0
+2022,"inversion|Fondo de Prestaciones Económicas, Cesantias y Pensiones - FONCEP - Unidad 01",5238003413.0
+2022,inversion|Fundación Gilberto Alzate Avendaño,15897557004.0
+2022,inversion|Instituto Distrital de Gestión de Riesgos y Cambio Climático - IDIGER,28508985865.0
+2022,inversion|Instituto Distrital de Protección y Bienestar Animal - IDPYBA,27785219992.0
+2022,inversion|Instituto Distrital de Recreación y Deporte - IDRD,412378869747.595
+2022,inversion|Instituto Distrital de Turismo - Unidad 01,19212560623.0
+2022,inversion|Instituto Distrital de Turismo - Unidad 02,3042982852.0
+2022,inversion|Instituto Distrital de la Participación y Acción Comunal,25648264794.0
+2022,inversion|Instituto Distrital de las Artes - IDARTES,170292054334.456
+2022,inversion|Instituto Distrital del Patrimonio Cultural - IDPC,28489536885.0
+2022,inversion|Instituto Distrital para la Protección de la Niñez y la Juventud - IDIPRON,99917664058.482
+2022,inversion|Instituto de Desarrollo Urbano - IDU,1701647738059.0
+2022,inversion|Instituto para la Economía Social-IPES,57167639406.0
+2022,inversion|Instituto para la Investigación Educativa y el Desarrollo Pedagógico - IDEP,5972448048.0
+2022,"inversion|Jardín Botánico ""José Celestino Mutis""",54558293086.0
+2022,inversion|Orquesta Filarmónica de Bogotá,33378543004.0
+2022,inversion|Personería Distrital,7884524602.0
+2022,inversion|Secretaría Distrital de Ambiente,170570797623.554
+2022,"inversion|Secretaría Distrital de Cultura, Recreación y Deporte",161243050064.0
+2022,inversion|Secretaría Distrital de Desarrollo Económico,223045650388.0
+2022,inversion|Secretaría Distrital de Gobierno,92909401015.968
+2022,inversion|Secretaría Distrital de Hacienda - Unidad 01,48438011866.3
+2022,inversion|Secretaría Distrital de Hacienda - Unidad 02,7697872282263.0
+2022,inversion|Secretaría Distrital de Hacienda - Unidad 04,15663173216.0
+2022,inversion|Secretaría Distrital de Integración Social,1228753004993.354
+2022,inversion|Secretaría Distrital de Movilidad - Unidad 01,52344265071.0
+2022,inversion|Secretaría Distrital de Movilidad - Unidad 02,314106024343.0
+2022,inversion|Secretaría Distrital de Planeación,61313385590.0
+2022,"inversion|Secretaría Distrital de Seguridad, Convivencia y Justicia - Unidad 01",96588070541.5
+2022,"inversion|Secretaría Distrital de Seguridad, Convivencia y Justicia - Unidad 02",355844208669.171
+2022,inversion|Secretaría Distrital de la Mujer,96368362101.836
+2022,inversion|Secretaría Distrital del Hábitat,427785695444.0
+2022,inversion|Secretaría General,105563643680.0
+2022,inversion|Secretaría Jurídica Distrital,9755361591.0
+2022,inversion|Secretaría de Educación del Distrito,5091054221605.0
+2022,inversion|Unidad Administrativa Especial Cuerpo Oficial de Bomberos,55511395761.8
+2022,inversion|Unidad Administrativa Especial de Catastro Distrital,63243440571.0
+2022,inversion|Unidad Administrativa Especial de Rehabilitación y Mantenimiento Vial,179964279515.78
+2022,inversion|Unidad Administrativa Especial de Servicios Públicos,143291395005.0
+2022,"inversion|Universidad Distrital ""Francisco José de Caldas""",36260261758.0
+2022,inversion|Veeduría Distrital,2468882189.0
+2022,meses,12.0
+2022,total,18546487654597.2
+2023,Deuda,1251761545470.0
+2023,Funcionamiento,1875626617973.72
+2023,Inversión,17230190287322.79
+2023,entidad|Agencia Distrital para la Educación Superior la Ciencia y la Tecnología - ATENEA,522557511404.959
+2023,entidad|Caja de Vivienda Popular,90456660131.553
+2023,entidad|Concejo de Bogotá D.C.,94920497754.0
+2023,entidad|Contraloría de Bogotá,215258913678.193
+2023,entidad|Departamento Administrativo de la Defensoría del Espacio Público - DADEP,37334404448.135
+2023,entidad|Departamento Administrativo del Servicio Civil Distrital - DASCD,19457451047.028
+2023,entidad|Fondo Financiero de Salud - FFDS,3593480132953.873
+2023,"entidad|Fondo de Prestaciones Económicas, Cesantias y Pensiones - FONCEP - Unidad 01",60520569783.473
+2023,"entidad|Fondo de Prestaciones Económicas, Cesantias y Pensiones - FONCEP - Unidad 02",652333990376.0
+2023,entidad|Fundación Gilberto Alzate Avendaño,21163815429.506
+2023,entidad|Instituto Distrital de Gestión de Riesgos y Cambio Climático - IDIGER,45500883837.192
+2023,entidad|Instituto Distrital de Protección y Bienestar Animal - IDPYBA,27951930865.318
+2023,entidad|Instituto Distrital de Recreación y Deporte - IDRD,639288879276.3049
+2023,entidad|Instituto Distrital de Turismo - Unidad 01,24335748868.555
+2023,entidad|Instituto Distrital de Turismo - Unidad 02,1813452666.0
+2023,entidad|Instituto Distrital de la Participación y Acción Comunal,38926910225.89
+2023,entidad|Instituto Distrital de las Artes - IDARTES,226925000634.694
+2023,entidad|Instituto Distrital del Patrimonio Cultural - IDPC,39246102491.523
+2023,entidad|Instituto Distrital para la Protección de la Niñez y la Juventud - IDIPRON,104838746623.396
+2023,entidad|Instituto de Desarrollo Urbano - IDU,2253181691792.524
+2023,entidad|Instituto para la Economía Social-IPES,59637746720.243
+2023,entidad|Instituto para la Investigación Educativa y el Desarrollo Pedagógico - IDEP,13144360392.93
+2023,"entidad|Jardín Botánico ""José Celestino Mutis""",68958683337.364
+2023,entidad|Orquesta Filarmónica de Bogotá,69224307929.463
+2023,entidad|Personería Distrital,193100553384.248
+2023,entidad|Secretaría Distrital de Ambiente,198806363694.572
+2023,"entidad|Secretaría Distrital de Cultura, Recreación y Deporte",250915620964.602
+2023,entidad|Secretaría Distrital de Desarrollo Económico,174864956695.41998
+2023,entidad|Secretaría Distrital de Gobierno,225939915000.04102
+2023,entidad|Secretaría Distrital de Hacienda - Unidad 01,297207471056.7
+2023,entidad|Secretaría Distrital de Hacienda - Unidad 02,4416193539734.0
+2023,entidad|Secretaría Distrital de Hacienda - Unidad 03,1251761545470.0
+2023,entidad|Secretaría Distrital de Hacienda - Unidad 04,53659579117.654
+2023,entidad|Secretaría Distrital de Integración Social,1982131923352.8489
+2023,entidad|Secretaría Distrital de Movilidad - Unidad 01,185624001460.026
+2023,entidad|Secretaría Distrital de Movilidad - Unidad 02,3381893220228.0
+2023,entidad|Secretaría Distrital de Planeación,168953142570.867
+2023,entidad|Secretaría Distrital de Salud,83828936759.0
+2023,"entidad|Secretaría Distrital de Seguridad, Convivencia y Justicia - Unidad 01",205725292370.876
+2023,"entidad|Secretaría Distrital de Seguridad, Convivencia y Justicia - Unidad 02",288235880134.662
+2023,entidad|Secretaría Distrital de la Mujer,122103445144.808
+2023,entidad|Secretaría Distrital del Hábitat,489381367280.641
+2023,entidad|Secretaría General,210924145316.036
+2023,entidad|Secretaría Jurídica Distrital,35268480977.093
+2023,entidad|Secretaría de Educación del Distrito,5829622795698.829
+2023,entidad|Unidad Administrativa Especial Cuerpo Oficial de Bomberos,133285449645.422
+2023,entidad|Unidad Administrativa Especial de Catastro Distrital,111940623013.714
+2023,entidad|Unidad Administrativa Especial de Rehabilitación y Mantenimiento Vial,264200202096.198
+2023,entidad|Unidad Administrativa Especial de Servicios Públicos,405073278926.61597
+2023,"entidad|Universidad Distrital ""Francisco José de Caldas""",457523444231.761
+2023,entidad|Veeduría Distrital,26438471461.0
+2023,inversion|Agencia Distrital para la Educación Superior la Ciencia y la Tecnología - ATENEA,512192617365.0
+2023,inversion|Caja de Vivienda Popular,76750584127.595
+2023,inversion|Contraloría de Bogotá,18137662743.0
+2023,inversion|Departamento Administrativo de la Defensoría del Espacio Público - DADEP,22968116368.0
+2023,inversion|Departamento Administrativo del Servicio Civil Distrital - DASCD,4146352520.0
+2023,inversion|Fondo Financiero de Salud - FFDS,3568902269837.0
+2023,"inversion|Fondo de Prestaciones Económicas, Cesantias y Pensiones - FONCEP - Unidad 01",4650821268.0
+2023,inversion|Fundación Gilberto Alzate Avendaño,14391691394.0
+2023,inversion|Instituto Distrital de Gestión de Riesgos y Cambio Climático - IDIGER,21274126937.251
+2023,inversion|Instituto Distrital de Protección y Bienestar Animal - IDPYBA,20552713604.0
+2023,inversion|Instituto Distrital de Recreación y Deporte - IDRD,596458134754.5
+2023,inversion|Instituto Distrital de Turismo - Unidad 01,11107638640.0
+2023,inversion|Instituto Distrital de Turismo - Unidad 02,1813452666.0
+2023,inversion|Instituto Distrital de la Participación y Acción Comunal,20520533301.0
+2023,inversion|Instituto Distrital de las Artes - IDARTES,211275286324.098
+2023,inversion|Instituto Distrital del Patrimonio Cultural - IDPC,25917251790.0
+2023,inversion|Instituto Distrital para la Protección de la Niñez y la Juventud - IDIPRON,79636084027.769
+2023,inversion|Instituto de Desarrollo Urbano - IDU,2156118892822.0
+2023,inversion|Instituto para la Economía Social-IPES,41769452382.0
+2023,inversion|Instituto para la Investigación Educativa y el Desarrollo Pedagógico - IDEP,5664021447.0
+2023,"inversion|Jardín Botánico ""José Celestino Mutis""",58862840845.0
+2023,inversion|Orquesta Filarmónica de Bogotá,34354068214.0
+2023,inversion|Personería Distrital,6195047224.0
+2023,inversion|Secretaría Distrital de Ambiente,166045886200.655
+2023,"inversion|Secretaría Distrital de Cultura, Recreación y Deporte",222497345422.0
+2023,inversion|Secretaría Distrital de Desarrollo Económico,140029023989.0
+2023,inversion|Secretaría Distrital de Gobierno,72406561718.0
+2023,inversion|Secretaría Distrital de Hacienda - Unidad 01,35165691046.0
+2023,inversion|Secretaría Distrital de Hacienda - Unidad 02,4310821313684.0
+2023,inversion|Secretaría Distrital de Hacienda - Unidad 04,8470893679.0
+2023,inversion|Secretaría Distrital de Integración Social,1949790709874.2969
+2023,inversion|Secretaría Distrital de Movilidad - Unidad 01,69099863483.0
+2023,inversion|Secretaría Distrital de Movilidad - Unidad 02,3381893220228.0
+2023,inversion|Secretaría Distrital de Planeación,63439756857.0
+2023,"inversion|Secretaría Distrital de Seguridad, Convivencia y Justicia - Unidad 01",105813374119.0
+2023,"inversion|Secretaría Distrital de Seguridad, Convivencia y Justicia - Unidad 02",288235880134.662
+2023,inversion|Secretaría Distrital de la Mujer,94315545079.175
+2023,inversion|Secretaría Distrital del Hábitat,466240497220.0
+2023,inversion|Secretaría General,82717481311.0
+2023,inversion|Secretaría Jurídica Distrital,7657841810.0
+2023,inversion|Secretaría de Educación del Distrito,5694229861189.0
+2023,inversion|Unidad Administrativa Especial Cuerpo Oficial de Bomberos,36231626760.0
+2023,inversion|Unidad Administrativa Especial de Catastro Distrital,45391697883.0
+2023,inversion|Unidad Administrativa Especial de Rehabilitación y Mantenimiento Vial,227845159960.6
+2023,inversion|Unidad Administrativa Especial de Servicios Públicos,100368009552.50299
+2023,"inversion|Universidad Distrital ""Francisco José de Caldas""",43024464393.0
+2023,inversion|Veeduría Distrital,1778397407.0
+2023,meses,12.0
+2023,total,20357578450766.508
+2024,Deuda,1677414756809.0
+2024,Funcionamiento,2220535368173.834
+2024,Inversión,18198140352828.52
+2024,entidad|Agencia Distrital para la Educación Superior la Ciencia y la Tecnología - ATENEA,570198167929.72
+2024,entidad|Caja de Vivienda Popular,70336145905.746
+2024,entidad|Concejo de Bogotá D.C.,108427546749.556
+2024,entidad|Contraloría de Bogotá,256288011466.809
+2024,entidad|Departamento Administrativo de la Defensoría del Espacio Público - DADEP,41503009798.125
+2024,entidad|Departamento Administrativo del Servicio Civil Distrital - DASCD,21522913032.75
+2024,entidad|Fondo Financiero de Salud - FFDS,3974187571305.837
+2024,"entidad|Fondo de Prestaciones Económicas, Cesantias y Pensiones - FONCEP - Unidad 01",66101268170.803
+2024,"entidad|Fondo de Prestaciones Económicas, Cesantias y Pensiones - FONCEP - Unidad 02",611780634275.0
+2024,entidad|Fundación Gilberto Alzate Avendaño,26903810415.971
+2024,entidad|Instituto Distrital de Gestión de Riesgos y Cambio Climático - IDIGER,45924743332.35
+2024,entidad|Instituto Distrital de Protección y Bienestar Animal - IDPYBA,32043027992.976
+2024,entidad|Instituto Distrital de Recreación y Deporte - IDRD,430053003755.355
+2024,entidad|Instituto Distrital de Turismo - Unidad 01,27926090408.522
+2024,entidad|Instituto Distrital de Turismo - Unidad 02,1473003149.0
+2024,entidad|Instituto Distrital de la Participación y Acción Comunal,37577228906.169
+2024,entidad|Instituto Distrital de las Artes - IDARTES,198693470220.898
+2024,entidad|Instituto Distrital del Patrimonio Cultural - IDPC,42986094025.033
+2024,entidad|Instituto Distrital para la Protección de la Niñez y la Juventud - IDIPRON,107447482720.45
+2024,entidad|Instituto de Desarrollo Urbano - IDU,1652808759637.166
+2024,entidad|Instituto para la Economía Social-IPES,67632360102.617
+2024,entidad|Instituto para la Investigación Educativa y el Desarrollo Pedagógico - IDEP,13968996497.66
+2024,"entidad|Jardín Botánico ""José Celestino Mutis""",49601102327.38
+2024,entidad|Orquesta Filarmónica de Bogotá,75484456199.131
+2024,entidad|Personería Distrital,238759453828.599
+2024,entidad|Secretaría Distrital de Ambiente,150302619838.446
+2024,"entidad|Secretaría Distrital de Cultura, Recreación y Deporte",238215813323.0
+2024,entidad|Secretaría Distrital de Desarrollo Económico,155753240438.71802
+2024,entidad|Secretaría Distrital de Gobierno,240666538005.127
+2024,entidad|Secretaría Distrital de Hacienda - Unidad 01,374419839766.976
+2024,entidad|Secretaría Distrital de Hacienda - Unidad 02,4550448000228.0
+2024,entidad|Secretaría Distrital de Hacienda - Unidad 03,1677414756809.0
+2024,entidad|Secretaría Distrital de Hacienda - Unidad 04,56035938537.869
+2024,entidad|Secretaría Distrital de Integración Social,2126884023954.962
+2024,entidad|Secretaría Distrital de Movilidad - Unidad 01,213436357406.102
+2024,entidad|Secretaría Distrital de Movilidad - Unidad 02,3324540890930.406
+2024,entidad|Secretaría Distrital de Planeación,186312847458.36
+2024,entidad|Secretaría Distrital de Salud,93883279673.0
+2024,"entidad|Secretaría Distrital de Seguridad, Convivencia y Justicia - Unidad 01",306342541653.358
+2024,"entidad|Secretaría Distrital de Seguridad, Convivencia y Justicia - Unidad 02",305086749414.70996
+2024,entidad|Secretaría Distrital de la Mujer,119969540648.426
+2024,entidad|Secretaría Distrital del Hábitat,453651409003.719
+2024,entidad|Secretaría General,215303037877.469
+2024,entidad|Secretaría Jurídica Distrital,36552602984.068
+2024,entidad|Secretaría de Educación del Distrito,6672194182978.536
+2024,entidad|Unidad Administrativa Especial Cuerpo Oficial de Bomberos,156625382615.7
+2024,entidad|Unidad Administrativa Especial de Catastro Distrital,104756453108.674
+2024,entidad|Unidad Administrativa Especial de Rehabilitación y Mantenimiento Vial,207508276333.657
+2024,entidad|Unidad Administrativa Especial de Servicios Públicos,470046830950.978
+2024,"entidad|Universidad Distrital ""Francisco José de Caldas""",519883413662.0
+2024,entidad|Veeduría Distrital,31837960856.371
+2024,inversion|Agencia Distrital para la Educación Superior la Ciencia y la Tecnología - ATENEA,558522524695.59
+2024,inversion|Caja de Vivienda Popular,55322142157.746
+2024,inversion|Contraloría de Bogotá,22353954499.0
+2024,inversion|Departamento Administrativo de la Defensoría del Espacio Público - DADEP,25033282952.464
+2024,inversion|Departamento Administrativo del Servicio Civil Distrital - DASCD,4122338685.0
+2024,inversion|Fondo Financiero de Salud - FFDS,3952829498358.0
+2024,"inversion|Fondo de Prestaciones Económicas, Cesantias y Pensiones - FONCEP - Unidad 01",5127691221.0
+2024,inversion|Fundación Gilberto Alzate Avendaño,19668144033.0
+2024,inversion|Instituto Distrital de Gestión de Riesgos y Cambio Climático - IDIGER,18521996753.1
+2024,inversion|Instituto Distrital de Protección y Bienestar Animal - IDPYBA,23924384065.511
+2024,inversion|Instituto Distrital de Recreación y Deporte - IDRD,382680773756.915
+2024,inversion|Instituto Distrital de Turismo - Unidad 01,11455933886.0
+2024,inversion|Instituto Distrital de Turismo - Unidad 02,1473003149.0
+2024,inversion|Instituto Distrital de la Participación y Acción Comunal,17264302363.0
+2024,inversion|Instituto Distrital de las Artes - IDARTES,180652063509.497
+2024,inversion|Instituto Distrital del Patrimonio Cultural - IDPC,27543259760.1
+2024,inversion|Instituto Distrital para la Protección de la Niñez y la Juventud - IDIPRON,80484136411.82
+2024,inversion|Instituto de Desarrollo Urbano - IDU,1545056900370.0
+2024,inversion|Instituto para la Economía Social-IPES,46759083772.096
+2024,inversion|Instituto para la Investigación Educativa y el Desarrollo Pedagógico - IDEP,5125933561.0
+2024,"inversion|Jardín Botánico ""José Celestino Mutis""",38240162767.0
+2024,inversion|Orquesta Filarmónica de Bogotá,36217404725.0
+2024,inversion|Personería Distrital,11655413366.0
+2024,inversion|Secretaría Distrital de Ambiente,116251504391.516
+2024,"inversion|Secretaría Distrital de Cultura, Recreación y Deporte",205659801469.0
+2024,inversion|Secretaría Distrital de Desarrollo Económico,117915354042.0
+2024,inversion|Secretaría Distrital de Gobierno,70422715112.5
+2024,inversion|Secretaría Distrital de Hacienda - Unidad 01,26774595882.8
+2024,inversion|Secretaría Distrital de Hacienda - Unidad 02,4409992996872.0
+2024,inversion|Secretaría Distrital de Hacienda - Unidad 04,4277974290.0
+2024,inversion|Secretaría Distrital de Integración Social,2074853501877.523
+2024,inversion|Secretaría Distrital de Movilidad - Unidad 01,78482882916.0
+2024,inversion|Secretaría Distrital de Movilidad - Unidad 02,3324540890930.406
+2024,inversion|Secretaría Distrital de Planeación,66447368591.0
+2024,"inversion|Secretaría Distrital de Seguridad, Convivencia y Justicia - Unidad 01",183949321910.263
+2024,"inversion|Secretaría Distrital de Seguridad, Convivencia y Justicia - Unidad 02",305086749414.70996
+2024,inversion|Secretaría Distrital de la Mujer,89000721022.337
+2024,inversion|Secretaría Distrital del Hábitat,426219258640.0
+2024,inversion|Secretaría General,86332575731.0
+2024,inversion|Secretaría Jurídica Distrital,7106643991.0
+2024,inversion|Secretaría de Educación del Distrito,6518362266397.0
+2024,inversion|Unidad Administrativa Especial Cuerpo Oficial de Bomberos,42639069404.0
+2024,inversion|Unidad Administrativa Especial de Catastro Distrital,27671129947.472
+2024,inversion|Unidad Administrativa Especial de Rehabilitación y Mantenimiento Vial,163101373415.727
+2024,inversion|Unidad Administrativa Especial de Servicios Públicos,161285917432.71
+2024,"inversion|Universidad Distrital ""Francisco José de Caldas""",48299954029.0
+2024,inversion|Veeduría Distrital,3013124940.0
+2024,meses,12.0
+2024,total,22096090477811.35
+2025,Deuda,1655618486732.0
+2025,Funcionamiento,2422044294442.255
+2025,Inversión,20691562570846.86
+2025,entidad|Agencia Distrital para la Educación Superior la Ciencia y la Tecnología - ATENEA,685195824572.38
+2025,entidad|Caja de Vivienda Popular,110448922896.3
+2025,entidad|Concejo de Bogotá D.C.,125278307684.0
+2025,entidad|Contraloría de Bogotá,272540233054.44
+2025,entidad|Departamento Administrativo de la Defensoría del Espacio Público - DADEP,52697947971.474
+2025,entidad|Departamento Administrativo del Servicio Civil Distrital - DASCD,25129423925.68
+2025,entidad|Fondo Financiero de Salud - FFDS,4338586665898.205
+2025,"entidad|Fondo de Prestaciones Económicas, Cesantias y Pensiones - FONCEP - Unidad 01",68558461837.621
+2025,"entidad|Fondo de Prestaciones Económicas, Cesantias y Pensiones - FONCEP - Unidad 02",712596442922.0
+2025,entidad|Fundación Gilberto Alzate Avendaño,55840264035.237
+2025,entidad|Instituto Distrital de Gestión de Riesgos y Cambio Climático - IDIGER,58679982577.502
+2025,entidad|Instituto Distrital de Protección y Bienestar Animal - IDPYBA,47956519409.684
+2025,entidad|Instituto Distrital de Recreación y Deporte - IDRD,549905095734.4609
+2025,entidad|Instituto Distrital de Turismo - Unidad 01,31705457404.493
+2025,entidad|Instituto Distrital de la Participación y Acción Comunal,46947063261.011
+2025,entidad|Instituto Distrital de las Artes - IDARTES,241683590417.73
+2025,entidad|Instituto Distrital del Patrimonio Cultural - IDPC,44881244818.326004
+2025,entidad|Instituto Distrital para la Protección de la Niñez y la Juventud - IDIPRON,117806913544.975
+2025,entidad|Instituto de Desarrollo Urbano - IDU,2380842397700.8193
+2025,entidad|Instituto para la Economía Social-IPES,90073241522.104
+2025,entidad|Instituto para la Investigación Educativa y el Desarrollo Pedagógico - IDEP,15806377626.255001
+2025,"entidad|Jardín Botánico ""José Celestino Mutis""",72822943709.116
+2025,entidad|Orquesta Filarmónica de Bogotá,84106126466.706
+2025,entidad|Personería Distrital,260586645397.1
+2025,entidad|Secretaría Distrital de Ambiente,198605876653.70502
+2025,"entidad|Secretaría Distrital de Cultura, Recreación y Deporte",297419915150.0
+2025,entidad|Secretaría Distrital de Desarrollo Económico,223228992335.676
+2025,entidad|Secretaría Distrital de Gobierno,263458490297.476
+2025,entidad|Secretaría Distrital de Hacienda - Unidad 01,420478685314.0
+2025,entidad|Secretaría Distrital de Hacienda - Unidad 02,5354621254742.0
+2025,entidad|Secretaría Distrital de Hacienda - Unidad 03,1655618486732.0
+2025,entidad|Secretaría Distrital de Hacienda - Unidad 04,68186247943.0
+2025,entidad|Secretaría Distrital de Integración Social,2334384423289.964
+2025,entidad|Secretaría Distrital de Movilidad - Unidad 01,241886086035.15
+2025,entidad|Secretaría Distrital de Movilidad - Unidad 02,3610030719839.0
+2025,entidad|Secretaría Distrital de Planeación,209882230580.005
+2025,entidad|Secretaría Distrital de Salud,96629685647.0
+2025,"entidad|Secretaría Distrital de Seguridad, Convivencia y Justicia - Unidad 01",527180839572.123
+2025,"entidad|Secretaría Distrital de Seguridad, Convivencia y Justicia - Unidad 02",227966352537.0
+2025,entidad|Secretaría Distrital de la Mujer,138803287694.943
+2025,entidad|Secretaría Distrital del Hábitat,778480690082.7571
+2025,entidad|Secretaría General,255826367468.486
+2025,entidad|Secretaría Jurídica Distrital,43726629375.818
+2025,entidad|Secretaría de Educación del Distrito,7132146080614.289
+2025,entidad|Unidad Administrativa Especial Cuerpo Oficial de Bomberos,194147409001.1
+2025,entidad|Unidad Administrativa Especial de Catastro Distrital,118390720550.98
+2025,entidad|Unidad Administrativa Especial de Rehabilitación y Mantenimiento Vial,246664529793.5
+2025,entidad|Unidad Administrativa Especial de Servicios Públicos,492023811930.931
+2025,"entidad|Universidad Distrital ""Francisco José de Caldas""",603221991650.0
+2025,entidad|Veeduría Distrital,32824276137.371002
+2025,inversion|Agencia Distrital para la Educación Superior la Ciencia y la Tecnología - ATENEA,672700993564.0
+2025,inversion|Caja de Vivienda Popular,94502622177.35
+2025,inversion|Contraloría de Bogotá,36944317291.0
+2025,inversion|Departamento Administrativo de la Defensoría del Espacio Público - DADEP,35212895916.0
+2025,inversion|Departamento Administrativo del Servicio Civil Distrital - DASCD,4917571255.0
+2025,inversion|Fondo Financiero de Salud - FFDS,4317593467264.0
+2025,"inversion|Fondo de Prestaciones Económicas, Cesantias y Pensiones - FONCEP - Unidad 01",5626104789.0
+2025,inversion|Fundación Gilberto Alzate Avendaño,47575572608.0
+2025,inversion|Instituto Distrital de Gestión de Riesgos y Cambio Climático - IDIGER,29873680600.502
+2025,inversion|Instituto Distrital de Protección y Bienestar Animal - IDPYBA,39505818146.0
+2025,inversion|Instituto Distrital de Recreación y Deporte - IDRD,500354987178.0
+2025,inversion|Instituto Distrital de Turismo - Unidad 01,14662125602.0
+2025,inversion|Instituto Distrital de la Participación y Acción Comunal,26168348639.0
+2025,inversion|Instituto Distrital de las Artes - IDARTES,223211537421.583
+2025,inversion|Instituto Distrital del Patrimonio Cultural - IDPC,27606196094.0
+2025,inversion|Instituto Distrital para la Protección de la Niñez y la Juventud - IDIPRON,87113166750.84601
+2025,inversion|Instituto de Desarrollo Urbano - IDU,2266979524629.0
+2025,inversion|Instituto para la Economía Social-IPES,68202080611.0
+2025,inversion|Instituto para la Investigación Educativa y el Desarrollo Pedagógico - IDEP,6339642469.0
+2025,"inversion|Jardín Botánico ""José Celestino Mutis""",60942629224.43
+2025,inversion|Orquesta Filarmónica de Bogotá,41909600412.0
+2025,inversion|Personería Distrital,7567239233.0
+2025,inversion|Secretaría Distrital de Ambiente,161925004541.903
+2025,"inversion|Secretaría Distrital de Cultura, Recreación y Deporte",262253842132.0
+2025,inversion|Secretaría Distrital de Desarrollo Económico,181598376408.0
+2025,inversion|Secretaría Distrital de Gobierno,76762615371.844
+2025,inversion|Secretaría Distrital de Hacienda - Unidad 01,44397917304.0
+2025,inversion|Secretaría Distrital de Hacienda - Unidad 02,5208726130302.0
+2025,inversion|Secretaría Distrital de Hacienda - Unidad 04,4751526450.0
+2025,inversion|Secretaría Distrital de Integración Social,2273570798988.145
+2025,inversion|Secretaría Distrital de Movilidad - Unidad 01,82484565109.0
+2025,inversion|Secretaría Distrital de Movilidad - Unidad 02,3610030719839.0
+2025,inversion|Secretaría Distrital de Planeación,79305439472.0
+2025,"inversion|Secretaría Distrital de Seguridad, Convivencia y Justicia - Unidad 01",398646846168.0
+2025,"inversion|Secretaría Distrital de Seguridad, Convivencia y Justicia - Unidad 02",227966352537.0
+2025,inversion|Secretaría Distrital de la Mujer,106405876639.97
+2025,inversion|Secretaría Distrital del Hábitat,750759315446.0
+2025,inversion|Secretaría General,118314315541.0
+2025,inversion|Secretaría Jurídica Distrital,10081430416.0
+2025,inversion|Secretaría de Educación del Distrito,6974603951800.0
+2025,inversion|Unidad Administrativa Especial Cuerpo Oficial de Bomberos,68083210626.0
+2025,inversion|Unidad Administrativa Especial de Catastro Distrital,34868613098.0
+2025,inversion|Unidad Administrativa Especial de Rehabilitación y Mantenimiento Vial,199209136925.0
+2025,inversion|Unidad Administrativa Especial de Servicios Públicos,163930021526.9
+2025,"inversion|Universidad Distrital ""Francisco José de Caldas""",88546913330.0
+2025,inversion|Veeduría Distrital,3196629351.0
+2025,meses,12.0
+2025,total,24769225352021.117
